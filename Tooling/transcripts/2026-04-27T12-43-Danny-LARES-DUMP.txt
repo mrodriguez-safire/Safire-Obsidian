@@ -1,0 +1,81 @@
+ wait say that all over again what'd you say it was there was a meeting two or three weeks ago
+ with the people from element element's a test stop they like test a bunch of shit yeah like
+ i knew them from like aerospace stuff i had a tour there and all they do is like
+ dog bone testing anyways um
+ larry seems to be a program about shooting batteries into space and then them coming
+ back from space and still functioning i assume yes it's like something resilient
+ entry re-entry entry system something like that um i don't know a whole lot about it i was only in
+ one meeting where it was with the element people and what they were trying to do was
+ they were trying to have element connect them they being nadir was trying to have element connect them
+ to someone in their aerospace department that would have vibe and shock
+ figures so they could apply those values to testing of whatever sapphire battery
+ directly in most standard a 10 has those profiles for shooting to space
+ i don't know they have it for like land c and air so i i don't know i think if it was that easy
+ they would have done it but i i'm assuming remember there's i'm assuming that they didn't know
+ so they're trying to figure out what those values can be because there's probably only a handful of
+ companies that that have that data yeah whether they shoot satellites into space or they move like
+ so that we need those criteria to nadir and we will test things to that criteria and make something that fits that criteria and be like okay we're done we've made something to that criteria
+ yeah so i don't know what the deliverables are exactly it seems like it's a prototype
+ so the question we had was do you think that it was uh something something for sure thickening electrolyte and i think it was for that but because it doesn't work um like it it does work but it's not useful because it probably can't move much current
+ i think then it's to maybe shock mount or build it robust enough where it can you know handle those like frequencies and magnitudes
+ that's what i think um
+ i think if a prototype weren't delivered i think it's okay too i think the other approach is now that there's a drive towards some sort of standards
+ where um they could test any battery to this thing
+ i don't necessarily deliver prototype
+ yeah like this is the vibe and shock um
+ um profiles that batteries need to be subjected to to be able to handle um exit and re-entry
+ this is going back to read the contract and see what they want delivered
+ yeah so i would suggest reading that that's as far as i know
+ but different use cases entirely
+ i think they're actually
+ so to me they're built upon one another so like
+ like it's like you got the core aries ecosystem well
+ aries needs to work at cold temperature one of the ways to handle that is yeah through the ultra program
+ which the ultra programming i was looking at the later like line items beyond phase five
+ right right right right but it seems like maybe that's the pivot since the sapphire stuff doesn't work okay so there's that but another way uh for an insurance plan is to have heater logic
+ in there and with heater logic you could do you could run cold temperatures now how does this work well
+ that's why i think c2 arc is related because it can also use cold temperature electrolyte
+ it could also use a heater and they're both ways to be able to do colder temperature performance
+ i see i see oh i guess as long as that uh delta t is not too high and you have really you have cells
+ that can form at cold temperatures then you can lose less energy but for from heating
+ maybe maybe i mean that's probably part of what they're trying to figure out
+ probably yep probably so that i think that's how aries relates to c2 arc
+ another one is for larry's now larry's is a tougher one but i think it's also to see like
+ could a battery pack be shot to space and maybe the design language that's in aries can be used for
+ that i think these are the original intents of the contracts but our reality is we want to deliver
+ something asap minimal feature set no more cold weather stuff for aries yeah for aries we're getting
+ kicking it off the door wait oh do we know when the delivery dates are for the c2 are the delivery
+ dates for c2 arc and larry's
+ the contracts for at least c2 arc are like crazy clear okay compared to aries aries is like vague
+ what's clear about it did you say like crazy clear like you mean like the deliverable the day okay okay
+ yeah what you're even trying to do okay okay it's much clearer like it's right there in the beginning
+ okay so um actually just reading them yeah i haven't really spent any time because my focus has probably
+ really been on like very stuff yeah until unless someone tells me like look at it but people kept
+ bugging me about it and so i was like maybe i'll look a little bit but i don't i don't want to spend too
+ much time yeah okay but i think since we're trying to kick the lime one's the best flavor huh
+ it's crazy you know it's got a tiny bit of sugar in it tiny bit of sugar it's sweetened with agave
+ four grams you know agave right no i don't know i don't know you know how like like different
+ cultures have their like staple plants oh yeah of course
+ you know you know what ours is he's not wrong what's our staple plant
+ what can't rice do
+ that is not your staple well it could be i can't i shouldn't what do you mean you're
+ telling me he doesn't look like that staple he actually could be indian i have no idea
+ because like india is it's not just it was an irenean
+ you sound like a cook what's tabbouli
+ like a parsley salad i probably have i just don't know the name if you looked it up you know what it
+ looks like what's that eggplant one the oh that i think so no no it's like how do you know this
+ i i make moussaka as well i make a mean moussaka
+ i was thinking about making ganoush for the lamb biryani on the side i went against yeah i had a
+ good one for the first time i was like damn this is delicious it is good because i thought eggplant
+ always sucked but no i thought i was hot with my shrimp scanty but i i make some adventures
+ you're like to me it's like the region of the world is like hitting the mediterranean like the
+ eastern portion of it all the way down through the suez up into like the gulf of aden you know
+ of the food the persian yeah the yeah and then he's going down to like indian ocean
+ so he's hitting spanish like sausage okay so he started
+ that's like the mouth of the mediterranean too
+ justin what are you culturally uh i am german german damn dude mad skills dude yeah i could see it
+ justin you're jewish i am i know so many jewish people there's a lot of them in la yeah they're my
+ homies you're the third one i've known i met a brazilian jew i should have known i actually met his
+ brazilian jews recently did you know i met brazilian koreans too i went to a korean wedding and they were
+ announcing like the wedding party and so they named they said they said pedro kim and i in my head was
+ laughing and then i started thinking a little more deeply about it i was like if i was in brazil pedro would think

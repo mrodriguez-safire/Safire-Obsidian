@@ -1,0 +1,3 @@
+- AI vending machine
+	- Josh will build it
+	- Better than Anthropic's AI vending machine

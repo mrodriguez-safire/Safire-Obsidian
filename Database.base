@@ -1,0 +1,10 @@
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - file.basename
+      - type
+      - file.ctime
+      - file.ext
+      - status

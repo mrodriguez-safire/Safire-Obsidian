@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Local AI tool settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# Obsidian Local REST API — contains API key and TLS private key
+.obsidian/plugins/obsidian-local-rest-api/data.json
+
+# MCP Tools plugin binary (installed locally)
+.obsidian/plugins/mcp-tools/bin/

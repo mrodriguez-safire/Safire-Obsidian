@@ -1,0 +1,365 @@
+ Make a protocol that takes it into account or communicates to the BMS. I'm running a test. Let me do my thing
+ Oh, I see so you can tell the BMS to
+ Try as hard as you can just
+ Yeah, and it would have there's two sets of limits typically to the BMS. There's like a soft limits where there's I don't know
+ Our pulse and it would freak out of this and there's like the safety limit so
+ You can say I'm operating remove the soft layer and keep the safety
+ I see
+ Okay
+ Okay, could you run this with like a so we said earlier DC IR test can you run us through an example of one?
+ For like repurpose battery as an example. It's very simple one
+ Okay, so you typically do a full charge discharge a couple hours for the charge couple hours from discharge
+ So, you know the capacity. Okay, and now that you know the capacity you measure
+ Where the 80% and the 20% would be?
+ At 80% you discharge from 100 to 80%
+ Do a negative pulse and then a positive pulse 10 seconds
+ 1c so
+ You know, are you familiar? Yeah, one one sees the capacity of the battery. Yeah
+ And then you discharge to
+ 20% and do the same pulses
+ That's the simplest I think
+ And you can do like more granular so like every 10%
+ So see okay, so you do the same thing
+ Yeah, and so you end up with a graph of like the DC IR positive and negative
+ As a function of the so see okay, and that's the most comprehensive I would say
+ Okay, so DC IR test we just talked about capacity test. What was the third test that you?
+ We're talking about earlier drive cycle, which I think is just
+ Actually, I is drive cycle. It's just
+ Running. Mimicking. There's different ones, but also you put it operating conditions. Oh, so like say the
+ You have a dynamic dynamic load programmable dynamic dynamic load and create like work profiles to try this got it
+ Yeah, and I've done some accurate aging where I would run like
+ Building load on batteries like on and off. Yeah until like until the battery discharges and then you top it off
+ And then you run this drive cycle multiple times. Mm-hmm. I see
+ As the battery degrades you have less strike cycles that you can run
+ I don't know if the plan is to do some long-term testings
+ If you want to see degradation or things like that or it's more
+ How long do these long-term tests take typically like weeks months months months that's right figured yeah, we were
+ For those long-term tests. I think we'll throw those out the window for now
+ Yeah, we don't have that kind of time, but yes, I agree
+ I've done some of these like you can optimize with the design of experiments and you set the variables like if you want the temperature
+ The drive cycles can be like strenuous or not the power and then you make a design and
+ Depending on how fast you want to accelerate change the temperature you change the pause
+ You can do all sorts of thing you can do an equivalent of a year in a month. Oh, okay
+ Got it. Got it. Yeah, did you have a question right for this?
+ I don't know I'm just thinking so like what we're trying for our so we're prototyping these packs right and we want to know like are they
+ Good enough that we should then send them to so that the safety testing stuff
+ I don't think we want to do here like the nail penetration thermal runway stuff like that
+ we're gonna we're gonna send that all that yeah to
+ testing houses to do that right other
+ Other tests that we need to be running besides dcir capacity and drive cycle and I guess like those would maybe be
+ Ideally, we would ask for your help in identifying those and possibly adding those to our like repertoire, you know
+ Uh, so the ones you mentioned are usage stuff. Yeah, now you're talking about more safety and certifications
+ Well, I think safety and certifications we don't want to do here right, but like before that are we missing some steps?
+ Okay
+ I don't think so. I mean, it's
+ Okay, so basic. Yeah, like does the battery work as a battery?
+ Okay, good. So this is exactly what we're looking for just to make sure that we can do everything we can in-house if there's gaps that we're missing that you
+ Obviously see one thing that we're gonna figure out with the bms if the bms is
+ active passive and
+ How much it like deviates?
+ Because you have those oh like debiates the debiates from the specs or deviates from so if you have an old bms
+ Yeah, okay step back
+ You have multiple bms's the one that is active, so you have a battery that is discharged the other one that is charged you even enough
+ Too expensive no one is doing it. So what's people what are people doing is usually a passive one. Ah, yes
+ There are some semi hybrid active where you just add a capacitor to balance it out
+ The older the bms the more imbalance you have in the pack
+ I see I see that can limit the operations of the back
+ God, okay, that's good to know and depending on how good bms is whether it's just safety or like a little bit of balancing
+ Then you can have like that's something to keep track of and measure like the total the spread of the balancing. Yeah
+ So there's a lot of data that's going to be there
+ In terms of thermal there's going to be a spread of temperature within the pack. Yeah
+ Do you anticipate high power applications or like more stationary?
+ Stationary but in that
+ We are looking to provide at least at any point in time 1700 watts
+ Power yeah, like 2000. Yeah, it should be able to produce 2,000 peak loads
+ uh 1700 continuous
+ And those are the specs that we have right now and
+ With the battery you have in C-rate, what does that equate to?
+ Oh, yeah, I have that on my computer
+ Well, right now the uh, so each
+ I'm just trying to understand if it's like a 5c 510c where it's gonna it might heat up or if it's just a 1c and it's fine
+ Let's see if it'll
+ Use the one with that information
+ Yeah, let's see
+ Yeah, I got a spreadsheet with some of this information
+ Total capacity per pack in terms of kilowatt hours. We're looking at 1.5 kilowatt hour pack and then we're looking to put two
+ Of those packs for a total of three kilowatt hours. Okay
+ Are you going to send me the information? Yes, absolutely. Yeah, you got this all this right here, right?
+ You know, I absolutely absolutely
+ Um, and then so that's the one project is we're building our own pack
+ That's just like mostly a standard battery pack
+ The other one that I mentioned we we have already and that we just want to test
+ is um
+ The whole idea with that is it's supposed to be able to operate in colder temperatures and warmer temperatures because it has some special electrolyte in it
+ So we first want to just test it at room temperature and then that's why we want the thermal tamper there is to also test it at those
+ Yeah, that makes sense
+ Yeah, I've done like low temperature testings. I would say a monitor when you're doing negative temperatures
+ Okay, sorry negative celsius
+ Well, the C does stand for civilized. We're over here. That stands for frankenstein over here
+ Yeah
+ Yeah, I know we do everything in uh in SI units for for our needs anyways
+ I mean all science is done in SI units, so
+ I got all these numbers here. We're looking at first C right? Uh, I'm looking for
+ I'm trying to understand what the peak voltage you want to get to
+ Uh looks like max voltage would be 59
+ That's like more
+ I think that's me charged 200%
+ C out of 20. Okay, uh battery at one C so and the DCIR would be I think DCIR is C over five
+ We don't have to worry about that. Okay
+ Yeah, I guess uh, I do have so we talked about yeah one of those big
+ Uh thermocycler is one of the chambers
+ There's also a small cycler that runs off of standard 115 volts. Okay, that I would love to show you and in a perfect world
+ We could set that up here for some like light duty cycling. Okay
+ To uh, yeah
+ Also be able to test some stuff here and not have to drive back and forth. Yeah, no ideally
+ I have my
+ firmware guy before it didn't
+ Hands-on cycler with the power
+ So it's perfect to make these small cyclers if you have an actual working small side. Yeah, that would be nice if we can get that going
+ Yeah, I can I can uh, do you want to just see it?
+ That's close
+ Thank you for taking the sandwiches of course
+ I started uh three years ago something like that but small small projects more like ad hoc uh battery testing
+ Like uh university and uh, I think in San Diego that was doing lithium sulfur projects
+ So interesting new chemistry and uh say never heard of lithium sulfur
+ It is uh kind of cool to visualize because it's not interpolation
+ So it's like the structure of the sulfur changes so you have two attached and then the third one and then it makes a ring and that's
+ It's a very visual chemistry. It's funny. I uh, I always make funny. I say them like I don't touch the squishy sciences molecules
+ They change uh, I don't touch it. I like my bits. My bits stay the same. Okay
+ I'll make it simpler again
+ Lithium sulfur changes the chemistry
+ Lithium ion you put uh, lithium ion yeah hole oh, you know that's it. Oh, okay
+ Actually, that's a good one right there. This is a little guy
+ Um, all I know about it is that I mean it's got these it's got a couple there are loads they're not power supplies, right?
+ Uh, yeah. Oh, that's a great question
+ So in case in the case that they're just loads
+ We wouldn't be able to run the mic
+ Okay, so then there's probably no point in doing it
+ You can probably do this full discharge if you have something to charge it on the side
+ But if you have a bms that you need to set up and with both that's going to be yeah
+ It'd have to be like complicated like integrations
+ I see that your voltage range was like 50 or so. Are you sure this guy works in that right range?
+ That's a good question. Uh
+ The pleasure that we don't know to ask. Uh, I think so
+ Do some quick research at one point. I did verify it
+ NHR
+ I also the every single time I come here. I'm learning more things. I'm looking at the back of this
+ I have no idea what these tubes are for. I think this is a shock thermal shock chamber. Oh
+ Yeah, I wish I was all set up
+ So when did you guys start with Sapphire? I started November. Okay, he started three months ago
+ Yeah, yeah, so we're picking up the pieces. Okay pick it in, you know, trying to get some help along the way
+ Yeah, I know I'm happy too
+ Here's the spec sheet looks like
+ Zero to 120 we have these
+ Okay, three four nine one twelve units. So yeah, okay should be good on that
+ Yeah, this guy only does dc load then probably not worth just basically auxiliary dc load that just
+ To me there's no I don't
+ Yeah, I don't know
+ I don't I don't expect so
+ I agree all right scratch that then just the other two guys
+ and then
+ Yeah, we have like a couple smaller
+ benchtop loads and benchtop power supplies that
+ we'll probably just use for manual stuff, but that'll work for the actual testing
+ Okay, uh one big question
+ What's your timeline? Ah great question. So ideally these are kind of like
+ Blockers to us, so we don't we don't have a deadline
+ Um, but like if if things could get set up and then and maybe that first battery
+ Tested so then we can take from there
+ That could happen like within a month. That would be awesome, but is that is that really takes to set up?
+ Oh, that'd be after I guess I guess a month after that. Yeah, but I I'll give a little disclaimer from my personal time
+ And I have two like business travels in June. Yeah, so one the first week and one the third week of June. Gotcha
+ So
+ The beginning I anticipate a lot of hands-on. Yes
+ After this data analysis that's all fine. I can be traveling yeah, but it's uh, yeah, okay good to know is that uh, like
+ I mean, how long do you think it's gonna take to uh
+ To set that stuff up if everyone were everything works well two weeks is good. Okay, it never does
+ So we should try everything in our power to make sure that it will function for whenever it needs to be
+ Programmed uh
+ I think the the setting up of the cycle is a big thing. Yeah, it's gonna take the longest time
+ After this the bms is really like understanding if it's an easy bms
+ If you can do this in parallel like we can take a look at the data and just see like
+ Can we close the compactors and just measure the voltage?
+ Okay, things like that. We we we will 100% have well
+ I shouldn't say that. Sorry. Yeah for for we're developing this custom that 60 volt pack
+ We'll have the ability to do whatever we want with the contactors on that one. We'll be able to program that however
+ The the spectra works battery that just came to us. I don't really know
+ What we'll be able to do on that. This is where we have the interface then yeah, okay
+ Yeah, so this one doing some testing with that interface beforehand
+ Yeah, parallel of getting the cycle ready. Yes
+ Just to make sure like even if it's a small dc load or a power supply. Yeah
+ charging it a little bit to see
+ Uh, if if you can actually charge, uh, if it triggers anything in the bms you can read the data of the bms idle and then
+ With power, I think that's pretty basic, but it's going to show whether there's like going to be a lot of work or not
+ Okay, good to know
+ So then at least on my side seeing about that bms and seeing what we can do with it
+ Know its capabilities so that way we can then accurately tell you what's going on and what we need to do. Okay
+ Once the okay cycle order set up bms is going to be okay to record and not going to block the testing
+ setting up the testing
+ I would say a week okay to like write a program test it and
+ debug all the like cypher stuff and then a full
+ cycle would be like a day
+ Then data analysis, we'll have to look at the outputs of the data, but
+ today's AI works well. Yeah, it does look very good very well. We use it all the time
+ So it's yeah, I don't expect like that much work to extract the data
+ I think some fancy data analysis would be like
+ I would be happy to do like a pair programming session. Oh, yeah
+ Okay, that's like that's the capacity. That's what you can do within this and just like great kind of teach that as well
+ So you guys have your knowledge. Yeah, that would be awesome just like fantastic that one
+ Thank you
+ Awesome, do you want to see the emails I got from these guys?
+ Yeah
+ I don't know if you guys have a budget ready or like if that's something we'll discuss with Bill
+ Yeah, we'll discuss that with Bill
+ Okay, let me get you a chair
+ I guess awesome chairs
+ I would expect like the training to know how to use the equipment to be like half a day
+ You're saying for you or for us after you?
+ You're already clear
+ Okay, cool
+ If it's like the software. Yeah
+ I can
+ Yeah, I don't want to take your time if I'm working on it
+ I can like learn how to do it and then teach you
+ That's yeah, that's exactly what we were looking for
+ And then I don't even know what the thermal chamber guys sent us, but I mean it looks like it like just like has like a
+ You can just set it to the right temperature
+ Yeah
+ Yeah, I'm imagining that
+ Ideally we just set the decision to go into a computer
+ Tell us to do the what I want it and then it does it
+ Do you want to do some remote testing like testing when you're not in the lab or are you?
+ I plan on being here for the
+ Okay, I don't know it's
+ Again, there's the spire suppression in this building is a little lackluster
+ Oh, we'll be in the other building, but also lackluster
+ Also lackluster
+ Okay, so it's good to know that you'll be here
+ Yeah, yeah
+ Anything else you got that's all the questions I said maybe I should I should make sure to summarize this and send you guys a nice email
+ Yeah, we can and I believe you said uh bill is he the uh the ceo of uh
+ Of uh, well, I'm like don't talk pepco. Yeah, yeah, I've been calling it pepco the whole time
+ There is something. I get it. Um, he's the ceo of evoelectric as well. I don't know if you've heard
+ That's one of his like cool projects
+ It is really cool
+ Coolest company I guess
+ Nice
+ Yeah, anything else where I can like I feel that having the connection like the electrical connection to it
+ It's gonna be like a hunt on us and a blocker
+ Yeah, and I've been telling everyone that so I'm trying to get it out of the way
+ Yeah, okay
+ Any other questions for us before we wrap up?
+ I have my head in like the bms yeah, okay, that's good. That's where we need you
+ Yes, we're going to try the bms and I'm going to send you a summary email
+ Are you going to write your own bms for your custom pack?
+ Nope, we are getting an off-the-shelf uh bms. I don't know if you've heard of uh orion
+ Brian bms. Oh, yeah, about some yeah, so if you those are the ones that we decided on that they're made to the us so yeah
+ Because that's for government contracts exactly so because of that we went with them
+ If there's any insight with them that you know that we should know I left the company before using them
+ Yeah, so that's uh what we're going to be using for ours and we're going to be doing can't uh can't communication with it, okay
+ Data privacy and like um
+ I'm sure you'll discuss this with bill if you're working with government contracts
+ You're going to know I'm not a us citizen. I'm a permanent resident, so if I'm touching anything there make sure it's okay
+ Yeah, I don't have clearance and that's a good thing. Nothing's classified. Yeah, we do have like
+ ITAR stuff on our contracts, but
+ I'm sure we can work around that like first off. I don't know exactly what that says
+ I don't feel like it would be an issue. I'll be working on it and second off the setting up of our test equipment is definitely
+ uh independent of
+ Anything on our contracts. I'll review all the code
+ Well, where are you from by the way? I'm french french. I see I see that's not chinese, so I think it'll be fine
+ It's the big thing. Yeah, and I work for a chinese company
+ That is no
+ Sacramento office, but we're doing like a french guy started a company in china
+ Doing oh we're all the french people do
+ No, it's a big mess in terms of geographies like my boss is in belgium, but he's italian
+ Terrible. We have a guy from paris who works in their office. Oh, that's cool
+ There's quite a few french people in LA. Oh, yeah, and I always make them the butt of the french jokes
+ There's a lot
+ Does he complain or not? No, not at all. Okay, that's great
+ Never want to see that
+ Okay, so
+ And then of course we're gonna have an open communication channel, so if there's any more questions that you have
+ Do you guys use slack teams? Oh, we use slack and gmail. I mean, okay
+ Email doesn't really matter which one. Okay. Yeah, I have a slack if you want to
+ I think that would be good because we do have an external
+ section for
+ for team members external of the team
+ Sorry, pardon me one more time. You name one again. Hugo Hugo
+ And we would work your bill to figure out like the contract stuff before we kick off, right? Okay, yeah
+ So do you do this full-time or are you no? No, no, no, no, no, that's I'm uh
+ My full-time job is qaqc. Okay for like utility scale buyers of solar and batteries. So I see it's uh
+ I mean it's
+ I'm part of an inspection company. Got it. Got it. Okay, so that's your main thing. Yeah
+ And that's that's the one where the ceo is french in chianghai
+ And I'm sending people worldwide
+ And I have a few side gigs. I'm like I'm an advisor for some startups and
+ champagne tasting business as well. Well, let us know if you need help with that one
+ I mean team events. It's actually great. Yeah, I was gonna say
+ It's like my main target is like
+ 15 people at people's home
+ Like just like invite your friends we'll do a champagne tasting. I'll give you like some anecdotes from my hometown and
+ Perfect. I mean also helps that you're French. Yeah, I'm from the champagne region. Oh, no way that makes much more sense
+ So one little anecdote the day of my birth my dad dipped his finger in champagne and put it in my mouth
+ Champagne baptized
+ Whoa
+ Definitely
+ Great
+ Again, that's all the mic at my questions. Do you think of anything else? I guess the only question would be with like your
+ full-time job and this other stuff like what is your like
+ Schedule session like obviously you said these two trips, right? But what is the rest of your availability?
+ I can't so I work a lot in the morning in the evening
+ Okay, so the middle of the day is doable
+ I work full-time remote so I can just like
+ Go to a coffee shop around or something like that for the rest of the day and that's totally fine
+ I'm assuming you're based out of la, right? Yeah, okay
+ Okay, close very close. So it's like 30 minutes. Yeah, I was wondering like oh, please don't say like orange county or something
+ No, I used to but that's great during COVID
+ Okay, yeah
+ In terms of data sharing I assume there's going to be like you're going to share some like manual spec sheets and things like that
+ Yes
+ Yeah
+ Does it need to be on site with a dedicated computer or is it like something I can have remote on my own?
+ Yeah, yeah, the the anything about the equipment itself is fine
+ Yeah, yeah, as far as the data goes right now we are in current discussions with what we need to start locking down what is actually open
+ Yeah
+ So that's going to be an open discussion for right now that I can't give you a definitive answer yet
+ No, I get it especially I mean setting up the equipment should be fine but once you start testing and the specs of your batteries
+ It might be sensitive exactly so the manuals and like the scripts for general battery testing
+ No problem there the specs on our batteries and like some of the test data offer our batteries
+ Not positive if we'd be able to like just like send that to your personal computer
+ I mean maybe if we had an NDA in place but I'm not positive
+ Like if we weren't able to send you battery specific stuff and we only did that type of stuff on the local computer here would that be an issue?
+ No
+ I mean I'll work around your constraints you know
+ Yeah
+ It's like less comfortable I guess but that's that's it
+ Yeah
+ And yeah again like
+ I'm happy to do some remote work
+ But it's up to your limits
+ Cool
+ Well I think that just about wraps everything up then
+ It's good yeah
+ Perfect
+ Awesome very efficient
+ Thank you very much for coming in
+ I'll wait for your email to summarize everything
+ Yes
+ It's good to always have it
+ Here walk you out to the front
+ It's fun to work with that
+ Yeah
+ We don't want to learn in this bitch
+ Yeah
+ I'm happy to
+ Even for like non-chemists that try to like
+ It's been a lot of my job to educate on like batteries in general
+ Yeah
+ So it's a good place to hear me to talk about nerdy stuff a little bit
+ Oh I'd love it
+ We love it
+ We love it
+ Thank you again
+ Nice to meet you
+ See you soon
+ See you soon

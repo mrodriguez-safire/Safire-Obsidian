@@ -1,0 +1,516 @@
+ Does that hit this week, or does it hit in the next couple of weeks when having an extra set of hands would be able to accelerate or compress some of the timeline?
+ Not this week, so probably I'm thinking first week of May, but I think by that time both Grace and Katie should be here pretty soon.
+ Is there any acceleration that we think we can get, or do we need to consider bringing somebody else on that is more of the technician on the construction side?
+ Right now, if just for the sake of delivering the contract, we should be on track, just me and the interns, I think we should be able to complete
+ the timeline we're staying before.
+ But I think, you know, we've got to start to think about the other ones, Larry's work and the C2R, and so as we talked last week, I think having another set of hands that are more permanent, I mean it's not as urgent because we've got the two interns coming in, but I don't know if it will be the first week, I thought it was more like the second week would be a good one, at least to have somebody identified with that.
+ And that's one of the things I don't know, so I don't know.
+ Yeah, so putting some recs out in the market, starting to get some resumes, like, yeah.
+ Yeah, because it's a 90 day, 60 to 90 day process anyway.
+ So I'll talk more about timeline in just a second.
+ But Liz, vacation updates.
+ Zach, water in Cabo is beautiful.
+ Still happy to be back.
+ What I'll be doing today is tagging up on a lot of messages and emails, meaning tomorrow, I want to highlight the things that we're going to be with Dana, I want to highlight the things that we're going to be with Dana, I want to highlight the things that we're going to be with Dana, I want to highlight the things that we're going to be with Dana, I want to highlight the things that we're going to be with Dana, I want to highlight the things that we're going to be with Dana, I want to highlight the things that I want to highlight the things that we're going to be with Dana.
+ Okay, all right, so yeah, I've got a couple updates, so schedule wise, I think just sort of in terms of team planning overall, you know, we need to look at, there's a few areas where we want to compress time, right?
+ And I would say categorically, using capital to compress timelines is kind of a no-brainer.
+ So if, you know, there's generally something that we're about to do that's like, oh, this is going to take two months, and I ask the question, well, would money make that take two weeks?
+ If the answer is yes, there needs to be at least a discussion about, like, if we need to apply money to compress time.
+ So everybody should be thinking about the projects they're on and the timelines they're on, and if the answer is we can spend money to compress time, we will, in many cases, take that option.
+ So in Zizia's case, having an extra set of hands might compress his testing cycles, and so that's something that we want to consider.
+ We want to, you know, have active debate about that, and we'll figure out if we can make that happen.
+ But that same idea is going to apply to a lot of our other projects.
+ So as you guys know, I was in D.C. Wednesday through Friday last week with John.
+ We had meetings with some partners there, some of his contacts in D.C., and we had a meeting at the White House on Thursday.
+ Interesting times.
+ I mean, I'm really in it just for the star spotting.
+ So we got to see J.D. Vance walk out of the White House.
+ It's exciting.
+ Right before he flew off to Pakistan.
+ As everyone knows, we sent our best real estate developers to negotiate world peace, and it may have not panned out as we might have hoped, but that was the mission.
+ So we got more information now than we had previously.
+ Also saw Mark Kelly in Congress, so I was pretty excited about that.
+ That was kind of cool.
+ What's that?
+ None.
+ None.
+ Did not see any.
+ Did not see any there.
+ So anyway, so interesting.
+ It was interesting.
+ My first time in the White House.
+ I actually, you know, I grew up in Baltimore, so I've been to D.C. quite a bit.
+ Some political families I grew up with.
+ My stepdaughter is actually at GW.
+ She's finishing at GW, so I'll be back there for graduation here in a month.
+ But I like D.C.
+ It's nice.
+ Anyway, so we had a one-hour meeting with a guy named John Allen who is, gosh, his exact title, I don't know.
+ He's a political appointee of the administration, and he is in charge of some IT domain.
+ Unclear a little bit exactly what the scope is, but White House IT bumping up against some defense IT stuff.
+ So we went in there talking about clear and kind of moving, trying to move the ball forward.
+ Our objective was to move the ball forward on clear and understand the opportunity.
+ We met with three of the tech team in White House IT, got a little bit, they had seen a previous demo, I guess, shared an up-to-date demo with them, mostly of the client on desktop and on the phone.
+ We were able to say that, like, hey, we're moving forward on, the train has left the station on clear, we're moving forward on it, and that was the positioning of it.
+ And talking about, hey, what would this look like if we were to deploy it for you guys, what's the environment, get some information about that.
+ Our initial kind of scope was, like, okay, just for a White House deployment, like White House staff, of which, just scoping that out, I think there's about 7,000, 8,000 staffers total.
+ Because of the positioning of some of these people and the overall scope, what became clear in the meeting is that even within kind of White House, there would be at least three different server environment deployments, basically for different security perimeters.
+ That's sort of the gist of it.
+ So if you think about clear, there's the application side, and then there's the server infrastructure, and what we've told them is they don't need to run on signal cloud, they can run their own signal cloud, their own clear cloud, all their own stuff, totally private network, if they need to go that direction.
+ And that's kind of the baseline of operation that they want to run under.
+ So, very interested, they asked for some specific deliverables related to network architecture so they can start to understand how they would provision internal systems to run some of the software, and we would enable them in that process as we move forward towards a POC.
+ The other thing that became evident, though, is, you know, again, they're all trying to solve multiple sets of problems, and so as part of that, the scope potentially grows.
+ It might be easier to sell this into kind of a DOD scope sooner than a White House-only scope.
+ A little unclear, this becomes kind of a BD and a sales thing, but, like, we walked out of the meeting not knowing if the path of least resistance would be the $8,000, or the 8,000 user White House POC, or the 500,000 user DOD POC.
+ Could go either way.
+ And we need to be able to be prepared to do both, and it will go in one direction or the other.
+ From a, you know, percent close perspective, from our sphere of influence, I would say the percent close is very, very high because of the relationships that John has, the level of access.
+ It solves a very immediate need that they all, everybody head nods that they do not want to be, they do not want anybody running on Signal Cloud, right?
+ Like, that is just a huge security gap.
+ They're all in the room basically saying, well, I think we should all, we all have to assume that China is listening to every message that is being sent across Signal Cloud.
+ Now, I don't know that that's actually true, but that's the mental model they have, and rightly so.
+ They are obligated to add additional protections on top of that.
+ So, it's really a no-brainer for them to move forward with something that gives them more security controls than they currently have.
+ That is somewhat also independent of the archive requirement.
+ So, as you guys know, one of the things that we said is like, oh, we can also add a connector to basically archive conversations for NARA compliance and PRA compliance, which is the Presidential Records Act.
+ However, that's actually being litigated in the courts right now, and so the administration is fighting whether that's actually an obligation of theirs or not, but, so, and they kind of think it could go both ways.
+ They sort of, so it's a little bit of a quasi-feature right now.
+ It is good that we have a story for that, but it may not be needed, or it may not even be part of Phase 1.
+ That might be a Phase 2 thing that we enable, but the infrastructural piece is the primary.
+ So, there was that.
+ The other thing that I will add is, and I was a little surprised by this, because I thought Elon and Palantir had already done a thorough job of getting AI systems embedded everywhere within the orgs.
+ But, um, we, uh, had a second meeting with someone who's very high up in, very high up in IT and has comms, a lot of, uh, comms responsibility.
+ Um, so, I met someone else in this, either in this role or, uh, in certainly in the department in a prior administration.
+ I'll give you just one scenario.
+ So, the guy that I met previously did, um, did comms for Clinton.
+ And any time there's travel, uh, the comms team has a forward team.
+ Uh, going into a city, it's like, yeah, going into a city, it's like two weeks.
+ Going into a more exotic location, it could be a month ahead or more.
+ So, Clinton, for whatever reason, I don't know if it was a press tour or what, he wanted to go to the Grand Canyon.
+ So, what year, what year are we talking here?
+ Two, two thousands, early, two, the nods.
+ Like, that far back?
+ Okay.
+ Late 90s here.
+ So, uh, long story short, there was not good cell service in the, uh, in the Grand Canyon at the time.
+ And the president is always with the nuclear football, right?
+ There is a naval officer and a suitcase and the button, arguably, in the, in the suitcase, more or less.
+ Uh, he has to have multi-channel communication at all times.
+ 100% connectivity.
+ So, the story I was told was, Compstein had to go in, build a cellular network in the Grand Canyon with one, in one week, uh, so that he could do a tour and, you know, do some whitewater rafting in the Grand Canyon.
+ Um, anyway, that type of problem, every time there's a trip.
+ So, you can imagine how many hundreds of employees they have that are just doing travel logistics and communications.
+ Um, it is a, it's a highly manual process, although it's very templatized.
+ It's like a slam dunk for Claude Cowork, basically.
+ So, we were talking about some of the AI stuff that we were doing in the energy sphere, comparing notes on what some of the challenges are in the logistics sphere.
+ And, uh, they just, they don't have access to AI tools right now.
+ Palantir have not helped them, or Elon hasn't helped them with AI in some of these specific use cases.
+ There is an opportunity for us to kind of demo some of the AI stuff we've done for EOS, maybe changing the data sources a little bit and actually helping solve some, like, travel logistics-type use case scenarios.
+ Um, I, I think it's 100% in scope, actually, for what we've contemplated for some of the AI interfaces.
+ It's just a slightly different domain of, of data.
+ Um, so, anyway, that sort of came out as another secondary opportunity here, which, again, our competitive advantage largely as a company right now is access, uh, to be able to get contracts, to be able to talk to decision makers inside government, um, and to get our foot in the door.
+ And so we now need a, now need a product capability that can deliver into those opportunities, uh, but yeah, please.
+ So, the problem isn't primarily with the physical, like with planning, like with them as well with things?
+ It's being able to combine information.
+ So, the, the challenge is, is that you've got information in different sources, but it isn't confidential, so what you've got to do is try to bring it behind the firewall, bring all these together to then, as Darren says, put it, as, you know, put it together through an AI, like, oh, yeah, this is what's been done before, these are the best hotels, and this is, Darren, Darren explained it from private.
+ I just visualize it in the layman's terms of, this is a way of putting all the different ingredients together that don't get to be together, that reside in people's computers or in people's heads.
+ So, I, I, I see that, I mean, I feel like, are we able to, doesn't that have some really energy?
+ Um, we have to solve this exact same problem with the EOS AI.
+ Yeah, I mean, planning, right?
+ Mission planning.
+ Yeah.
+ Uh, hey, hey, we want, you know, we want to, we want a mission, we want to have a hundred drones visit this location a week from now.
+ Pull the weather ahead of time.
+ Pull the comms infrastructure.
+ Will we be able to piggyback on top of existing cell networks?
+ If so, who are the top providers out there that we will assume, AT&T, like, again, like, give, give us a lay of the land there.
+ Uh, the distance requires a stop-off point for refueling.
+ Like, what are our options for refueling locations, and how long should we, we apply for?
+ Uh, will we need to go through multiple recharge cycles, um, to complete the mission, or will one cycle do, like, it's kind of the same thing if there's people involved.
+ Uh, it, it, it's just not, it's just not that, it's not that far afield, right?
+ Yeah, I agree, I guess my question is, we're concerned about, like, sort of a frame-making thing, but we're not concerned about that.
+ If we market ourselves as energy, how does the same energy relate to all of us?
+ It's, it, it, you know, people, we market clear as, like, it supports our energy software.
+ It's a common communications infrastructure that ties everything together.
+ Sure, words to me, I'm not, I'm not, I'm not, I'm not, I'm not, I'm not, I'm not, I'm not, I'm not, I'm not.
+ So, it's a fair point, right?
+ How do you market something that's disparate here, disparate there, disparate there?
+ But I look at it as, we're bringing behind the firewall, information sources, it is agnostic.
+ So, while we're focused on energy, because energy is a number one player, these are just ancillary pickups.
+ So, we've got a question to ask, like, hey, in a meeting, we're going to send 20 people to the Grand Canyon.
+ What do you do?
+ That's the kind of question, does it ask you some kind of...
+ Uh, yeah, well, for the, for the main mission is that a VIP is going to be in the Grand Canyon.
+ Give me a dossier that covers, tells me everything I need to know so that we can build the project plan to send the forward team,
+ and they've got all the equipment they need when we pack the planes.
+ And it's not we, it's the, it's the person that's responsible for product.
+ All we're trying to do is bring the disparate information to them.
+ But, uh, more along the lines of, like, it seems unrelated.
+ In the similar sense, uh, the whole thing that I would develop, or I am developing for Bolt,
+ for, uh, mesh network, uh, or capabilities.
+ I've gone deep down into it.
+ While it's not necessarily exactly EOS, it is a pillar that EOS will sit on.
+ And so it's a problem that we need to solve regardless.
+ So you're saying it's like that?
+ Yeah.
+ I guess another question is, like, if there's something like a very cool project, is there any, besides, like, any concrete things, like, if you build this, you know,
+ or is it just, like, just how it gives entire business models to exactly this?
+ Yeah, so, so, um, yeah, so you guys are, you guys are asking the right questions about, like, the business dev side of this, the product positioning side of it, the branding side of it.
+ Uh, a couple of data points come to mind.
+ So, it would, wasn't Twitter just acquired by SpaceX?
+ Wasn't that the little love that just happened, effectively?
+ So, this question of, like, what can each company do, and, like, what's in scope, like, like, what, what would, what would Elon do?
+ And, and explain, explain why Twitter is strategically valuable to the SpaceX IPO.
+ Um, okay, so, like, there's a big, like, expectations of five years ago, like, we've had a little bit of a reset in, in, in that regard.
+ Um, uh, there's also anti-Tesla sentiment, right?
+ Like, if we were to roll out Sapphire Energy Grid Management, like, the headline would be, not Tesla, right?
+ Like, that is, that is the, like, not, oh, you're not required to use Tesla batteries, and this is not Tesla software, and it's not Tesla.
+ Uh, there is also anti-Palantir sentiment.
+ So, uh, Palantir is putting its tentacles in a lot of different aspects of the government, and so, uh, there is desire to have multiple AI platforms, and, you know, like, I, I can tell you, kind of, the teams that we were talking to feel like, A, they're, like, weird, a little weary of Palantir, potentially, uh, and also feel like they might not be able to get the kind of attention that, anytime soon from Palantir to solve their problem, right?
+ Like, like, Palantir is solving whatever problems they've decided to prioritize, and this department might not be one of them.
+ So, if we can get in there, that, that kind of creates an opportunity.
+ What about what they were talking about since the government is?
+ They weren't mentioned, so I don't know, um, you know, um, so, so I, I don't know, I don't know what the saying all of this is.
+ You know, Anthropic is, kind of, famously been added to a blacklist.
+ That's going to be in courts, um, which, which, which apparently is a personal vendetta issue, not a, not a technical issue so much, but, okay, wild times.
+ Is this a planning feature?
+ Is this going to be a feature for you?
+ For its own products?
+ ZRX?
+ Or over in the US?
+ The, the, the deliverable, the deliverable is like a demo, right?
+ So, like, imagine we just do, we've already got the bones of a lot of this, right?
+ Like, we've got some MCP servers to DSIM type stuff.
+ We, we can link in MCP servers to weather and, like, Lindsay does, is doing travel planning for John, right?
+ Like, uh, we, we can, kind of, create some of these scenarios, uh, the gap for, so, so again, I think the deliverable is a screencast that shows a couple of mission planning scenarios.
+ If they're energy centric, that would be fine.
+ If we can, kind of, get closer to the specific travel planning scenario, that would be maybe a little better, but, like, some, some, something, something in that spectrum is good enough for right now.
+ On that front, uh, we need Claude by end of day tomorrow, uh, in, in, uh, for a corporate license.
+ I want, I want to, I want to get, make sure everybody has access to Claude desktop.
+ Um, open AI, I, I, you know, I have licenses personally to Claude and, and ChatGPT.
+ We have a corporate license.
+ Yes.
+ Claude is kicking their ass in about three different dimensions, and the tool, the tools are not, they're just not the same.
+ Um, we have the open web UI stuff, so, like, we have the ability, we have the ability to have our own web UI and use our own LLMs.
+ We need to keep expanding that capability also.
+ But I want to, I want to get Claude in everybody's hands.
+ Co-work is, like, I'm, I'm hearing, like, what this scenario is, and I'm, like, I can solve this in a couple of days with co-work.
+ Like, I, that, that was what I came out of this meeting.
+ I'm, like, God, this is just not a hard problem.
+ These guys aren't exposed to, sort of, the full range of tools.
+ They're, A, they're really busy, but, like, they're also, they just don't have time to experiment with some of this stuff.
+ But, like, I was, like, this is a problem I can solve with Claude co-work today, just by wiring up off-the-shelf MCPs and a couple of custom MCPs.
+ Yeah, but I'm guessing that they won't allow access, like, that kind of question.
+ Like, you don't want to tell, like, hey, Claude, by the way, the president's going to go to the Camp Canyon, it's a huge security.
+ So, so, so, so, right, so, you have to, you have to bring, you have to bring your own LLM, but the workflow, to show that the workflow can be fulfilled, that's the environment I want to.
+ Like, I, the, the tools integrate.
+ What, say it, say it again?
+ Well, and ultimately, again, they bring their own LLM.
+ Like, the LLMs, I just am not worried at all about, we're going to be able to run the LLMs completely in-house, like, on-prem.
+ And, uh, one way or the other, one way or the other, it'll be, it'll be possible.
+ The LLM isn't a game factor.
+ It's actually code mode and tools integration and sort of what the overall workflow integration is.
+ So, um, but I, I went back this weekend, and I'm comparing TechGPT and Claude, and it's, Claude is just markedly better in a variety of scenarios.
+ Workflows are a good example.
+ Uh, Gmail integration.
+ So, like, you can do Gmail integration in Claude Co-Work, and you can do Gmail integration in ChatGPT.
+ In ChatGPT, like, I've, I've run a whole bunch of scenarios.
+ Like, hey, help me, like, auto-archive emails that don't really require my review.
+ I cannot get it right in ChatGPT.
+ I, I've tried multiple times, multiple ways.
+ Claude has, like, nailed some of these workflows first try.
+ Uh, and it's just, they've just built a better tool.
+ I want to make sure everybody here has access to the better tools and can sort of, we can have more conversations about subtle differences between them.
+ Um, and how they perform.
+ It also gives you Claude code.
+ So, you know, like, if you're, if you're doing terminal-based coding or whatever, you can switch between Codex and Claude code.
+ And, again, I think tools are better in some cases than, than others.
+ So, I want to get that in everybody's hands.
+ Um, so that's very much top of mind.
+ Um, the other, so, um, coming back to kind of the, the cycle time here, uh, we're in the middle of a sprint.
+ So, the sprint kind of ends, end of this week.
+ We'll go into planning on Tuesday of next week.
+ How, I guess, let's talk about kind of linear usage and the status of linear across projects, um, per last week.
+ So, I know, Danny, you, uh, did a demo Wednesday or Thursday?
+ Yeah, one of the days.
+ Okay, so, uh, you want to kind of talk about your usage.
+ How, how up-to-date is linear per Aries right now?
+ What are next steps?
+ In terms of defining what next steps could look like.
+ So, to me, that's, like, putting in tasks to future sprints.
+ Um, that, that one hasn't been important enough.
+ Yeah, so there's, like, no priority assignments and tasks.
+ I think, uh, knocking out the requirements.
+ I feel like the team members should generate their own tasks that they want to pursue.
+ Like, whether it's, uh, looking for cost items, I think, to integrate to satisfy the requirements or not.
+ Yeah, yeah.
+ Okay.
+ That's not, that's how I'm thinking that way, it kind of feels like, you know, in the master's, you know, I mean, versus having stuff, like, shut down and it's built.
+ And we could, it's written in a manner, it's shut down and stuck down and it goes, whatever.
+ So, we, we, we, we have tasks to find for this sprint, which is this sprint is not super, uh, doesn't have a ton of tasks that just, like, come up with requirements.
+ Yeah, go through the, uh, through the project materials.
+ There's a ton of tasks that you can pick up, um, I'm separated by, uh, in the labels, like electrical or motor and mechanical, um, and then I just asked the, what do you call it?
+ The linear agent, um, to sign up to you guys, so, you already signed all the tasks in English, so, but I think it's, like, picking and choosing from there, or at least reviewing them to see what you go in the future, uh, sprint search, in this case, the cycles.
+ Okay.
+ And then I also enabled the estimates feature, so, like, you could put, uh, like, weights to your tasks in terms of effort, um, I haven't really talked about, like, standardization of the zero to five scale, so I included zero, because there's some things that I just like to make for, like, tracking that I follow up with, but they, they're not really much effort at all, um, but I was thinking maybe, like, an analog could be, maybe five is a whole sprint, or maybe five is
+ Yeah, I was assigning some points this morning, so I wasn't really sure what the goal for them is, I also wasn't totally sure, what's the standard with, um, if I have sub-issues in an issue, do I get the issue points and the sub-issue points?
+ I think so, but I'm not 100% sure, I guess, I would say, try it, and then let's see what, uh, it looks like it, I did, and it adds them all up, so, like, if there's three sub-issues that are one point, and the main issue is two points, then it's five points.
+ This kind of makes sense, because it's possible that after all these other issues, there's still some more, um, to the benefit of the issues, but anyway, yeah, uh,
+ So, just looking here, just quickly, at sort of what's, what's in here currently, so, uh, ARIES, ARIES-CASE, I can see, uh, looks like there's about 30 to 50 issues here, ARIES-PAC, uh,
+ ARIES-CASE, a little bit more, okay? Okay, and then, I mean, again, this is kind of, maybe everything, a little unclear what's in, in scope for this sprint versus backlog, uh, that's the most, so, like, right now, I'd say that's the most important thing, is, like, everything goes into backlog, once you bring it into, like, in process or next up kind of thing, it, it will get auto-scheduled for the current cycle, um, which we'll, we can take a look at in a minute.
+ Um, C2R, uh, we've got a couple of notes in there, but haven't kind of filled that out yet, uh, Wolverine, let's see, so, only four issues, only four issues there right now, um, EOS demos.
+ So, Jasmine started doing, Jasmine and me started doing the, the linear for EOS.
+ Yep.
+ She's doing the demos, thinking about that.
+ Okay.
+ I've cleared all the issues for the foundation part.
+ Okay.
+ I'm gonna sign it between me, Lucas, and Mario.
+ I don't know if you guys, I don't think I've ever reviewed it, right?
+ No.
+ Yeah, um, but, uh, I think, you know, uh, feel free to see the stuff that I assigned you guys.
+ Because, I mean, it's all stuff that we're working on that I know you're working on, you know, and I know that you chose something like, but, um, you know, I think, uh, you want to flesh that out a little bit?
+ Okay.
+ So, yeah, and I would say, you know, the planning phase here, the planning and the replanning and the, kind of, um, grooming of the backlog, so to speak, really there needs to be collaboration.
+ So, uh, you know, get everybody in a room, get everybody in a Zoom, talk top down, um, we can drill into this a little bit more and sort of see what the scope is.
+ Like I said, I would expect at this point, for Aries, the main milestone for the end of the sprint, right, is the requirements.
+ All the requirements that I, like, if I could get everybody in a room and say, what about this, what about that, what about that?
+ There's a lot of, like, unknowns right now.
+ On Friday, like, I'm hoping there are no unknowns.
+ And we know how many plugs and ports there will be on the box.
+ We know if we're going, you know, leaning towards COTS or we have to build a BMS.
+ Um, USB-C ports are used, can be used in parallel or if their power level will vary based on how many devices are plugged in.
+ Um, where the, where the box actually fails.
+ How much electronics need to go in the case.
+ Like, again, high level requirements.
+ These are just big quick questions about what we actually are going to need to build.
+ Not, not how we're going to do it, but like, what actually is going to need to be in there.
+ I'm hoping all of that is done.
+ Um, for, for EOS, I guess, uh, I, I, a little less clear what our end deliverable goal is for the end of the sprint.
+ Um, what's, what's the consensus on, on milestone capability there?
+ You guys can weigh in, but in my mind, me, Mario, is sort of, I think established that we sort of wanted our, our Dora, Swiper, and the tools, modules, all, and it's just not been recognized, but working very well, um, as they will in the U.S.
+ So, what, what's the capability, what's the user story kind of capability that goes along with that?
+ Basically, um, you can, you have a list of 60 prompts from Jasmine's front end that you can ask.
+ Um, they route through my tools module to the, um, the, the swiper module, which has the models and the databases, and then it shoots fake data right now to the front end.
+ Things like, oh, how many platforms am I connected to, or something, that may be a query that you make.
+ And that, sort of, functionally, fully through the AI stack.
+ On the other end, there's also an LLM provider that I'm not so familiar with.
+ Yeah, so, for, bigger, bigger, bigger example, right, if you want to be able to, you need to be able to, you need to be able to connect them.
+ You need to be able to, you need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ You need to be able to connect them.
+ Maybe, um, for the user story side, maybe an example.
+ So if you go to the Aries case project, um, and then go to the overview of it, um, I put
+ some user stories in the description.
+ So I try to make myself as the military operator, um, that's who the user is.
+ So I want to be able to charge my radios.
+ I want to charge my laptop with your PC.
+ Um, I, I know this might sound silly, but this to me drives what the requirements are
+ and how everything should connect together.
+ So I want to charge my laptop with AC power, um, my ATAC.
+ That's an Android tactical, whatever the hell.
+ Power my PC, my AC powered networking devices.
+ Cause I saw there's like these people make these products.
+ I think it's called like, ah shit, everything.
+ But anyways, it should connect multiple data layers together.
+ So comms seems pretty seamless from a usability perspective, but something needs to power it.
+ And to me, this is the case.
+ So I put all these cases on here, even like turn the lights off, um, for nighttime operations.
+ So I, I think by putting the things that I, as a user would want to do, it, it drives the
+ requirements that need to happen to this project.
+ At least that's a perspective balance.
+ Cause I was like.
+ A hundred percent.
+ Yeah.
+ A hundred percent.
+ So, uh, so we've got, we have a persona defined here.
+ This is a military operator.
+ Um, we have a general operational area charging.
+ Uh, you could theoretically write like nest this, um, right.
+ So this is the charge group.
+ I'm not going to, I'm not going to make that, but I like, I would have been happy with either,
+ either one of those formatting choices, um, to, to kind of nest these because like, I, I,
+ I would argue that you do want to, you do want to nest, uh, from the perspective of this.
+ This is requirement.
+ Like I like to, and I don't know if I can do numbered outlines here in linear.
+ Right.
+ But like, this is 1.0, this is 1.01.
+ And like, again, if you're in 1.0.0.7.4, I know what area I'm in and we can then, you
+ know, you can converse about functional groups very, very easily.
+ So I definitely, I do like the nesting.
+ Um, but yeah, this is, uh, this is mandatory.
+ Like we cannot, we can't have conversations really about a lot of things that we're doing
+ and priorities without a, the personas being really well defined and then having some really
+ concrete, if simple use cases.
+ So, um, sorry.
+ So tying this back to, can you kind of reiterate then what the user story or use case is for
+ the.
+ Well, our goal for the end of the sprint is not a fully functioning EOS.
+ So I feel like, uh, you know, the user story would be, I want to use EOS to manage my
+ fleet and do all these full planning operations and stuff like that.
+ That's not our goal for this sprint.
+ That's, that's a, maybe some of the sprints that we do.
+ For this, the, or to put the user story into scope of what we're building is a user should
+ be able to hit a prompt and it could go through the whole chain, come back and actually give
+ you back a reasonable answer.
+ Okay.
+ I mean, that, that's an integration.
+ There's a lot of integration work in what you guys are doing right now.
+ Yeah.
+ Okay.
+ So we gotta, we also gotta think about fundamentals and foundational stuff.
+ Like we still can't do off.
+ Uh, we still don't have, uh, so, you know, in, in general, uh, and I, I talked to Jasmine
+ about this a little bit.
+ Uh, I asked her to start working on UI components, like a UI component library, completely non integrated,
+ right?
+ Uh, we need a, we need a, uh, ontology wheel that is totally generic, right?
+ Like it's not, there's no notion of an ontology wheel.
+ It's preloaded with prompts.
+ Well, I would argue they're not even prompts their skills, but like a preloaded ontology
+ wheel.
+ We want to be able to, if the ontology wheel is useful, we need to use it in a whole variety
+ of scenarios, right?
+ Uh, the, the, the mission planner ontology, like it's a tree, so you can overload it with
+ a lot of stuff.
+ But like the fleet scenario ontology wheel is different than the, uh, campus or, or facilities
+ management ontology wheel, right?
+ So we have at least two cases.
+ It needs to be completely parametric.
+ It needs to be loaded with data at runtime.
+ Uh, so that it renders properly and has capability.
+ So we need an ontology wheel component.
+ That's completely dumb.
+ And then we can integrate it in a variety of scenarios later.
+ Uh, I, I'm really, uh, I understand that this was a flow because I know you guys were
+ doing planning on this from even like my first day.
+ Um, we have to take a step back because the user story has to be like a developer.
+ Like maybe it's like a developer can do X, like really micro, micro tasks, micro capabilities.
+ And then we're going to build up integration stuff comes at the very end.
+ Like whatever integration has been built is not going to be the integration for the actual product.
+ More likely than not.
+ Like kind of demonstrate, we're demonstrating that it's possible to do the types of integration,
+ but I would be shocked if the integration model you guys have come up with survives.
+ Once all the foundational authentication stuff, network topology and infrastructural topology is finalized.
+ Like there's just a hundred decisions and choice and sort of system characteristics.
+ They're going to pop out before we know, we know what the end environment is.
+ So I would think about integration as last step stuff.
+ Uh, the next sprint for sure is going to be foundational blocks.
+ Um, not with no integration.
+ What kind of view this is foundational.
+ I guess I don't really understand.
+ I mean, what are you, the authentication.
+ Sure.
+ I understand that we, we need to get that set up.
+ I mean, I don't know how to do that.
+ I think that's more Mario's peer view.
+ So like what kind of thing would you have me do, for example, or, or the, just from the AI.
+ I'm just not getting that.
+ Um, I mean, I'm having your software engineering back, back, back on stuff.
+ It sounds like maybe you want us, which is what we're doing.
+ It's what we're missing.
+ It's, it's, it's, it's, the problem is it's what we're missing.
+ Like it's like we, we part of the problem right now is we have an imbalance in terms of like skill,
+ skills match to the foundational stuff that we need, which is a little bit of a gap.
+ And we have to figure out how to solve that gap here in the new.
+ Lucas are well capable of doing software engineering.
+ I mean, back end stuff kind of, I mean, in my mind, I think that's what we're doing.
+ I mean, Jasmine's working on the front end.
+ Um, and Josh, I think sometimes to an extent.
+ Uh, but the back end sort of being how all of these pieces connect, I view as what we're doing right now.
+ Okay.
+ All right.
+ Well, I don't want to, we, we, there's a bigger, we can have a bigger conversation here.
+ Uh, within the context of linear, like, again, this was the first run.
+ We literally had it for four days as a planning tool.
+ So, um, want to make sure everybody is comfortable in the tool.
+ It is all, all of the grooming and the work in linear should be distributed.
+ It should not fall on one person's shoulders more than, than others.
+ So, uh, I want to make sure that people are using it.
+ I want to see linear more, you know, expanded.
+ It looks like it's pretty limited in scope in a couple of areas.
+ And I know there's a lot of stuff in people's minds about stuff that we need to build.
+ Um, we will do more planning.
+ We can do more this week, sort of plotting out some of the waypoints, I think, and milestones
+ for next sprint and the sprint after that.
+ Cause I think there's some clarity now on, on, on looking forward on some of this.
+ Um, and, and, and we'll put more color on this conversation.
+ So I, I have more thoughts, but we've got to put it in a broader context and it's kind of a
+ different topic.
+ Yeah.
+ Yeah.
+ So, okay.
+ Um, all right.
+ Any other questions for me before we kick off?
+ Uh, so, and it seems like here went well, but when would it be a fine line on whether or
+ not they're actually going to put their money down?
+ Uh, I mean, I, I can't say, uh, the clock is ticking between now and November.
+ So November 12th, uh, like for them to like write a check sometime between now and December
+ and November 12th.
+ That's the midterms.
+ Election day, baby.
+ So they have, they have budget.
+ They have budget to burn and they have to burn it before the midterms when theoretically
+ they could run into secondary approval problems.
+ I mean, I know it was a guesstimate, but they don't guesstimate it at the end of April.
+ You think that's so feasible or is it possible that they're going to make a specific effort?
+ Um, I think, I think there, there's pieces of this that they could, they could initiate
+ something very quickly.
+ Um, yeah, it's, it's possible, but, but again, I, I'm not going to go on the record and say
+ what, what, I'm not going to speculate about it.
+ You get there's stuff like within our sphere of influence and what's not.
+ And a lot of the risk around this project, particular stuff that's way outside our sphere
+ of influence.
+ Um, so.
+ Yeah, that's, that's, that's, that's in the loop right now.
+ Okay.
+ Okay.
+ So, uh, if Lori is available, um, so anyway, I'm going to coordinate with Lori.
+ I definitely have catching up to do.
+ Um, on Aries.
+ Um, on Aries.
+ So, Liz, you're back.
+ Liz, Danny, Justin, Mario.
+ You guys, um, like, please dig in today.
+ Like, end of day today, I'd like to have a decent picture of finalized requirements.
+ Um, I'd pretty much like to make a decision on Dallas by end of day today.
+ Uh, I, I, I'm leaning towards a thumbs up and yeah, like potentially giving it a try.
+ Um, so.
+ That's good.
+ Uh.
+ I would like to see.
+ Yeah.
+ We can talk.
+ Okay.
+ Um, um, Tony, Claude.
+ Yeah.
+ If you can work with Lindsay on getting that, um, a corporate license on that and getting
+ that unblocked.
+ And then, um.
+ Okay.
+ And then, uh, yeah.
+ And then, hopefully, before end of day today, we can loop back.
+ What time are you leaving this afternoon?
+ Four.
+ Four.
+ So, okay.
+ Let's pencil in three.
+ Uh, to do as much as we can last hour.
+ Good.
+ Okay.
+ All right.
+ Thanks, everyone.
+ Happy Monday.

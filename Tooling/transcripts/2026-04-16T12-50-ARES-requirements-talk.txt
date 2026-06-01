@@ -1,0 +1,635 @@
+ are you guys gonna do a COTS BMS you know what's your plan for this what's
+ your plan for that which is very different than requirements oh really
+ yeah I was under the same impression as what I think what you guys were doing
+ which is locking in the requirements yeah then you can see items are out there
+ exactly and I tried to explain that to him and basically we're just gonna get
+ their requirements done and then try our best to do the high-level system design
+ stuff but see where we get yeah okay so case I broke it into kind of these
+ subsystems so case accessories would be like any types of dongles right now
+ probably the only thing we have is like maybe a couple charging cords but we
+ didn't really talk about that too much ports we did three USB PD ports on the
+ same they're on the same 240 watt circuit right guys yeah I think we're planning to
+ do that yeah so they're on the same 240 watt circuit we have three net warrior
+ ports uh one of the USB ports can be power in two to charge six nema 520s out one AC nema 520 in
+ uh and then this is a vehicle standard that they like a vehicle mil spec standard
+ connector that would be another DC in out for I see so um I would say for the third so maybe
+ at the highest level you know this is the external IO panel yeah I think there should be an internal IO
+ panel too that provides power at least that's like relative to the concept design this was uh more for
+ like leaving your devices inside the case uh while it's charging so you could have like
+ the lid closed just because um like if it rains or whatever
+ yeah we talked about the input port for AC I would leave it generic the thing is like I haven't looked at the specs for nema 520 but I don't know what the voltage rating is like I guess if it's 250 volt rated then it's fine but if it's not um it's one of the requirements is uh able to charge from global AC
+ oh I see oh I see like whether it's uh 120 or 240 in both frequencies correct so so that's like that's a question mark is we don't know exactly what this ACN is
+ yeah so I would leave it generic okay cool that's a good good question thank you so that is another thing we talked about is having
+ internal charging ports and whether or not that is necessary yesterday we kind of thought no we don't need that um so so your your opinion as to why those are helpful is if you want to charge something inside the case with the case closed
+ uh huh like let's say you like leave put your phone in there or whatever and you can leave it charging
+ do we have space inside the case you think like well in the other one there is a lot of space
+ do you mean like that pelican case the v1 or the keck no the one we're looking at right now
+ the keck one or whatever yeah oh wait does this come from a uh requirement that was like said by sha or come from like the the document or the contract it came from previous dudes
+ uh like internal to the team or like previous guys out like external internal to the team got it yeah
+ so my thoughts are we should try to make the case as small as we can and not leave extra space for who knows what
+ to be charged inside but if you're like i don't know i guess this would be a rather
+ this would be like a mechanical kind of question of like is it a lot harder to do that i guess on the electrical side it doesn't matter
+ no i don't think i don't think it's a yeah i think it's a like do we see that as being a useful feature question
+ yeah i'm just thinking in terms of like power electronics um like a 2500 watt inverter is still pretty big
+ and so i i think your overall the case is going to be large because it's like you're packaging and
+ cox mppt uh cops like dc ac inverter um hopefully it's like bi-directional so maybe it can have charging
+ function but if it doesn't have a charger then you have to put in like um the pico grid has a similar unit
+ it's a ac dc charger um what other things would need like the microcontroller needs to live in there
+ for in inside the case to control so yeah yeah yeah the microcontroller needs to live in there um
+ yeah that's kind of it whatever power electronics we need to like
+ switch between all the ports and have all of our like hmi cutoffs and like there's a fair amount of
+ switching i'm sure in terms of yeah should we do in they seem to be okay with the size i don't think
+ there was any arguments about it that's why like i think it's advantageous for us to build something
+ that's larger just because like it gives us more like no one has any problems with the size and as long
+ as it's not crazy heavy that was a problem that they had was how heavy it was overall um yeah it gives
+ us more flexibility on packaging i was going over the notes that uh i'm jumping ahead too far i feel
+ like i need to just dial it back a little bit no no no i mean let's go back to the inside of things
+ yeah i mean ultimately the the pieces that go inside are going to drive the size
+ so yeah no i i agree so ac in the six six neva 520s okay uh yeah i think that's solid i was thinking maybe
+ it's a lot but i don't really know it's too much like i was thinking somewhere between four and six is
+ solid um the usb c pds uh that's good is there is there no way for the ports to all be bi-directional or
+ that's like because of the like multi-port topology or something because of the multi-port so uh
+ typically um pd chips uh they they need communication with uh whatever device that
+ they're plugged into or in order to even get pd functionality
+ so is that affected by direction they all have communications because they have to negotiate
+ voltages yeah uh uh a device will be the um uh what's the name a device would be the the sink
+ and the other one will be the source uh typically sources uh or i haven't looked too deeply into it
+ but typically they are assigned as sinks or sources oh okay not just i'm asking because like my laptop
+ it's like every usbc port nowadays is um like sink and source or i have this little like 90 watt hour
+ anchor charger and um it's got two usb cables that are part of it and then a usbc port and they all
+ have um same source capability i'm gonna put that as a note to look uh deeper into see what that looks
+ like yeah on the electrical side there's no problem if they're all in out maybe you don't think that
+ adds extra like on the electrical side like like the cabling will be the same really yeah i'm i think
+ it's a firmware kind of yeah my my assumption is that there should be a chip that i can just configure
+ in firmware to be either or yeah or right yeah i think maybe some more research on the pd protocol yeah
+ in terms of the quantity of ports i i was like biased towards four but three works too uh i think
+ it's it's a good number to have the reason the reason we chose sorry you can keep going my bad
+ oh the net warrior side of things i don't know three seems like a lot um i'll say just two
+ i'd be okay with that the reason we chose three for each is because like the case we have right now has
+ has good space for six ports between net warrior and usbc so if we make instead four of those usbc two of
+ those net warrior that feels like a uh like a good balance to me it's good to me okay cool yeah if we're
+ wrong it's okay because uh you know there's changes that could happen yeah did you say for the nemas uh did
+ you say six or did you say four to six for your what i think four to six sounds pretty solid like four
+ external and two internal but i think i like i looked at the case like the the uh kek water whoever made it
+ it's got like an insane amount of yeah yeah it's bananas it is so that's how i feel yeah i would say
+ yeah i guess however many we can fit uh because if we're wrong we could just adjust it the the only
+ tricky part is like you guys you know like you have all these ac um plugs or receptacles on one circuit
+ yeah it's uh as long as i guess we put verbiage on there what the maximum power capability on the ac
+ side is i think we'll be solid yeah i think so as well and that reduces complexity for our end
+ okay so the the nato connector i was thinking this is something we could not put into the case
+ if we don't need to and we could just do it via dongle that's what we were thinking one of the his
+ asks is uh he's like captain shaw specifically asked for the ability to charge from 12 volt to 24
+ volt and those are the car batteries yeah and then um the other and and the nato port that's on uh the
+ military vehicle so to me maybe we could just do like the accessory side detector sets to do these like
+ you know alligator clip versions uh that's exactly the same track that justin was on a dc port instead
+ so the dc port's only an input and it's just like a like x uh dc connector it's not a specific dc
+ connector like yeah like maybe it's like a like an anderson power pull product or something okay
+ so dc just a dc port yeah and it's just in because one of the big dilemmas that we had was um being able
+ to jump start 28 volt vehicles like the the sizing of power electronics to be able to do that would
+ be like pretty ridiculous yeah to be i'm assuming that you need to provide like in the hundreds of amps
+ yeah i i would yeah i would say approaching probably thousands thousands yeah north into the thousand
+ yeah because like i was just thinking of the cold cranky game equivalency of like
+ uh lead acids oh yeah they're approaching a thousand amps yeah
+ uh and um the other one was an mppt um i don't think he specifically asked for one but we were
+ always planning on putting an mppt in there so the idea was that like the mppt also can serve as the dcn
+ yes uh so yeah because like to your point uh we were looking for uh i was looking for areas in the
+ contract and in the uh captain shaw notes for mppt solar charging capabilities um i couldn't find any
+ but yes the as far as using as a uh charge controller like so like like so that way we're going to have
+ arbitrary dc in loads or that's the only thing that i can think of for uh arbitrary dc charging use cases
+ yeah but i guess we kind of did that by saying we're going to put in a generic dc input
+ so we did these go that mppt yesterday
+ if we put the dc input then we'll we'll fulfill the nato and the mppt
+ i think so yeah uh so i'm a little confused on what so you're saying uh mppt still does live inside our
+ box liz or it lives outside the box and just gets plugged into the dcn i'm saying that before supporting
+ the mppt explicitly was in our requirements but now we're kind of generalizing it and we're just going
+ to put like the dcn and kind of like how putting in the dcn helps us support the nato
+ capability it also helps us support the mppt capability okay but we do not have an mppt inside
+ is that what you're saying danny
+ uh sorry i didn't hear oh well essentially um we uh dscoped the mppt uh controller
+ oh well if we can dscope it i'm fine with that too yeah i think it would make it easier on rn
+ and just in terms of getting you know there's less stuff to actually implement and put in the case and
+ wire up so uh another thing i don't think we're all aligned on right now is whether or not there's
+ ports on the inside so danny's team ports on the inside um like i guess it doesn't it doesn't add
+ much complexity for our from either of your ends uh like a cabling thing well it adds it adds more cables
+ uh for me it just adds more like space required in terms of i think usb has some stringent like
+ uh it might have some electrical requirements you know but a cabling it might have to be more
+ stringent than like ac so for ac i don't mind like the usb protocol i might have to do research on that
+ well i think the only thing the main reason like danny's use case of like charging your
+ phone and stuff like that on the inside would be probably usbc on the inside is the more important
+ one i'm still on so when it comes to is does it say anywhere in the contract or captain shaw
+ or anywhere in the documents that this was even mentioned um i think danny you said that it was a
+ plan for right that came before it came in from an internal discussion yeah basically uh they talked
+ about like putting wall warts you know like the acdc adapters yeah and being able to plug it into those
+ ac ports inside and then closing the lid so they can transport it so there's like a an area where there's
+ just blank space where you can put devices on oh yes um but it's also like the ac charging is um the
+ walmart side is maybe for radio systems too like where they don't maybe they don't have native usbc
+ yeah i see i see but they still want to be able to put that kind of stuff in the in the case in the lid
+ you got just little stuff got it okay so so uh we don't have to have it in there it's just like
+ you know if you have six ac ports i i feel like it's just like you could just take two you know
+ duplex and just shove it over there or or run two singles it's just a packaging exercise it yeah
+ yeah i'm fine with it i i mean yeah i have to consider having a space for that stuff on the inside
+ too and i don't get i would say if it doesn't fit uh we could just leave it outside yeah i and this is
+ much more of a you you guys question i'm not too worried about it so i'm not worried about the space
+ of the plugs themselves it's more like do we have any space in there for like whatever radios or whatever
+ they want to charge and i guess like right now in the current current configuration yeah but like
+ well not necessarily radios that they'll put in there but it is it's an example but they're like
+ all those laptops yeah they could charge phones and laptops and apex there's okay uh yeah i'm thinking
+ that to me like the ac ports on the inside eventually are just going to be like a relic of the past and
+ then it'll just be all like usbc stuff so that's what my dream is because like 240 watts is like
+ pretty juicy yeah yeah so like are we good with maybe putting uh two usb c ports
+ on the inside and that's it we can do that you can say that for now yeah so we're saying two out two
+ in uh no i think we're saying all bi-directional right all my direction inside outside oh yeah i mean
+ inside outside oh gotcha yeah two out two in that sounds not fine to me whether it's two out two in or
+ yeah i'd be okay with that what do you think danny oh so two usb c ports on the inside and two usbc ports
+ on the outside yeah wow whatever the split might want to be as long as it's like uh that's tough just
+ because like for like um dirt and debris getting inside the usbc port you know like you could totally
+ dump your phone into uh water and uh it has like a water detection thing going on but um yeah i just
+ worry about the dirt on the outside well they'd be like capped connectors like they're not everything
+ but but yeah i guess even when you take the gaps off people don't plug them back in yeah no i agree
+ so so you're thinking all of our net warrior and usbc ports live on the inside yeah yeah oh all of them
+ i see yeah because because you're not wearing it like you're just charging your stuff up
+ uh what if what if it's raining like the case isn't water they would have to fit inside the
+ case in the case be closed right i think that's just going to be a problem that we have
+ so what if we do like one of each on the outside and then
+ three on the inside three usbc on the inside one net warrior on the inside
+ you think it's fine let's give it a whirl yeah okay just give it a whirl all right i like that
+ let's give it a whirl where it's to me ultimately i guess that
+ the don't super characters on the outside or inside maybe just overall quantity and um we can see if he
+ likes it or not i think by having him in both places you can be like we never use the inside one or we
+ never use the outside one maybe this opens a door of possibility it's kind of like a an rpt effort in
+ stability yeah okay yeah yeah i like it i dig it yeah yeah all right cool then let's get into the
+ probably more important stuff so then on the inside is power electronics which i haven't populated this
+ but it's like an ac dc bi-directional inverter um and then
+ it's like like in my mind i just call this magic like power logic but i i don't know you know what
+ the technical term is for that and and by by that i mean like
+ the bus to each individual pack and the bus to all the different ports and the bi-directionality of
+ that um is there a better term for that system then i love the 48 yeah 48 volt dc bus
+ so that's only from the pack interface right
+ uh-huh and this will probably connect fly out to all the other devices that run off the 48 volt so
+ um i i guess like whatever not mppt but the dc in device um the batteries the bi-directional acdc
+ the inverter um and then i'm assuming the usb cp stuff is going to tap off of this somehow yeah yeah
+ well then uh network is going to tap off of this somehow so it's probably going to be like
+ like dcdcs that live there whatever the abstraction is called um anything else
+ well they're going to need to be something to like what's called power the micro tube yeah that's
+ where uh based off of the packs like the we i can get powered directly off that 48 volt bus with just
+ an smps oh really just like just directly i mean there's going to be a lot of filtering and decoupling
+ on the board but yes i mean it's not going to be it's not going to be directly powered by it but
+ with an smps yeah i mean uh the modern modern smps smps is uh with chips uh also prefab boards they do a
+ pretty good job of setting down the voltage okay do you okay
+ so this is this is all of the power electronics that we need oh you want to smps right oh smps yeah
+ say what's that again uh switch my pap supply and that's where the controller yeah it's for
+ the mode controller any any of the low voltage logic circuits
+ okay all right we're good anything else what about uh like
+ so we we have three usb pds on one 240 watt circuit like the balancing between those just happens
+ within this box and whatever this ends up being no okay so that yeah good question justin it really
+ comes down to i think what our total output power requirements are relative to the batteries
+ capability like the aries packs like a single aries pack to be able to support it like say for instance
+ we designed the aries pack to support all ac and tc loads then we don't need to have something that
+ manages uh where power flows to everything we can just kind of let it do its own thing yeah but
+ uh if we don't have enough power that comes out of the battery pack then we need to have some sort
+ of strategy of like derating things maybe there's ways to like turn off inputs or regulate inputs to
+ a lower power level yeah that's what we were talking about especially with the say they're utilizing the
+ usbpd at the full 240 watts um to be able to say like okay we're going to throttle the usbpd so that the
+ ac inverter can actually achieve the wattage it's trying to put put out yeah yeah yeah yeah to me we
+ have enough ports on there that there's going to have to be some sort of voltage regulator
+ uh oh also like also like the logic not just a voltage regulator just brings the voltage from this
+ this way to that but like some sort of logic that would that be dynamically on like the same board yeah
+ i have a question for you guys uh yes some of these devices are they are you guys able to like
+ um throttle their power consumptions at all um when it called for the ac inverter i haven't looked into it
+ but when it comes to usbpd yes also looking at the uh the asos meeting from uh march 27th uh it looks
+ like it was stated that the field test power draw was around 7 800 watts just shy of it at 1695
+ uh they were and they were powering like starlink computers and radios and it was for about 2.7
+ hours so basically our output target range is sub two kilowatts and we're looking to get us right
+ around uh 4.6 kilowatt hours out of this battery pack which i think is very doable with the if because
+ we're going to be providing uh four packs is that right but but only two at a time only two at a time
+ so that would be three yeah but they'll be able to like hot swap is the idea right so that that
+ way they can reach target with hot spot ability and i think it yeah i think out of the eval of this
+ like if they find out that it's like not enough power at least we can have an explanation that our
+ architecture will allow for you know three ports or four ports or whatever addressing of numerous battery
+ packs yeah yeah the it was stated in the uh in the notes that they want run time for at least six
+ hours yeah yeah yeah it's just like yeah i think the concept is okay okay um yeah uh the other thing is
+ on the cell side so with a with the aries battery pack a single one uh running the uh samsung 58e style
+ it has the so continuous discharge rating is 2c uh what that means to us is you know this is like
+ a nominal power thing but it can do about 32 50 watts so at least like the stealth cell stack can
+ support a lot of load um it's just really kind of like the thermal side and uh the other associated
+ power electronics if they're capable of handling that load too and there's also going to be some loss
+ between the cell and actually what comes out there's also going to be some like loss as you're saying
+ power electronics it's the it's not going to be able to output the entire thing because some
+ energy will be lost with heat so yeah we get all 3200
+ um yeah yeah we're definitely going to have a delta v over here yeah yeah so in terms of the kind of
+ power electronics that need to exist in the case i think we have it covered yeah i think so too
+ this voltage regulator what's which ones what devices are handling the dc in
+ uh that's a great question yeah well it needs to be something that brings back into the question
+ the mpvt controller then or or well just something similar right similar yeah yeah dc to d dc to dc
+ charger which um those exists i mean renergy is a really popular brand for this um i believe that
+ we'll be able to find one i'm not i'm not worried about the form factor for that okay cool yeah as long
+ as we have it included in here i just don't want to forget about that kind this is kind of a quick
+ general question this voltage regulator module and like all of our switching logic that's probably
+ going to have to be custom right i'm thinking yes uh yeah like voltage regulator like step uh step down
+ smps no which part the part that you know connects all of our usb ports oh yes absolutely yeah that's
+ bar and does the logic between yes that that will have to be custom i don't know how your micro
+ controller will yeah interface with it like interface with that i think that will have to be custom too
+ yes okay so it'll be like i'm thinking like a custom yeah power regulator board yeah that interfaces with
+ the input and also with mario's code yeah and the output and whatever regulation he's gonna do on the firmware
+ cool yeah it leaves a lot of uh flexibility with firmware um did you have a next point i have one if you
+ uh yeah is it is it within that same no no it's a it's uh completely separate going back to the power
+ electronics side you guys are talking about a few custom things one was what does that do could you guys
+ talk about some sort of like custom oh uh handling about like array effects and shit or no uh no um
+ handling the oh actually we need to talk about that but not not quite yet um right now we're addressing
+ the uh usb pd uh control in terms of uh stepping that down and also reg or regulating power but that
+ drops us into uh that's how we're going to deliver power where how we're going to turn power on and
+ off for each pack that's what i i mean just like the general like electronic logic circuit in there
+ oh yeah just just the logic not the power delivery you guys meant like some sort of power distribution
+ uh controller or something yes i think that's what i'm talking about are you guys talking 48 volt bus
+ are you guys talking about different buses 48 volt bus i believe is what you're talking about yeah
+ uh oh i don't know is there is it possible to not have um anything doing like our switching or
+ control on the 48 volt bus is if everything has the power capability for it and like we have uh fuses on
+ each what about we wanted a charging mode that either does cascade or does uh parallel or like that either
+ charges one at a time or charges both at the same time i guess yeah yeah for that one i was thinking
+ that it would be the vets inside of the packs oh oh i see i see it's just communicating over can
+ yeah that that makes a lot of sense that also takes off a lot of uh a lot of burden from our
+ end okay so there's no so it sounds like there's not a 48 bus needed or not not 48 bus logic switching
+ not no logic yeah that's what i was hoping for but that's it's kind of like leveraging you guys like
+ yeah this is possible because normally um for yeah i build one of these um power station systems with the
+ mppt uh meanwhile ac dc charger a uh dc ac inverter uh with like grid pass through and 48 volt battery
+ packs of four of them wow just like we were making but uh basically in terms of like the power distribution
+ unit so we had a just a neva enclosure and we had like half of it set up for like uh dc side the other's
+ parts ac side friction we don't have wide range ac input um we only have like i forget what was at
+ eastern island but uh yeah we didn't have any like smart logic there yeah and if there was any kind of
+ thing it was like we had all these items were jade rail mounted so oh just hot block them we we did
+ need to have some stuff to control i think uh like inverter turn on right i think there has to be some
+ logic like you said things to turn to for example down down regulating voltages i don't know if that's
+ the right term but like some sort of logic for that right like in yeah i was hoping that like because
+ i was i want this to be all a cosplay too i think we're all on the same page for that one yeah but
+ there's usually like enabled pins and i was hoping that uh yeah they actually you know mario can tap
+ into that with it with this micro yeah you're saying on the ac inverter yeah like ac inverter if we want
+ to turn the outputs on yeah yeah or i don't know what the usbc pv side looks like in terms of like
+ cost availability but i'm assuming there's like an enabled thing that can turn on the outputs i'm
+ imagining that you know what i think that it's uh in my best interest to go to the warehouse and get
+ that uh bms and start talking to it see what's available and get through the documentation yeah
+ i think for the items that we have here though i think this is solid what about um real quick uh
+ we talked about wide range ac input is the inverter going to accept that or do we also need like an ac
+ input module i think the dream is for the inverter to the bi-directional one to deal with that accept
+ wide range input and output you know single like 120 uh 60 hertz stuff yeah that's the dream if the
+ dream cannot happen then uh it sounds like ac chargers but okay cool so that's a dream at least i i'm
+ hoping that it can happen so do we feel settled here uh one last one that i want to uh touch on um
+ so shaw asked in the meeting what the coldest environment we can expect to operate in was um now
+ the minus 60 c uh target that has been referenced a lot in sapphire's own like in our own internal
+ marketing um that was just developed internally that was not actually based by in anything that any
+ question that anybody asked um shaw from what he said in the zones that he's been wanting to operate
+ in the coldest it gets is minus 30 looks like now do we even want to support that because this is just
+ a prototype i personally don't think we could we need to target that but i just want to make sure we're
+ on the same page on what temperatures we're targeting so yeah i i feel a lot of difficulty is going to be
+ in hitting those really cold temps too i think so as well and and i think one of the ways maybe we could
+ get away with not doing extreme cool is by saying like well you know the ultra cell technology is
+ going to be the thing that lets ultra low temperature operation happen i would agree with that also i think
+ yeah we build a battery that just operates at normal operates at and uh like obviously it has to hit like
+ at least zero or something yeah like just whatever the market rate is but uh yeah we could say these
+ are designed targets but if we miss the targets i don't think it's the end of the world but i was looking
+ at like uh at least record temps for the base that third asos is at it's like something right something
+ in alaska um hold on let me look at the name i think he said minus 56. fort wayne right it said
+ the coldest was like minus 54 or something i mean that's cool yeah so i i looked at uh the uh historical
+ data so yeah that's the coldest that it gets it averages usually on a rare like incredibly cold
+ nights anywhere from minus 30 to minus 45. the mil spec uh 810h um so that spec is usually down to
+ minus 51 c but these i think we can all agree are temperatures that we should support it on v3 how
+ about that yeah or combine yeah yeah yeah combine c2 arc with this yeah probably put some insulation on
+ the pack right yeah insulation is fine we still do heater and stuff because i think oh you think we
+ still do heater i was just gonna say insulation i don't think we need heat i think below zero
+ do i think things start to not go too well yeah well we have a thermal chamber yeah yeah they definitely
+ like in terms of discharge capability um you could usually go to negative 10 maybe negative 20 but in
+ terms of charge capability it's like absolutely no charging yeah yeah we're gonna break we're gonna
+ break that got it we're gonna break it if we don't have it so we still do need light heater i think so
+ yeah so you know unless we say that i worked on a military program with polaris and we had heaters in
+ our 48 volt batteries there too okay cool yeah i think we're gonna need to have them but i think
+ we could just say like these are the targets we generated this is the technology that goes towards
+ it but you know we can't do this like infinite feedback loop uh iteration or an infinite iteration
+ loop it's like this is the target that we set and this is how the methodology of approaching it but
+ if we come up short we just explain like you know what needs to change yeah cool all right we i think
+ we're okay here right i think so as well what what temperature do we agree on negative 30 or our
+ design target oh design target oh good point i was just gonna say so the yeti right now is what um
+ captain shaw has his uh benchmarks against uh the yeti can operate in uh in zero c
+ oh okay uh but barely as far as i was able to get reviews on it it's not the best so i think
+ negative 40. yeah they don't it's a camping it's a camping tool yeah so it's not the best i i think
+ it's an easy target that's why they want something from us is because like the limitations of this you
+ know like prosumer gear okay yeah to me i feel like i don't know should we should we set a number or
+ should we just say it has a heater and then i was gonna say i think we should set a number but i
+ think we should think one of you guys were the ones who said it but like look at it towards being
+ like the goal okay like all the requirements are full too uh because we're in the proto stage and
+ i think our goal is minus 40 then okay if our goal is negative 40 because we have a goal
+ negative 40 we have to put a heater in yes and if we can't get it to work in negative 40 we try because
+ we put up here we put a heater in yeah um i think if we just say it works at oh i was going to say
+ that we just tell them that it uh it uh performs better than yeti sure you know what are we talking
+ about yeah that's true that is true there'll have to be some software firmware stuff in there to like
+ when it's getting low like yeah it's fine that's just temperature sensor and well yeah make sure like
+ hey like you gotta charge this so you still have enough charge to use the heater but yeah there'll
+ be something oh yeah oh uh oh wait let's uh close this out on just the temperature the temperature
+ part so we're gonna target for zero degrees celsius because that's what yeti can do and we are gonna
+ target having heater and then target minus 40. target minus 40. yeah oh well we'll target minus 40. that
+ sounds good so then yeah heater and everything that comes with that yeah okay uh understood we'll close
+ that part out um i don't think we need to to go too much here oh i guess danny we can update you
+ on hmi what we're thinking um okay and yeah let's start with hmi so hmi you know how there's those
+ nice little switches on the front um yeah and there is an e-ink display and there is um those five leds
+ we're gonna keep all of that we might add a couple extra switches in there just for like future
+ capability um in terms of the touch screen on the inside we're not completely sold on it we might
+ make it like i think yeah i think that a touch screen sounds stupid yeah we agree we're in a green
+ instead in cold weather dude you're running gloves and most gloves don't come with like a little uh
+ touch screen interface on the tips like like maybe bougie gloves too uh i don't think the military's got
+ bougie gloves for everybody we were thinking the same thing so uh we're gonna have maybe uh display
+ in some sort of like squirrel wheel or just like some way to navigate through menus if you really want
+ to just for like yeah yeah totally future capabilities um and then like the things the switches are for is
+ there's a dc bus cut off to the batteries there's an ac out cut off just cuts off all the nema ac out
+ um there is a dark mode uh there's a like a power on off just for kind of the case and the screens and
+ whatnot and then and and that would be the inverter too and then there is a switch for uh
+ what am i missing so you talked about the oh oh for the two different charging modes
+ actually or is that on the screen oh like that actually i think we talked about to be on the
+ screen yeah cascades on the screen interactive display so that they can like use a scroll wheel
+ or whatever to choose it on the menu oh we should bring back the ball uh trackball but where the ball is
+ embedded did you talk about that yeah you already talked about like a hard disconnect to the battery
+ right yeah so like like a master safety switch like a battery disconnect yeah yeah and then but also
+ separately another one to just like turn on the module yeah yeah so like uh like a physical switch
+ that's uh interrupt so it's gonna have like you know current breaking capability uh then like a software
+ switch for on yeah yeah exactly yeah dark mode switch you guys said that the ac out switch yeah i think
+ that's good maybe like dc out so much too i don't know you don't see the ac out here did you
+ oh well dc out switches like i was thinking like the usbc and that warrior ports like maybe low voltage
+ dc ports putting them on or off whether they're discreet for each one or all of them i don't know
+ i think like my ecoflow device has switches for every single output types right and then for the dc like
+ the battery the dc switch uh i don't think that's really needed yeah so i'm thinking like an ac out
+ switch so it's it's only the ac out one yeah um i don't see a weight requirement on yet do we know how
+ heavy people are targeting the case um i'm just gonna look at it yeah so the current case i think weighed
+ around 138 pounds and they said it was heavy that sorry not the not the current uh the v1 case yeah
+ they sent out to 30s austin by the way it said it's heavy um if we have two batteries in there yeah the
+ target masses are about 25 pounds of pump so that's like 50 pounds of batteries and then i think if we
+ shoot for like a target of like 50 pounds that's good how can we shoot for a target oh just the case
+ itself is 50. yeah yeah the thing is like i i don't think we'll be able to do a true weight target just
+ because like to me the weight target is there's a to find a lot of stuff yeah yeah we probably are just
+ gonna end up doing what it what it does but to me the weight target is there's a mil standard for human
+ factors and it's it has to be be able to carried by two people yeah so there's a okay yeah i gotta i
+ gotta find out what that number is um as far as some targets that we can uh spec out in relation to
+ yeti is that the yeti with the uh with the battery and cart is about 77 and a half pounds or so which i think we could
+ comfortably hit and the whole idea between behind this is that it's modular so that you know the
+ are we counting the weight with the two batteries in it or without it right like when danny was saying
+ what 50 pounds he said without he means without the pack got so okay cool just want to make sure so 50
+ pounds without the pack already gets us in a good ballpark that would make us 200 if we add the battery
+ oh damn those bastards that gold zero yeti 3000x it's an nfc battery isn't that what we're gonna do
+ yeah it is but it's like it's it's super light compared to uh all the other competitors that run lfp
+ yeah the lfp is the like the eco flow that we have is lfp mario mentioned the weight i was like holy
+ yeah that is incredibly light i think we're gonna be heavier than the yeti
+ well hold on but we have wheels and we're modular yeah i was gonna say we're wheels modular we have
+ longer uh longer run time and we have interoperability okay i think that we won't win on the weight but we'll
+ win on other stuff yeah yeah okay also i mean we're gonna be on par with energy density in terms of uh
+ per pound how much power we're going to be providing we're going to be yeah roughly about the same
+ okay um so what are we talking so he's talking less than 50 pounds for the case
+ i think we should just do i don't think we should have a target yeah i don't think so either it'll be
+ what it is we should be at least the same as b1 okay so 80 pounds okay okay i'll say just just for
+ the case okay sure sure i'll write that down just so they know what we thought about it um all right
+ control module um mario i'll probably ask you to fill this up a little bit let me see what it looks
+ like on here yeah we don't need but i don't think we really need to talk about it here yeah the control
+ that'll be mainly of me endeavor so that's fine uh and then pack interface is probably mostly me but
+ it's just where we decided not a blind mate connector and there's yeah there's signal in dc and i think
+ that's kind of all that needs to be talked about there yeah that would be sweet because that the blind
+ main thing is it's really tough yeah it's just unnecessary i think well it's it's a badass feature
+ it's nice yeah it is a badass feature but i think the actual doing of it is going to be monumental
+ in terms of what requirement that
+ hit is that like a uh what is it the safety or the ingress for blind mate yeah for blind mate it's just
+ like it's just he's abuse yeah he's abuse okay okay yeah yeah that doesn't really match uh here's a
+ question does the case need to be off when you're hot swapping batteries the case i hope not okay
+ because i want to be hot swapping anymore yeah that's cold swapping at that point you know i did i did see
+ um on mario's document about hot swap and standby time i think to keep it simple um our definition of
+ hot swap is like you have to keep one battery that has some amount of energy in it installed and you can
+ hot swap the other guy like one battery has to be in there because to me there has to be some sort of
+ energy accumulator to keep the loads powered yep uh and if you let the energy run out or you pull both
+ batteries out well unfortunately that's on you yeah exactly that's like i'm plugging the device easier
+ for us yeah yeah then we don't have to put like an internal battery or some other energy accumulator
+ and have to drive like meet some time requirement i'd rather just take it off the table because if i
+ was like hey how long would you how would how long would you like this to last while you're
+ hot flopping if all the batteries are pulled out and you put new ones in i'd be like longer than it
+ takes you to install a battery and then some and then it's like you know you get kind of pigeonholed
+ into having to put uh energy accumulation on board that can satisfy that time duration yeah i agree hot
+ swappability zero ms because it would just be uninterrupted yeah it's uninterruptable yeah and
+ maybe uh software helps you there with some notifications but to be yeah software yeah went into low power mode
+ because yeah yeah i think that's a good one and then in terms of like you know hot swapping of the
+ battery yeah mario you have to work some like logic to be able to like figure out which one to pull down
+ yeah and how to transition over because i think it's going to be tough because like
+ you know you have these you have some bus voltage and then you could potentially be putting in something
+ that's at you know max back voltage which is like 58.8 and your bus voltage is low it's like how do you pull
+ this thing in safely is there a way to like jump so mario is there a way to like
+ smoothly pry into the bus at a higher voltage uh so that's gonna be on me to check out for these bms's
+ so because that's what i'm more worried about because these uh nominal voltages be for the uh battery packs
+ is going to be anywhere from like about 50 volts to what is that 46 volts yeah uh it's gonna be anywhere
+ from 35 to 58.8 yeah yeah well so essentially i'm right now i'm banking on that whatever bms we choose
+ has the can bus interface that can where i can control externally via can the current limiting so that it
+ doesn't matter what the voltage uh delta is i can just say upon uh like or just basically say like
+ when on pump first connection uh current limit and then ramp up from there because as long as the
+ initial contact is low current i don't think there's much to worry about what would be the device that
+ does current limiting yeah so inside of these bms's i i don't know about the ones that we've chosen but i've
+ seen bms's that have on the fly current limiting capabilities via cam
+ really i've only ever seen it through i don't know if the ones we got or something i don't i
+ this is an area i don't really know about that's the thing i'm i'm open to suggestions
+ the other part is um in which the bus voltage is continuously monitored and i'm not entirely sure
+ what the handoff would look like or what the best way to go about this so again i'm open to suggestions
+ but essentially somehow charging or discharging the bus whether it be a a an accumulator on the bus i hope
+ not but to be able to match the voltages and then within milliseconds be able to switch on and off with
+ the switching uh in solid state uh drivers i think that's possible but again this is an area that i'm
+ looking into currently yeah yeah that's why i just i just referred to like um like liz and then you
+ about how this like how to like soft engage into the bus yeah just because like you know for
+ for coming online to the bus um especially without uh any kind of like power distribution unit um you're
+ gonna need to like pre-charge into the bus just because of like the you know bus capacitance and
+ you know all these devices that are on the bus you know they have input capacitance and um the amount
+ of current that flows in is like pretty extreme um you know it could be in order of thousands of amps oh
+ yeah depending on yeah so i i'm just really think about that of how like things pull into the bus
+ i think the hot spotting thing is kind of tough yeah it's uh it's what i'm actively uh working on
+ right now and researching okay yeah cool yeah i was just yeah i was thinking like
+ like to me liz is like uh the mega ee in here yeah yeah okay yeah uh with that uh being said oh is
+ there uh what's next so to me it would be nice to also do a quick
+ similar rundown for the pack itself so are we done with the case requirement if we're moving on to
+ the pack i assume yes is there anything anyone else think about i mean i think this is solid i think
+ it's a very easy visual way to like look at what's going on yeah which is what like like internally like
+ we can continue to wash some of this stuff out next week but um this will be good for
+ darren wants us to present this to the group so they know what's going on okay yeah we can move
+ to the pack and also talk about the pack to case present to who just like the stand up team and the
+ standard like this he wants us to demo this yeah we're doing demoing this on friday so i remember
+ now you asked about that one i think uh justin signed up for that one yeah i feel like this is
+ this is all of our nope just you that's it no i'm happy to present no no i'm not going to be there
+ we're going to kick you in the fire come up with your underwear um right there next to you he's
+ gonna say that he did all by himself yeah whoa whoa wait hold on hold on that's what i'm saying
+ like i feel like this is all of our demos listen here uh did i not even create aries pack yet where
+ where is pack is that case oh why is it real aries wow it's one box dude hell yeah it's like oh wait
+ yeah i don't know if it's required to the low voltage pack but uh or sorry case but uh usually
+ you have to like i you have to discharge a high voltage bus in a certain amount of time yeah i
+ don't know if it applies to the low voltage shit because like you can't really get shocked by it
+ yeah yeah so and just throwing it out there so you guys can think about it thank you yes
+ all right pack so we're gonna have to populate this live so hmi is uh an e-paper display yeah and
+ uh user uh like user switches i don't think there's any no switches for the yeah for the pack guys
+ can uh i think you guys you guys know it it's got a pretty extensive docking we went through the
+ dscope together yeah yeah just um let me know when you're done with the pack stuff and i'll just
+ review that sounds good because i feel like we're i feel like we're all on the same page yeah we are
+ very much since it wait let me think i want to talk about the pack two keys i don't think we talked
+ about that relationship how they're gonna how they should you know talk to each other how
+ what yeah how are we going to do that i believe we were talking about saying that there's like it's
+ a physical cable inside the case correct me if i'm wrong that then connects to the pack
+ lord about that cable has like what is the cable going to do uh the cable has uh it connects to the
+ 48 volt bus bar with the two you know fat lugs in there and then it's going to have data lines and
+ those data lines it would be can okay yeah so are we are we settled on can for pack to case
+ communication i think can's going to be the best because it's going to be a pretty noisy environment
+ and what about um internal like pack to pack is that rs 480 or like how packs will communicate to a pack
+ like how does the pack communicate with itself i guess is that
+ not that's yeah it doesn't yet not can it'll be fine without it um the controller on the pack will just
+ orchestrate everything that the packs need to know
+ yes i agree um i will say just for a bit of ease like if it ends up being hard to find a cable set
+ that has like um shielded signal and like show the power uh just to keep the noise down uh because they
+ you know power and signal units coming together especially when the power is being pulsed like
+ i feel like there'll be a lot of bleed over directly to the can lines and so yeah at least what i've
+ seen on um multi-conductors like cables that do power and signal you know every element is like uh shielded
+ but anyways if to alleviate that if it's hard to find a cable that does it all uh we could also like
+ uh what do you call it uh separate separate them yeah yeah yeah i think it's fine oh a separate cable
+ for the uh data and the power yeah okay uh i'll leave that up to you guys safest from an emi perspective
+ we'll have like a dream of unifying all of it yeah that's safest from any of my perspective but i can
+ i can figure that part out and see what's out there yeah we'll get uh doing over the power lines good
+ good talk okay okay um cool that's all it has to do for a pack i feel like good and then i guess the
+ rest is me and mo need to talk about how it's all actually going to wire up any high level conceptual
+ operational things for the pack or i think we're pretty aligned there right i think we're pretty
+ in line with yeah i think so you think so yeah um okay i mean the whole thing is the pack is going
+ to have a bms that has can that takes care of the charging and discharging right yes and the pack can
+ be charged through a usb pd port right oh um that part by itself uh that can be done but i realized that
+ you know what uh let's put a pin in that because i got to see if there is a cost solution to that which
+ i think there might be but we'll have to see yeah because we need a charge to pack somehow yeah well
+ it could be in the case it could be through the same port that you know the case is interfacing with
+ but yeah that's what i was thinking but do we also have some lunch plans a lunch plan oh is there a uh
+ i was just thinking it might be a little silly to be like okay you need to stick them inside the case
+ and then charge them no no of course you need to pull the packs out and then put the other ones that
+ are dead and charge them of course but i could like i could also just uh give an accessory cable to
+ charge the packs through the same uh it doesn't have to be pd right well i don't know yeah i think that's
+ kind of a nice feature here's the difficulty of providing the cables it's like for the most part
+ it's you know like whatever you're hooking up needs to regulate to whatever voltage that the battery
+ packs at oh and if it's pd uh cccd charging uh and so they like you know there needs to be like a charger
+ basically that plugs to it yeah yeah one of those i'll throw this out there but uh maybe we can
+ figure out some interface that delta q uses i've used them in the past for uh 48 volt charging
+ applications um they're legit you guys can look them up they have delta q chargers and maybe we could
+ include those uh as like hey this is how you charge the battery packs if you don't have this we don't
+ have like a dongle live solution for it but you could use it to charge it i've used it for charging
+ uh forklift batteries and golf cart batteries nice and that delta q like you know interface would be
+ the same interface that you can plug in whatever you could choose whatever the outputs look like
+ for instance i use like uh anderson sp i don't know 60 or some baby one
+ but i guess i'm just trying to like high level define what that interface looks like
+ um it would need to be some kind of adapter like whatever high current connector that you have and
+ you you just need to plug that in over to like whatever the delta q side is it could just be a flying
+ lead uh the delta q though is they i think they have two versions a smart version and a dumb version so
+ like the smart version you'll talk to whatever you're charging i don't know what standard they use maybe it's
+ can't open uh for charging standards but uh the dumb version is that it just measures the line voltage so
+ that that also means like we need to have some sort of the harnessing that connects to the delta q or
+ whatever the charger is it needs to enable the um pack outputs or pack io just so you can charge from
+ the charger and the dumb method is it reads the voltage it has like a cable compensation value for
+ what the delta v would be due to cables at a certain load and then it would start charging it and so it's
+ kind of like uh travel error in terms of parameters
+ yep all right cool um thanks guys anything else yeah i think that's pretty much it okay thanks danny
+ sounds good all right danny take care don't get too sick
+ all right do you guys want to talk about real quick what we're gonna focus on for the rest of the day
+ um i'm gonna focus on the bms communication communication and pd power delivery for both charging
+ and output so for and then like you're gonna research basically usb pd for an answer for both the for
+ cots specifically yeah and like that that could be applied to both the case and the pack yes okay cool
+ um i think i'm gonna take a look into the bms as well to know what's inside of there you know if i can
+ reduce other parts of the board by having the bms have a ton of stuff in it yeah then so i think
+ understanding bms is possible in my yeah the b uh right now because part of the compliance requirements
+ is that we don't buy anything from china found out and the yeah the the bms that i saw yesterday
+ um that i've seen over at the warehouse is from china which that's fine for internal testing
+ but we i found another one uh from tennessee that i've been looking at yeah i'll send that one to
+ you i think that's our best lead right now because it handles everything that we need
+ does it do okay yeah it does i feel like yeah so yeah i'm gonna understand what's going on in the bms
+ and then from there add on whatever we need to to me there's one big blind area which might just be
+ me and my lack of understanding of electrical engineering but like in inside aries case we have
+ inside power electronics we have a node called voltage regulator module
+ power logic which we we talked about being like oh whatever is doing the either like down voltage
+ regulation and kind of just like combining all the different ports and figuring that out remember
+ that buck converter that we use for bolt yeah it's gonna be one of those but on steroids and way more
+ robust yeah so so like you like if darren asks like what is this you guys are like yeah i can i'll be able
+ to refer to a part number even like what i imagine is we have the packs they connect to the microcontroller
+ or whatever i want to use and then for example the microcontroller knows like oh there's only one
+ pack connected i need to down regulate the rest of the ports so it sends whatever it needs to do to
+ those like regulators and then like things those port down so i feel like oh there's two so whatever
+ someone chose something on the display also talks to that microcontroller yeah and does things to
+ those port so there's going to be like some microcontroller in there yeah yeah and then it's a pcb with a bunch of
+ configurable dcdc buff regulators uh well when you say configurable the logic that the pcb is like has
+ already made is the highly configurable part so like it can accept such a wide range like it could be
+ anywhere from like you know so it's just like it's a cots part that we're buying or don't i thought we
+ have to make a custom pcb oh we'll need to so for testing we'll be buying it for manufacturing when
+ we like actually get the final version because like my assumption is that we don't want to i don't want
+ the inside of this to look like bolt like what we have right now so no it looks like a bunch of perf
+ boards put together yeah yeah yeah okay so but i'm imagining for our first iteration it will be yeah it
+ will be it will look gross when we send it out to them it won't look gross okay but you guys have a
+ conceptual idea of what that needs to do yes what it looks like i'm imagining it'll be like what what
+ do you think you're going to use for your controller do you think you need to use like a pi or oh no i
+ mean this this is this thing doesn't need to have wi-fi it doesn't need anything else i'll probably use
+ i'm going to use an st microcontroller because i know that is approved for military are you sure
+ so he's going to use st microcontroller it's going to have a bunch of wires per floors whatever bucks
+ outputs and then he's going to put an input yeah to the packs this is like proof of concept yeah take
+ up this much space okay let's say and then yeah and then he like unplugged one of the packs yeah and
+ then now we measure the voltages or something and we see that something has completely changed on the
+ output yeah it's in another pack oh now we can have full power yep that's what i'm imagining and then
+ when you're like okay proof of concept done let's go make something on altium bring it all down to a small
+ board okay that's what i'm imagining all right sounds good uh i mean like something similar for the case
+ yeah i mean something similar for the pack the package inside the pack because i haven't really
+ thought about the pack one the case one well the case electronics looks seem a lot easier well the
+ pack is hopefully we just buy that bms and it bms does it all for us and also the connectors too oh
+ well yeah we got the connectors that's not part of the logic though yeah like bms and pd charging
+ so that that is a separate that i don't know if it exists yet in terms of being able to have a usd
+ port on there that does bi-directional charging and discharging so yeah so you guys are gonna look into
+ that that sounds good i'm gonna look into well i gotta i'm just gonna like do this like admin
+ and put all of the things we talked about in here do all the requirements make the different states
+ um and then i'll try to look into like the actual connectors we want to use
+ uh okay sure sure um i wanted to talk about i saw somewhere in flack which is so many messages
+ about brent and timelines and you like oh yeah i want to get on the same page about that yeah i don't
+ know what that message is do you remember exactly like kind of what it says uh yeah so he's working
+ with the uh customer to get a revised contract right yeah and i think you said you were going to send
+ like a timeline out yeah some sort of timeline estimate yeah i want to get on the same page before you
+ said anything of that yeah i'm worried i'm worried we take the timeline too short and then it's just
+ like oh like we'll just be here till 1am whatever yeah so uh yeah i'm just worried we don't we don't
+ compress it too much because as we said we're gonna have yeah perfect concept then we still need to
+ minimize it and we have to do that for the pack and the case and we have to leave time for debugging
+ yeah personally for me i like to like map out the different faces yeah yeah and put some timelines
+ for each um but if do you want to do you want to go rough numbers right now or do you want to like
+ rough numbers right now like i feel like we can get a prototype out in like this is with like just the
+ base level of testing like no certification testing i feel like maybe three and a half months
+ what do you think mario uh hold on uh i'm trying to find what you where where this was written
+ okay what do you think about so when you say prototype how big of a prototype are you thinking
+ i'm thinking that but it works yeah basically yeah it's exactly what he said
+ you think three and a half months including minimizing everything instead yeah i mean the because because
+ of the bms uh part where we're just going to completely outsource that and just by cots and i
+ think it should be fine so far i think yeah that's going to be a huge contingency yeah which you guys
+ are going to look into it but i mean from everything i've been able to see there's nothing that stops us
+ from doing that and if so the workaround that i'm thinking of in my head should still be fine for that
+ timeline because the main thing that i'm i'm not worried about the bms itself what i'm my goal to look
+ into is can it does have enough functionality that i can use over can to complete our goals and if not
+ because the main thing that is the 48 volt uh bus uh interconnect because i don't want to have huge
+ current spikes in there yeah now i believe even if it doesn't have can we can still accomplish it with
+ minimal uh uh minimal work but that's what i'm going to look for today if i can confirm that then
+ that three month variable seems fine yeah and i see so i feel like danny already mostly has a cell stack
+ designed and he already has all the tabs because when from that you need to be attached this is
+ already here i just might need to edit some things a little bit like but we have this cat design and
+ we can ask kek to make more right it's just like system integration and uh and testing
+ maybe we need to flesh out let me let me try to flesh out the design more i think everyone should
+ flesh out the design more and then we could speak a little bit better about the timeline yeah i'm
+ going to map out the timeline a little bit but yeah but but rough number like yeah i think like four
+ months is like reasonable and then also like getting stuff delivered etc like it should take some time
+ um yeah we we could say that i i think it's a little short on my initial thought okay but yeah i'm just
+ putting it out there yeah we'll put it in uh so more we'll break it i'll break it down and uh yeah once
+ we break it down into like individual changes oh it's going to take two weeks for this two weeks
+ for that two weeks like i mean then we add it all up because like just like randomly saying like i
+ don't know if it was random or not but like how did we get to that number yeah it seems like kind of
+ like right now the april 30th or april 30th is the deadline for v2 case right i mean from the old
+ contract uh i don't know the old contract is fucking nonsense like it's already going to be late no
+ well like the old the old contract like we just can't go up yeah right now the pop date which is
+ the end of the contract is sometime in i think it's late august which brings us to four months from
+ now and if that's what our end deliverable is is a prototype of this and that lines up pretty nice and
+ we're not disappointing them too much however our end deliverable in the original contract was like
+ cold cells inside this thing with the battery gear and the trailer and the trailer and it's all um
+ and the bike and it's all certified by uh those two parties so gotcha yeah that was supposed to be
+ due when like in 2026 yeah four months from the crazy yeah we're behind no no wait wait that's
+ that was probably like that was probably me that was like a super duper no way anyone was gonna make
+ that well when we signed the contract i'm sure they thought they had a chance of making it probably
+ like 2024 i don't know but like definitely when i signed on like no one told me you have to do all of
+ that so there's someone that already adjusted expectations by that by that time by 2020 okay
+ okay okay well all right so timeline tbd timeline tbd i'm not comfortable putting three and a half months
+ unless i know exactly how that three and a half months yeah yeah yeah yeah yeah okay that's that seems
+ fine by me yeah and i'll feel better after i get a deeper dive into this bms and go through the tech
+ yeah i think i think i need to put dives into like everything and get like a system diagram made
+ for myself and reviewed ran by everybody um okay yeah i think it's a lot of unknown still i mean

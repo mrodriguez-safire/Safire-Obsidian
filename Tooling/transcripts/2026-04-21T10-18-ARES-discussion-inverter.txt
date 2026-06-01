@@ -1,0 +1,176 @@
+ all right let's continue
+ um this also uh normalizes dc voltage coming in
+ uh we can move uh i don't know if it normalizes it going in but if not we might need an additional
+ component to do that okay so we need to figure that out let me double check right now so all
+ the one where the question is does it normalize dc voltage in
+ oh oh uh now my my memory is being jogged again so on a harsh technicality yes but
+ the uh dc voltage in is through the mppt controller which can handle a voltage range of 100 volts
+ to 480 volts dc but right sorry right dc input voltage okay that's for the photovoltaic input
+ i mean it doesn't matter if it's coming from photo photovoltaic which has an mppt built in built in
+ so we do have that yeah we we have it though we shouldn't think about it as a
+ feature because we're not we're not committing to this we are not committing to it and also we
+ shouldn't rely on it as a dc charging because of specifically that 100 to 480 volts yes we need
+ so it won't even rest yeah it won't register anything below that so it doesn't have like just
+ like dc no one won't dc input it does not happen so we have to do like a switching shit here to like
+ switch around this if we want to just send dc in right yeah we're going to need an additional
+ component i just feel like this has a shit ton of stuff that we don't we can we can also because
+ we're playing on taking apart the all-in-one inverter and make it taking the case off because
+ we're not just going to pop it right in yeah so we can take off components that should still be fine
+ we can is it easier to just
+ it might be easier to take one with only the components we need you know what i mean
+ i maybe there's one that at that point we might just yeah like just take the ac bi-directional ac
+ converter part yeah but anyways uh so in our thing right now right we have ac dc a priority so then
+ this isn't this isn't really a priority switch yeah this should just be no dc in going into the
+ bi-directional because we're not going to support that well it does well not directly not into the
+ bi-directional so what do these just have switches that have terminators on them switches that have
+ like like like if i send in ac and dc at the same time to our bus bar oh oh i see i see that's where
+ the switch is going to happen right there yeah right but if i send in ac and dc at this oh i guess
+ yeah because this one would just be terminating yes okay so uh and then this is the bus bar right
+ yes so here's what we have right now this for the purpose of our thing i think this is all the
+ electronics i need to show the alternative is
+ um
+ i want to make sure one thing
+ okay the alternative is we only have the dc in
+ i should use the same model we just have a dc in
+ this is a one-way ac inverter for output
+ that was another crack yeah my shoulders uh
+ i'll forget how this is i guess the port for ac in and ac out are different on this
+ yes they are not the same so that's how it's going to the ac out right yeah it did completely different
+ wire going to ac out and then this switch here has like a separate like
+ dc out right or it's summer on this one but yes that's generally the idea yes yes yes yes
+ the alternative is we just have the dc in i would even argue that this dc out should go right here
+ come out from the or the bus is the dc out everything should come from the bus
+ and this has
+ okay so there's a separate switch here it's like two cascading switches whatever
+ i think it goes
+ yeah
+ i'll allow it is it is it generally what we want oh here uh so for bi-directional ac so this is the d yeah you label this one dc out
+ right here click the dc out with the bi-directional input or the bi-directional ac
+ just for my own sake
+ what the hell does that all right all right i'll take it i'll take it i i do
+ so the bi-directional ac has an ac out and the dc out and the dc in coming from the case also goes to
+ the same switch so the we have two dc inputs to the switch right yeah so this is just a uh and that's to be able to choose where the dc source comes from
+ yeah that's fine okay so then that dc source once once we choose one of them because then we're going
+ to have this as an uh exclusive or relationship so they can't be on at the same time then the uh
+ once that that switch is chosen we'll have an output and it'll go straight to the bus
+ and with the bus voltage um this dc out we're intending on this dc out being able to power
+ like we're going to have a 12 volt output i think yeah i mean it's in here you have like
+ like another yeah like a set down circuit that's going one's net warrior and one's
+ pe ah i see i see then in which case i say yes we should or this switch unnecessary we don't we won't
+ need that um we can just tap straight out of the bus right here go to a buck converter and then have or
+ as many buck converters we need for the different voltage rails that i was talking about a while ago
+ so we'll have like a 12 volt buck converter for the 12 volt rail we'll have a let's say a
+ uh 48 volts or depending on which pd we're supporting if we're supporting the 20 volt one we need a 20 volt
+ rail so on and so forth so we can see what voltage rails we need and we can spec them out and spec off the
+ bug converters for that uh so this one's redundant we don't really need this one um okay then
+ how how does the
+ like if i
+ and so this just goes right here right direct on the line yeah directly on live uh
+ if i only have something plugged into ac this just won't pull because there's nothing plugged in
+ over here right if you plug it into ac out sorry ac out i want to i want to charge something with
+ an ac port no current's going to get sent this way because only that's going to be pulling it right
+ nothing here's going to be pulling it well uh this is going to be the like on the other side of this
+ is going to be the batteries right yeah so the battery will still have uh be powering this part
+ okay so but i yeah okay so but it won't be blowing from this direction here here's the use case is i
+ have i have my wall charger i plug it into the battery that's the only thing charging i have nothing
+ plugged into the usb ports power is going to flow uh so it's one of the water i'm not charging the case
+ it's charging oh oh okay got it got it and i plugged in something here so power is just going to flow here
+ and it's not going to flow here simply because there's nothing asking for power yes yes yeah
+ if there's like no pd anything connected to it uh no sink then yes you are correct
+ okay um all right so this is this is how we have it right now yes the alternative is there's only a dc in
+ and that uh and that uh probably has to have some sort of
+ normalization this has to have some sort of normalization too
+ oh that was an n uh dc in yes it might have to be like a boost converter built into a boost buck where
+ we have to it'll have to be a smart one like we'll have to uh like just as far as the implementation
+ goes and not really too elegant but like okay here uh sense a sense line this this line and this is going to go to
+ uh mc
+ and then we'll be able to control the normalization block to say what the output should be because it
+ depends on what the input is yeah but yeah that's uh that's an implementation thing i can take care of that
+ yeah well we're never going to be sending it
+ okay yeah well we're never going to send it keep going it sounds good no i was going to say
+ we'd never really be sending it like a hundred volts yeah but maybe like in theory someone might do
+ something i mean with a bit like that we should protect against it with this type of uh solution where
+ the dc in is constantly being monitored with the voltage sense line yeah um we can i could guarantee
+ that yeah yeah that if it's nothing in spec it won't do anything so that way we can be sure and you
+ know have it be safe yeah and we also protect the electronics on the inside okay anyways the alternative
+ is dc in normalization and then this is our switch
+ so it might actually be bus switch
+ um no
+ your dc out
+ fuck i think i might have gone brandon yeah here let's just i want i just want to model the same
+ thing without ac in oh this whole thing without ac in yeah oh okay so there's no ac or dc in there's
+ a dc in dc okay so dc in oh i see i see this goes to the bus definitely oh we still need a switch in between the
+ the look there even if it's not being used we'll have a switch right here for the dc output from
+ the ac all-in-one inverter we'll need a block right there so that if because if we switch to the ac inverter
+ dc output and there's no ac connected why would we you're saying the dc output coming this way
+ so this only goes to nema outlets right yes oh i read that as a dc in that's why to be used as for
+ discharging the battery the only way to charge it is through this dc input i see
+ um so is it as i mean it's not as simple as that is it or is it and then and then you're in dc
+ out is right there
+ uh on the bus on the left hand side it's going into the ac inverter is that the bi-directional
+ it's not bi-directional current only flows this way on this path because so it's an input to the ac
+ inverter got it yeah oh are you saying this is like so that's only an ac inverter it's not the bi-directional
+ one it's just a yes got it got it i thought you were making i thought this was it was the same one
+ as the bi-directional so you're just saying if we don't have the bi-directional one what does it look like
+ if it's just an ac inverter yeah got it is it is it a lot simpler that is a lot simpler because
+ there's no switching logic between the it cuts this part out yeah it also i mean this is a smaller
+ cheaper simpler more options part than this yes yes so uh and then the alternative here is like they
+ still need to be able to plug it from a wall outlet yeah right so then you just have an accessory that has
+ your uh it's only one way but it's an ac inverter this way that can also do normalization like it needs
+ to be able to take in yes uh so yeah
+ uh so the question that we're trying to answer here is which one of these is ac inverter or an all-in-one
+ ac inverter yeah like like should we just give them a charging cable to charge it with ac or
+ should we try to have that shit built in and like i'm leaning this way my main i'll say concern is
+ is is this charging cable gonna be massive like is this brick gonna be massive the i don't think so
+ yeah as far as the ac in goes the ac or the the componentry to get charging into the case where all
+ you gotta do is say plug and extend your cord into it like go to a wall outlet we have the the male
+ version of the receptacle on the other side so we can just put the female side in um
+ that component i don't think it's gonna it's gonna be nominal or um what would they call that uh
+ inevitable compared to the rest of the case it might add like a pound or two sorry what this
+ no no the um or this ac inverter that uh the ac inverter well okay a few pounds well this part
+ like i guess technically it's stored in the case right but like during use it's not
+ adding to the functionality of the case it's not it's not like built into the case right it's a charger
+ oh this is the cable that you're talking about yeah this is a charging cable oh then that comes
+ separate because you need to be able to charge your case through an ac wall outlet but the really the
+ case is only charging with dc i see yeah because the dc outlet too so it's dc in dc in both ways
+ i think that having the cable would be the might just be the way to go yeah the accessory cable yeah
+ if we see that it's like absolutely a bad idea for whatever reason down the line we can adapt
+ yeah so we're in agreement this one on the left seems better right yes okay we'll go with uh an ac
+ converter
+ convert yep that's a spell it um
+ okay you're yeah you're right it is an ac converter because it's going ac to dc not dc to ac yes
+ so we'll have a charging cable that converts ac to dc and that's gonna be the dc in right here right
+ yeah and ideally this charger we give two of them in the case
+ it's the same exact cable that the packets yeah i like that that's the second part of it too
+ all right cool i like it so that was one thing i modified the other thing
+ is i do actually think we should do
+ the uh
+ un 38.3 testing what's the certification what does that entail do you know yeah so
+ it only takes so we it's mainly talking about the cells themselves oh first so first off we don't have
+ to do the case because in theory the case doesn't have any lithium ion batteries right yeah oh it kind
+ of like has that that little one yeah but i i didn't do too much in depth but like quickly like there's
+ some exceptions because it's like one cell like maybe you know we make it removable so it doesn't ship with
+ it or like if it makes it so the case needs to be certified we probably just like remove that
+ functionality uh yeah like and then we back in yeah like the Volkswagen yeah exactly exactly um
+ but since we're gonna buy cells that are already un 38.3 certified certified yeah so there's only like a
+ couple things that actually need to be tested and it's pretty quick and cheap and makes it so like
+ we don't have to do the testing here uh
+ we have to do some like
+ altitude thermal vibration shock external short overcharge but to me that's stuff that like we
+ still want to do the minimal testing for this to be a safe product and to me that's stuff that like
+ yeah needs to happen anyways and it only takes like
+ a month and this way we can outsource it and not have to do it i like that anytime you say not
+ have to do ourselves i'm a big fan so i love your work i i think we should we should actually go for
+ this that'll change our approach a little bit in terms of we should focus on getting the pack first so we
+ can ship that out to get certified while we're developing the case yeah i like it but uh and
+ then we're not really going to do anything for this navy cert some of the stuff like kind of
+ is like uh similar so we can say like yeah it'll meet that stuff just because it has this certification
+ but uh
+ yeah so that's the other thing is i think we should go for that certification
+ all right i mean i'm unopposed to it uh it may has no impact on my work okay in terms of um like
+ it doesn't inhibit me yeah i guess i can still develop no matter what whether we're getting
+ uh whether we're getting it tested or not okay so now
+ let's uh
+ you are linear planning linear planning next yes
+ i have another question
+ oh

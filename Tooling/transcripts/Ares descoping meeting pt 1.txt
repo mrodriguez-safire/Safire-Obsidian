@@ -1,0 +1,1850 @@
+ all right uh all right cool how was lunch scrumptious good um also i tried to see if uh i don't know if
+ you guys are familiar with the manam it's a programmatic animation language like it and i
+ remember you talked about digital twins i'm like yeah let's see if we could just do a prompt and
+ see what happens about how energy flows yeah in the pack but it did a pretty okay job just starting
+ out like that was with no context i didn't give it a photo or nothing and it shows it being like oh
+ it's in parallel it shows which ones are going to be collected at any given time i mean this is
+ yeah a great first pass so but that was just a two three sentence prompt yeah okay but anyways just
+ looking into it just want to put it out there yeah i want to i want to hear more um all right well let's
+ take a step back so justin is getting trial by fire here thrown in this week um told him that
+ mike quit because he wasn't here yeah yeah he missed you way too much he was like if justin's not here i'm
+ so and liz is out this week on vacation she's drinking margaritas in cabo on a cruise on her way to cabo yes on a cruise on her way to cabo okay so
+ you always be stealing my phone if you want it you could just have it all right
+ two people that run nude phones dude yeah in the raw you've got it you've got it you have a case on
+ that or is that dude it's made of hopes and dreams oh yeah i got no case i got no case i just and it
+ didn't crack until recently you're not doing it right let me see that um all right so so we need to
+ build aries what is aries it is a case in four packs i'd say it said architecture uh power electronics
+ devices and energy conversion devices yes fair enough uh but is that does the customer reflect that
+ like like i mean i'm wondering how the customer would define it and know if there's any difference
+ between how we define how they define it because they should be the same thing right
+ yes yeah so so you had a call friday a week ago with the captain shaw call so i guess can you share
+ the i'm gonna grab a drink can you share the highlights
+ do you know if a wrap came back from oh yeah uh oh it's it it's all right it's on the table out there
+ it'll make it back and fix that all right i'm gonna go get the key while you're doing
+ can i share this thing with yeah a windows machine yeah oh yes yes i think so i don't know how
+ but you can figure it out right mario do you know what button he pressed there's got to be a
+ screen share somewhere yeah right now he's running a freaking mac too well mac's got it easy
+ here try down
+ Oh no, Dave is the other one, Dennis is the big one
+ Oh sorry, let's use Dave
+ Yeah, Dave works
+ Always a laugh-up
+ Always block
+ That'd probably be such an effort to unblock him
+ Wait, the hair on the icon is hilarious
+ You like my sweet cat there?
+ You know, give me a 3D spin
+ Shit!
+ Hold on, I don't know which button to do what on
+ I'm like, trackpad incompetent
+ Trackpad's miserable, I don't even try
+ Oh yeah, I don't put the trackpad on that
+ Okay, so we had a meeting with 3rd ASOS
+ That's the 3rd aircraft support something something
+ They're part of the Air Force
+ And we talked with Captain Shaw, it was myself, Al, and Mike
+ Is he the contracting officer?
+ No, he's the T-POC
+ T-what?
+ Technical point of contact
+ Oh, okay
+ Yeah, which he's not actually the T-POC, he's like the aggregator T-POC
+ Sure
+ Because, you know, he basically said, I am forced to do this
+ He said, I'm forced to do this due to the needs of the Air Force
+ And so I represent these guys
+ So, um, should I go with the historical too? Maybe this context will help
+ You know, Sapphire has that true thickening electrolyte and they're basically trying to find application where it could work
+ And so a lot of them involve, like, uh, like body armor replacements
+ Typical body armors that are used at least for, um, like, I don't know, soldier level is, uh, ceramic body armors
+ So, satin plates, uh, small arms protective inserts
+ Um, so the idea was that developing maybe something that could have some ballistic qualities to it
+ Um, so, one of them is battle airman gear
+ I think that's like a battery that, um, gets inserted into one of those plate carriers
+ And that could also absorb impact
+ Another one was the SLTV
+ So, SLTV is a sapphire light tactical vehicle
+ It's like this electric dirt bike
+ Yeah
+ Um, the problem is that this shear thickening electrolyte
+ I, I am assuming by whatever they stick into the electrolyte that causes shear thickening
+ Probably, um, makes it so, like, ion mobility is reduced
+ Therefore, your, like, amount of current that you can move is, is much lower
+ So, Nader had a hard time getting it to work on the vehicle
+ And so, what he ended up doing was, um, using it as a low voltage system
+ So, many EVs have a low voltage lead acid battery
+ Some are moving to lithium ion
+ That allows contactors to close for the high voltage stuff
+ Will run auxiliary systems until the high voltage battery comes in
+ And then DC/DC comes on
+ So, uh, Nader was trying to do, like, an array of batteries on the outside of the SLTV
+ That protect the, uh, main battery pack
+ Unfortunately, you know, like, it just doesn't work very well
+ Yeah, the, whatever
+ The shear thickening doesn't work
+ Yeah, I was about to say
+ It doesn't work
+ We're still not trying
+ Familiar with that
+ Okay, so, um, they made these SLTVs
+ Basically, there's proposed contract modifications
+ They have not been executed from my knowledge
+ But we talked about the proposals and the remapping of them
+ But in terms of the ultimate deliverables that we have
+ We have, um, we have the Aries case E2
+ Which is, like, three units, I think
+ And then the, uh, Aries battery pack
+ Basically, what he said was
+ He wants, uh
+ So, we made an Aries case V1
+ Yeah
+ That is not it
+ Aries case V1 has onboard storage
+ But it is in that Pelican case, um, size
+ 16, whatever it's called
+ Uh, and it also exports power via, uh, I don't know
+ Like USB, USB-C, and then, uh, NEMA 520 outlets
+ Sure
+ And then it has ingress protection
+ And then it has an HMI
+ Um, so, they put that together as a proof of concept
+ Basically, he wants that, but with, uh, removable batteries
+ And the removable batteries would be the Aries pack
+ So, so this is a V2 prototype
+ Yeah, yeah, just kind of like a, you know, show thing
+ Yeah, yeah, but, like, an example of what we're getting to, right?
+ Like, if we, if we made this work, like, that would do the trick
+ I mean, we can talk about, I guess, requirements, but, yeah
+ Okay, cool
+ Yeah, so
+ And three, three cases?
+ Yeah, so, you know, to me, the quantity doesn't matter
+ But the, the thing is, he says he wants at least one case
+ You guys can deal with the government side of things, he doesn't care
+ Um, and he just needs to work
+ And then, uh, he wants four battery packs
+ Because he, I was like, hey, what about two?
+ And he's like, I don't want two, what's the point of two?
+ They're gonna be dead, and then what am I gonna do?
+ Yeah
+ You know, so
+ Well, this has
+ Oh, does it, it only has two that fits inside?
+ Yeah
+ Okay
+ So he wants two that are already in it
+ Yeah
+ And then he wants to swap out with two other ones, once those go dead
+ Okay
+ So that's what he's looking for
+ I have two follow-ons to this, so that's our, that's part of this phase two Sibir we have, right?
+ I believe that's what it is
+ Okay
+ Uh
+ But it's part five of that part two
+ Which is the only, like, uh, C, it's a C drill or whatever, right?
+ Probably run C drill number five or whatever
+ I don't know
+ I don't know
+ That's okay
+ Uh
+ Which C drill?
+ Yeah
+ Usually a government contract's split up into a bunch of different C drills that go over, like, deliverables over time
+ Okay
+ Um, but part five, is that the only part we have left on this Aries contract?
+ So, I don't think it's certain, there's, you know, there's multiple parts, one's a sell aspect of it, I think that's probably like
+ Zizia on the ultra side, which is an independent track, except part of the case scenario is low temperature, so I asked the question, well, and maybe this, there's only two battery slots in the case
+ This one, right?
+ This one, yeah
+ That's not a physical constraint, because four could fit in there
+ Maybe, yeah
+ But it needs to be insulated because they are planning, this is like the beginning of the Arctic scenario, right?
+ Right
+ So
+ Making green look like a US territory
+ So contemplated is, um, that that is insulated, and has heating elements in the case
+ Oh, in the case of the battery pack
+ So this is, yeah, is it the case?
+ Both
+ Both
+ Both, okay
+ Yeah, it's both, sure
+ Now, the heating element in the battery pack is actually kind of a solved problem, like, it's not a big, it's not a big engine
+ Yeah, it'll just self discharge whenever it needs heat
+ Danny has a good plan, and it, and it doesn't take a lot of real estate, it's like a panel overlay
+ Yeah, so like a cap on a heater
+ Yeah, yeah
+ Oh, yeah
+ Um, okay
+ Okay
+ That sounds good
+ I'll have some more questions on more, like, detailed requirements, but, good with that
+ Uh, capacity requirements and discharge requirements, uh, what's the, how many watt hours, kilowatt hours is it required, and at what wattage are we required to output at?
+ Yeah, so, that part isn't really well defined, um, but we have, like, targets, so, min target or the Aries battery pack is 1.5 kilowatt hour
+ Uh, okay
+ In terms of power capabilities, at the case tier, I'm not 100% certain, but, probably at whatever case V1 can do, 'cause it just has, like, a Bigtron inverter on there
+ Oh, okay
+ Yeah, oh
+ It's probably somewhere around, like, 2 to 3 kilowatt
+ Oh, that's not too bad
+ Uh, I, I, I have no worries then
+ Uh, the other part, then, is, uh, oh yeah, so we were talking about, uh, the series stacking, uh, before that capability, uh, with our current manpower and everything else, does it make sense to go down the series stacking route?
+ So, series, like, user configurable, user configurable series stacking, I don't think it's a requirement, it's definitely not stated in any of these things, uh, I think it's just, like, an R&D effort there
+ Got it
+ Like, the, uh, one thing that we were just throwing around was, um, have the 4 be in parallel, but not all active, essentially, where there's the electronics in the case
+ What was that?
+ Two or at a time
+ Two or 4, 20, whatever
+ Yeah, uh, essentially, because when you, like, start draining a cell, you don't want the, any of the battery packs to be at different voltages when they all get connected to the same, uh, parallel bus bars
+ Uh, so that we have, yeah, one or two active at any given moment, and then the next two can be put, uh, be put into service
+ Yeah, so, hot swappability is something that he expects
+ Yeah
+ Um, and in terms of, like, the logic behind it, whether it's, like, one comes down meets another one, like, this, let's say the highest one pulls into the DC bus
+ Yeah
+ Um, and let's say there's, like, two or three, or whatever, other SOCs, uh, this one gets pulled down, this one should, once it's pretty closely matched
+ Yep
+ Like, the delta V's low, then it could pull into the DC bus, and then cascade on there
+ Yep
+ Uh, I think that's generally how it should work
+ I, you know, from my math, the power capabilities of one pack should be enough to drive those power electronics, like, it's 1.5, uh, kilowatt hour, right?
+ Yep
+ It, the crappiest cell that I have in there can do 2C continuous, so it should be able to do 3 kilowatt hour
+ Or, sorry, 3 kilowatt, and therefore, whatever power electronics we have on the case, it should match closely to just one pack operation
+ That way, you don't see any, like, weird anomalies when you start plugging things that approach the next power
+ Gotcha
+ Yeah, and then, what's
+ And then, the other one is, like, charge strategy, you know, like, do you sequentially charge, or do you bulk charge all of them?
+ Um, and so that's something where
+ Oh, is this also gonna be a charger as well?
+ Yeah, yeah
+ Okay, I thought so
+ Um, you've mentioned, like, and presented on, like, different types of cells within these packs, right?
+ Is that still a requirement, or can we just, like, pick the cell that's gonna make the best battery pack and roll with that?
+ I don't think it's a requirement, but I think the, the temperature operation might be a big part of it
+ But, wouldn't we just plan on using a heater, or, cause that, cause that does complicate the design to, you know, be counted by some types of cells
+ Yeah
+ Like, if we design the battery pack to work with 4 different types of cells rather than just picking a type of cell and roll with it
+ For the most part, the Ares battery pack architecture is, like, cell agnostic, you know, other than, is it a 21700?
+ Yeah, I feel like it just affects the, uh, the current output capabilities and capacity
+ Capacity, that's capacity, there's, like, DCIR, so the self-heating aspect, too
+ Oh, okay
+ Got it
+ So, so the, there would be multiple virtual SKUs for the battery pack with different cells
+ There would be
+ There would be
+ Because the, the, the chips, fuel gauge and the BMS has to be, again, pre-configured for the chemistry
+ Um, so there would be different SKUs when, when, if they were sold
+ For this deliverable, I think we just pick, we can pick one
+ Okay, that's, that's what I'm saying
+ Yes, yes, yes
+ Yeah, I think in terms of, uh, like, what the expected modes are, it's not well understood
+ Well, I'm, my assumption is, they have equipment that they want to be able to run, and they can probably give us, like, saying, like, we could probably just ask, hey, what are the things that you're trying to run anyways, right? Is that, is that
+ I think it's, you know, it's, it's easier, like, conceptually to say that, but in reality, most people don't know what their, like, energy consumption look like
+ Or, like, do they know what peak power consumption is?
+ Or, not necessarily what the peak power consumption is, like, in terms of the absolute number, but, if, like, uh, I don't know, like, a mechanic doesn't know what the air compressor, like, draws from the wall, but we can go and just look what a BPA compressor would pull and then just start gauging for that for, like, the top case scenario
+ Yeah, I don't, I don't think that's really, but, it doesn't really quite work out that way
+ So, so how many, well, let's talk about the physical interface
+ Yeah, yeah, yeah
+ What can you, what's the most you can plug into this, in terms of, like, 120 plugs, and USB-C, so the USB-C now goes to 240 watts
+ Yeah, yeah
+ And there's integrated circuits that we can get to have that happen
+ Yeah, so it needs, it needs to have USB-C PD 3.1, that covers 240
+ I saw that
+ It needs to have Netwarrior, I don't know what that standard, uh, has, but they run ATAC, uh, it's, like, Android, tactical, whatever
+ Yep
+ So they need to be able to plug into it, uh, it definitely needs to have NEMA 520
+ Yeah
+ Um, how, the USB-C ports, are they on the case, or the pack, or both?
+ Both
+ Both
+ How many on the pack?
+ On the pack, I just, that's a place that we never got to fully define
+ Feels like that
+ I think you define it a little bit based on, uh, what you'd be charging with it, right?
+ Like, what uses that USB? Is it a laptop, or?
+ Because if you, if you can only, if you plug in two laptops to it
+ Yeah
+ And you, you get half a charge, then there's no point in having two USB ports, just run one
+ Well that's not, I don't agree with that statement
+ Okay
+ Um, you know, that's, this is part of, like, refining the requirements more
+ Cause like, the team, before the RIP, there, there was like a, uh, misalignment in terms of how many USB-C ports there are, and then what their power levels of each one could be
+ So not all the USB ports are that 240 watt port?
+ Yeah, so I don't, I don't know if you guys use like, multi-USB-C PD devices, but there's usually like power splits, that you could, that they've defined
+ So like, if you have two devices here, maybe this does 140, this one only can do 100
+ Yeah, like, and do you need the matching associated cables to be able to actually have that communication protocol so you can get the actual 240?
+ Most likely, yeah
+ But that's just how I've seen it so far
+ Yeah, I haven't used any 240 devices, I've only gone up to like, I don't know, 165
+ So, we could, well, unless it's explicit, one or two ports, we're not talking four or eight ports
+ Right, I don't think we should go crazy with it, but
+ Like, this is part of it is, this is why, you know, we have that connection with Captain Shaw's to further define what it is
+ Or, maybe we can, I think another approach is, hey Captain Shaw, we're gonna put one on here
+ Maybe like, alright
+ Oh, if we can just get away with one, that'd be great
+ Yeah, ideally
+ And so, in terms of the other connections that are on there, it needs to have some sort of interface to the case
+ And that's gonna be like a high power port
+ So, I don't know if you're doing like, ah man
+ Whatever 3 kilowatts divided by the voltage that this operates at, it's 4,000 current
+ Okay, so let me ask you a minute, what would you guys want on this?
+ I'd probably put two USB-Cs, I think that seems pretty easy
+ Yeah, two high power USB-Cs, 240 watts
+ Well, how many, ah
+ I'd put two ports, only, only one of them, or if you have one peripheral plugged in, it can support the full 240
+ Otherwise, it's a split, maybe like the 140-100
+ If I'm making my perfect pack, I'd want both to be 240
+ If it's my, like, pie in the sky kind of thing
+ Right, right, right
+ Yeah, I think so too, but that like, doubles the amount of like, power electronics we need to support USB-C
+ Versus like, two physical interfaces, I don't know, some sort of like, whatever controller does the handling of power
+ Just cause like, do you need to charge at 240 watts, like, what, what's even out there that charges it now?
+ Exactly
+ That's a brief, I haven't tried
+ Yeah, I haven't used it, like, laptops are the closest I've got
+ Yeah, no, and even those don't pull 240 watts all the time
+ These are like 140 or 165, so
+ Good point, good point
+ That's why, but I would like the, the numerous physical ports, so, I, as, whatever I'm doing out there, I have at least two slots to plug into, plus the ATAC gear
+ Two seems important, from also the redundancy standpoint, plug gets banged up, so, you've got a second one
+ Yeah, one gets sheared off and now you guys have to plug it up in
+ Yeah, they're both 240, I still think we could do one 240
+ That's what I think
+ But, you know, we can, we can narrow that down, cause, it's just, I think it's as simple as having a conversation
+ Like, hey, what do you plug in here?
+ For something to scale, like, again, I can buy, I can buy an hanker wall plug with two USB-C ports on it
+ Yeah
+ That's this big
+ Yeah
+ It seems like this needs to have it
+ But they're not 240
+ I don't think they've made one
+ Well, maybe, I don't know, I don't know, it's pretty aggressive
+ I'm on, I'm looking all the time
+ Well, regardless, like, I've seen the part of the digi-key, we can get an IC that can handle it, as long as I design the board to be able to handle 240 watts, I have
+ Okay
+ So, let's do two
+ Two sounds good
+ Like, kind of set that as the baseline series, again, for redundancy, right?
+ Because we know operational redundancy is actually a big thing, so one of them becomes
+ Can I turn on the TV again, so I can, like, uh, use it now?
+ Wait, what?
+ Oh, yeah, just turn on the TV, just go back to sleep
+ I think if you try to connect to it again, it'll auto-wake up
+ Okay, so let's talk about, so let's talk about the rest of the physics here, so, uh, paper display, required? Marginal?
+ I don't think it's required, but it was definitely advertised
+ Okay, so, if not that, then how do I know the status of that pack?
+ Right, other than, like, a multi-segment LED
+ Yeah, so there's, like, five-segment LED, but, like, in terms of, I think we talked about, like, faults or whatever diagnostic stuff, it could be handy to have a display of some sort
+ Oh, this connector on the bottom as well
+ No, that's going away
+ Okay
+ Well, it needs to have some sort of high-power interface, it doesn't have to be that much specific
+ I thought, I read in the requirements, though, that the surface was ruled out
+ because they get placed in the, there was a comment about it getting placed in the dirt
+ Yeah, that's why, uh, in the other designs, it's actually
+ Yeah, right?
+ I mean, if I just grab it here, it's probably not great for me
+ Well, there's an IP2X requirement for high voltage
+ What does that mean?
+ It's, so, the first number
+ Oh, everything is stopped
+ is, like, the, like, worn objects
+ Yeah
+ And so, basically, you have, like, a finger sausage
+ and you see if it can touch any conductive element
+ It's, it's a test
+ Yeah, okay
+ Uh, but I think, yeah, the surface mount, I think was, they, I think they rejected it explicitly
+ Yeah, so there was a
+ Yeah, there was an offset one
+ Yeah
+ So on the later models, basically, it's, like, jogged up and to the side
+ Yeah
+ Just so that it's not laying on the ground
+ Yeah
+ Yeah
+ But, uh, there's no specification for, like, blind-made interfaces
+ I was gonna say, just, like, a, like, a manual connector where they slot it in and then, like, there's already, like, a free-hanging connector in the case, are we opposed to that?
+ Yeah
+ I think, I think that's definitely doable
+ Okay, yeah, just anything to take off, uh, take off R&D time
+ I don't know, just a general question, like, are we delivering, like, are we trying to get them to buy, see the product, be wowed by it, and buy more?
+ My assumption is no, but maybe
+ Like, I think maybe we can leap, leap the ability to open
+ Cause, like, there's a short-term goal which is, like, closing out the contracts
+ I think that's kind of been, like, not a, well, no, it's been, like, stable
+ That's our, that, from our side, yes, yes
+ From his side, like, Kevin Shaw, I, I, I think they're about, I think his evaluation is, does this thing have enough feature value, feature functionality
+ That, are, my, that I'm gonna, is gonna help my team be more effective in the field
+ Do we, yes
+ Do you get the sense, though, that they're, like, interested in this, or is he just, like, someone already signed him up for this contract, so he's gotta guide us through
+ Well, a little bit, a little bit of both
+ So, they're running, uh, Goal Zero, Yeti 3000
+ That's it?
+ Uh huh
+ Oh, I thought they would've already had something by now
+ No, it just doesn't exist
+ Fair enough
+ Fair enough
+ Um, so, they're running those things, but, um, they're not IP rated, so, yeah
+ Yeah
+ Yeah, they can't handle it
+ So, that was gonna be your question, okay
+ Both this and that, obviously, waterproof, right?
+ Yeah
+ Yeah, yeah
+ One's put together, and the lid is closed
+ Maybe the lid could be open, I don't know
+ We can define that firewall
+ We'll get there when we get there
+ Yeah
+ Okay
+ And then for, like, AC, uh, outlets, I'm assuming, forge is a great place to start?
+ I'm not sure, um, they had a shitload on the case view one
+ Like, I don't know, like, four, what do you call it, double games?
+ So, four times, two
+ I don't know
+ So, eight individual ports?
+ Well
+ Like, eight individual, like, eight, I think it was like four duplex ports
+ Oh
+ So, eight plugs
+ And they're, most of them were NEMA 520s
+ Mm-hmm
+ But it was also, uh, some of them lived outside, some of them lived inside
+ Mm-hmm
+ Yeah
+ Cause, like, in terms of firewalling, of IP rating, it's like the case must be closed
+ or to be, um, ingress protected against water
+ Um, I saw something on Liz's document about this thing being carry-on size
+ Um
+ What document?
+ I should put out some, like, Aries e-scoped document that I could pull up and they could go through
+ But, um
+ Sure
+ Yeah, I don't know, I mean, this isn't carry-on size
+ Mm-hmm
+ So, I don't know if that's something that's real
+ Well, what's it, there's, what's the smaller case?
+ That's, that's for, that was for a demo kit for, um
+ So, that's not related to this
+ But it is, it is carry-on size, so that's what we would have to do if we want it to be carry-on size
+ But, obviously, you'll lose capacity, so I just
+ Yeah, that's not, I haven't seen anything that
+ Yeah, I don't know
+ Yeah, I don't know where Liz came up with this, but, um
+ Yeah, so, so, so, so I, I think, well, get back to your question where you work this up
+ Like, I think, we're trying to deliver something that is plausible to be deployed in the field
+ And, and their evaluation is going to be, is this, do my guys think this is good enough?
+ And an improvement over their next best option, which is the non-rated commercial stuff
+ Right
+ And you said it's the Yeti, what?
+ The, Gold Zero and Yeti 3000
+ Might have an X in it
+ And they're not using eco
+ But basically, it has wheels
+ That's important to him
+ Wheels
+ And not four wheels, two wheels
+ And two wheels that I guess you could be, you could use outside in the grass or whatever
+ Whatever
+ Yeah, like these kinds of wheels, like
+ These kinds of wheels
+ Yeah, oh, I was going to say, Mel's going to think maybe some beefier wheels, perhaps
+ Oh, maybe this is good to start then
+ Yes, I, I really focus on like, you know, not, not letting it get blown out
+ Okay, but there should just be wheels, that's it
+ Should be wheels, yeah
+ Yeah, cause I saw your email a reference to Liz's stuff and I was like, I don't know what the hell you're talking about
+ I was just reading through my Slack while I was gone and Liz put out some stuff
+ This is one of them
+ This is one of them
+ This is one of them
+ This
+ This
+ This
+ I can go HDMI Connect
+ Or go to Dennis, Dennis, it works
+ Dennis doesn't come up for me, Dennis didn't come up for you either, right?
+ Yeah, Dennis doesn't come up for me
+ So I can send you the link
+ I'm sorry
+ And when you get like some
+ Do we at least
+ If you get some good conference
+ If you get some good conference
+ This is like a pet peeve of the conferencing equipment
+ Yeah, it's gotta
+ Yeah, okay
+ Gotta be smooth
+ I'm sorry
+ The Switch is gonna be
+ No
+ Is one company called Beam?
+ Right?
+ Is it Beam?
+ Is it Beam?
+ There's one where if you spend enough money
+ Their lower level offerings suck
+ Uh huh
+ But their higher level offering
+ Really good
+ I might have to get an HDMI cable
+ And do a formal set up
+ There you go
+ No, it doesn't flow
+ I'm gonna get an HDMI cable
+ Yeah, I feel like I waste so much time
+ If you try to get an HDMI stuff
+ Yeah, right
+ Yeah, right
+ It's not just here
+ It's not just here
+ Yeah, right
+ Yeah, right
+ It's not just here
+ Everything
+ All I can do is zoom anything
+ Oh, here you go
+ Simitations and challenges
+ For the network
+ Battery life
+ Ring cables
+ Signal rotation
+ Cyber security
+ So up up
+ Like inventorying all the ports
+ And sockets
+ And displays
+ Feels like
+ We need to
+ Try to finalize
+ As much of that
+ As soon as possible
+ Um
+ Like all the ports
+ On the front and the top
+ There
+ All required
+ Or
+ Major changes
+ Between now
+ And what the delivered version
+ Is going to look like
+ I don't think there'll be major changes
+ But
+ There are recommendations
+ That they have
+ From the two evaluation periods
+ Okay
+ So I think just like
+ Looping those into the requirements
+ Okay
+ But yeah, I think
+ Um
+ Started to lock in
+ These requirements
+ So that
+ You know
+ Like
+ The
+ Finalizing
+ And I think that'd be solid
+ Yeah
+ That way we could like
+ Have a plan
+ And then we could transition
+ To like an execution
+ Kind of thing
+ Yeah
+ Um
+ On the
+ Pack display
+ So
+ Contemplated
+ Paper display
+ Five LEDs
+ An LCD display
+ Would be a compromise option
+ Between the two of those
+ I think so
+ As long as there's like
+ I think
+ I don't know
+ If it's specifically specified
+ But like a night launch mode
+ Oh
+ That was something
+ That we were gonna put in here
+ Night launch?
+ Yeah
+ So like
+ Like blackout operation
+ Oh
+ Yeah
+ So like the LEDs
+ Will not illuminate
+ LCD will not
+ Yeah
+ Turn on
+ Uh
+ Is the paper allowed?
+ So that's what's cool
+ But the paper is
+ Yeah
+ It doesn't have
+ Illumination
+ The paper is not really that
+ Yeah
+ It's not much technically
+ Harder than
+ Yeah
+ I'm not worried about it
+ It probably costs more money
+ Than just a regular LED
+ But it's like
+ Yeah
+ It's for like low power draw
+ I mean the LEDs
+ I don't love
+ Cause it's just like
+ Yeah
+ Well
+ Do they dance?
+ And what does it mean
+ When they're blinking?
+ And like
+ It's just
+ The e-ink display
+ I think
+ Is just
+ Especially for power
+ As you said
+ It's
+ Zero power draw
+ Yeah
+ Alright
+ It's more expensive
+ But
+ But it meets the low light requirement
+ Right?
+ Cause some of the operations
+ Is you are not allowed to turn on any light
+ I think it's an easy win for us
+ So
+ Yeah
+ I think the e-paper
+ I don't know if it was flushed out all the way
+ It needed to have a light source
+ If you wanted to like
+ Read it in low light
+ You know
+ Cause like
+ But that's up to them
+ Flashlight
+ Right?
+ It's not an internal light
+ It's a
+ Oh do they want an internal light?
+ Ideally I think it'd be good to have an internal light for it
+ You know
+ So you can see it
+ Otherwise you'd be busting out your face
+ To see it
+ And then
+ If it's night time
+ They're not gonna run white flashlights
+ So
+ Anyway
+ If you're looking at
+ Okay well let me ask a quick
+ We could define
+ I think what we need to do is just
+ Go through the requirements categories
+ Yeah
+ Uh
+ Maybe backing out one step
+ Yeah
+ Before that is just like
+ You know
+ Taking
+ Taking the time of like
+ What does this development track look like
+ For
+ Aries battery pack for instance
+ And then
+ Bringing it down to like
+ Granular subtasks
+ Asks
+ And then ultimately
+ Assigning names to things
+ Yeah
+ And then
+ One of the tasks would be
+ To nail down the requirements
+ Or it could be broken up
+ So that each member can handle it or something
+ Yeah
+ Just a big picture thing is
+ Do we have any idea of what our date is that we need
+ You know
+ For these one case
+ Okay
+ Well
+ Well no I take it back
+ There
+ I don't know exactly the day
+ But you can like pinpoint
+ Where in the timeline we could be
+ And I
+ Think it's not looking too hot
+ Not too hot
+ Like
+ Not too hot in terms of like
+ It's
+ So
+ I put it down somewhere
+ But
+ In the contract docs I sent over to you
+ Yeah
+ If you look at the line items
+ Like
+ When the payments come out
+ It's
+ You know
+ The tasks are laid out
+ On a per month basis
+ And so
+ I feel like we're much further along the timeline
+ But
+ I'm not really like
+ Fixated on the timeline stuff
+ I guess
+ But like
+ If you had to guess
+ Between
+ Four months
+ And
+ A year
+ Which one do you think is
+ Closer to expected?
+ I feel like it's closer to four months than a year
+ Okay
+ But
+ I think it's fun
+ You know
+ These are like the levers that we play with
+ Cause
+ Ultimately
+ I think once we have
+ The list of tasks
+ And then
+ You know
+ We can
+ You can just ballpark
+ I think
+ What the time estimation is
+ Or how many sprints
+ These things are going to do
+ Yeah
+ We'll have a general idea
+ Of how long it's going to take
+ And
+ I'm imagining
+ That
+ You know
+ We haven't
+ Actually executed
+ The contract modifications
+ So maybe
+ Time is a modification
+ We can do as well
+ Yeah
+ One thing that
+ Justin had mentioned
+ That I do kind of agree with
+ Is
+ Usually like
+ The different
+ Tasks
+ Within a contract
+ The seed drills
+ Are easy to modify
+ But the pop date
+ Like the overall
+ Contract expiration
+ Is generally something that's
+ Hard to
+ Hard to
+ Extend
+ So
+ I'm going to look at
+ What our pop date is
+ To get us some sort of
+ Idea of what we're
+ Originally signed up for
+ I sent it to you too
+ So
+ The shorter the better
+ Yeah
+ We definitely
+ We definitely want to
+ Try to cut the time
+ Out of the
+ Out of the
+ Project plan
+ At this point
+ I mean with
+ Removing the series stacking
+ Just puts us in a
+ Great spot already
+ I don't really think it's a
+ Significant
+ Time saver
+ Or just from
+ Well it does from a
+ Specifically an
+ Electronic standpoint
+ No
+ Because
+ Well
+ Mike was putting so much
+ Time
+ Not so much time
+ Whatever
+ Mike was developing this
+ PCB BMS that
+ Had to add a bunch of
+ Components for
+ Series stackability
+ And have new engineering
+ Where if we don't have that
+ We just buy a BMS
+ Okay
+ Where is everybody
+ Thinking about it?
+ Yeah
+ Yeah
+ So
+ In terms of like
+ Hardware identifiers
+ For different battery packs
+ Where they are
+ Along the stack
+ So there isn't like
+ Can't communication
+ Collisions
+ His architecture
+ Really go towards it
+ Whether it's
+ Series stackable
+ Or parallel
+ You know
+ They both need it
+ In terms of the
+ FEDS
+ Yeah I guess
+ But
+ They need high voltage FEDS
+ But they're still going to need
+ Some FED
+ And they're going to need some
+ To the FEDS
+ So
+ Yeah but
+ But we can define exactly
+ What this
+ Max series stack is
+ Basically
+ Like
+ Like
+ Wasn't he designing it
+ For them to be able to choose
+ The FEDS that they need to run
+ They've already probably defined
+ The maximum voltage
+ That the system can be put together as
+ Or else it would just be like
+ Okay
+ Okay
+ So let me ask a question
+ So
+ I
+ Think
+ The requirements were made
+ Just exotic enough
+ To ensure that
+ We could not use COPS components
+ I
+ Can go
+ Spec a
+ CAN enabled
+ BMS
+ Today
+ Correct
+ I
+ Might not be able to spec
+ A CAN enabled BMS
+ With
+ 4X
+ 1.5
+ Kilowatt
+ Series stackable
+ Series stackable
+ All the BMSs can do series stackable
+ They just can't do user configuring
+ That's
+ All BMSs should be able to handle
+ Multiple
+ Packs in series
+ Any good automotive ones
+ Well
+ That
+ It already exists
+ Like I've already put multiple
+ Packs or modules in series
+ Okay
+ So take me through the build versus buy decision
+ On
+ The electronics
+ That one
+ I don't know
+ But I can only like estimate why
+ Um
+ Most likely
+ Packaging
+ These power electronics
+ Into
+ That
+ Space
+ Is
+ Probably
+ Tough
+ That's
+ That's what I think
+ But
+ Yeah I guess we should talk to Liz to figure out two things
+ Number one is uh
+ How
+ Interoperable
+ Her skill sets are with Mike's
+ Like can she just take over Mike's work or
+ I doubt him
+ So
+ Then that kind of leads towards like
+ We should just buy some BMSs
+ And
+ If we have to be a little bit less efficient with packaging
+ Whatever
+ Like it has to be a little bit bigger than possible
+ Yeah I think if it's a little bigger it's probably more
+ Okay
+ Okay
+ Oh
+ But there are dimensional targets it's like
+ Like that is like a
+ Yeah
+ Requirement of sorts
+ Yeah it needs a bit in a radio pouch
+ So
+ Yeah
+ Radios are driving the form factor
+ It's like the Prick 117G I think
+ So the dimension wise it's like 14.25 inches long
+ Ten and a half inches wide
+ And three and a half inches thick
+ But
+ There is some wiggle room on that
+ So
+ And
+ Our capacity
+ So
+ If it ends up being a little bit bigger
+ It's okay
+ And
+ If you need to
+ Get rid of a little bit of capacity to make room for that
+ That's probably
+ They're already
+ They were already saying
+ They want more
+ In the like
+ After action report basically like
+ Kind of
+ Not a lot of capacity
+ Now I don't know what Aries case V1's capacity actually is
+ But I
+ I think it's around one and a half kilowatt hour so
+ Sorry
+ Three kilowatt hour
+ Every kilowatt hour
+ So like
+ We're already like
+ Kind of
+ At the same
+ Okay
+ But yeah
+ If there's like
+ COX solutions for it
+ By all means
+ Like
+ Maybe we could get
+ Unique
+ Or special
+ On how
+ Where we put certain things at
+ Because we could grow a little on the dimensions
+ Like
+ There is a little bit of room in the back to fit
+ A little bit thicker
+ So
+ Did you do some cursory searches for BMS components?
+ Or
+ On
+ Yeah
+ On Digikey I found
+ There's many BMS's that you can get
+ The form factors vary depending on the current ratings typically
+ But
+ Everything was a small board about yay babe or so
+ Thickness was
+ Everything was about right under a centimeter
+ I
+ I think we can just pick one of those to be honest
+ Almost all of them are Canon enabled
+ And
+ If we can
+ I
+ Remember the
+ Part I was telling you about the castellated PCBs
+ Yeah
+ For carrier boards
+ There is ready-made carrier boards that you can
+ I mean it won't be pretty
+ It'll be off to the side
+ But
+ Hey
+ I think it's an easier
+ Easier time getting that soldered up
+ And then make it so that we can program it on the fly
+ Rather than getting custom PCB made for lead time
+ Have you
+ Do we have a 3D model or know the dimensions of the real estate for the electronics?
+ I think it has one
+ Oh
+ I can just get the Altium file
+ There's a CAD export
+ Okay so there's an envelope
+ There's a space envelope
+ Do we know where that's stored right now?
+ On this is laptop
+ I got the
+ It's in the cloud
+ Cool
+ Yeah it's in the cloud
+ I was able to get it down
+ Okay cool
+ But all the board designs right now
+ Those are all proto boards
+ They're not optimized yet
+ Oh you're talking about what this is working on?
+ Yeah
+ Which part are you talking about?
+ Which part are you talking about?
+ Yeah
+ Which part are you talking about?
+ I thought you were talking about the BMSs
+ Yeah
+ So the BMSs they have chunks on them too?
+ Oh the
+ All three boards, the BMS and anything else that they're working on in there is on Altium
+ Oh no I'm sorry I was talking about the DigiKey
+ Oh DigiKey
+ Oh DigiKey
+ Yeah they provide capital house for DigiKey as well
+ No no I'm sorry
+ I'm asking if there's a shunt on it?
+ Or do they specify a shunt to use?
+ Oh yes there's a shunt already on it
+ And so you buy them in the current capabilities that you are looking for
+ So can they support like what's it called like 2,000 or 3,000 watts?
+ I didn't look at the
+ I didn't see if it went that high
+ But I'm sure that there's going to be some sort of configuration we can use
+ Where we just use our own shunt that's capable of that
+ Okay
+ And then what type of switching do they do?
+ Didn't look too far into that part
+ But these are good things that we can outline in our like one of the tasks would be buy versus build electronics
+ Don't hear that
+ And then I think another one is pre-charge functionality
+ I think you have to have that
+ So the pre-charge circuit
+ Expand on that
+ Yeah if anyone doesn't know
+ There's caps usually on whatever inverters that you're looking up to or speed controllers or whatever the hell you want to call them
+ If you close a switch into this large amount of capacitance you have this massive inrush that could be in the order of thousands of amps
+ And it usually burns your switches
+ Like contactors will get welded or vets
+ I don't know what will happen to them
+ I'm assuming they'll also get dried
+ Yeah I did it over there on one of the robots if you want to see what happens
+ Yeah
+ Yeah
+ So a pre-charge circuit is usually like a side path or some way to like slowly close into it
+ So your delta V is really tight
+ Typical targets are like five time consciousness is a really easy one because I think it's like 98 point something percent
+ And so the delta V is really low therefore the inrush current is really low
+ Yeah
+ But pre-charge must be a part of the circuit
+ Absolutely
+ And a BMS usually controls pre-charge
+ Okay
+ And then another thing to think about is a high voltage interlock loop
+ Like I know we're not at the high voltage tier but maybe we don't need it
+ I was going to say aren't we going to be under 60 volts?
+ Yeah we are
+ Okay
+ But you should have some sort of interlocking methodology
+ Because like how do you know to like close your you know your FETS head or contact her without having some sort of like pins that engage first so that you know that interlock is achieved
+ I see I see
+ Can we go through Liz's dscope thing and quickly have some first comment so I'll try to zoom in
+ All right we can read this right?
+ Yep
+ I think this is not too relevant to us they had some testing I guess this is a test report that is linked from November December
+ You talked about hot swappable very important they want hard switches rather than virtual controls
+ Question on the hot swappable
+ Yeah
+ I assume that hot swappable mean if the if somebody is powering something off the case and you pull one pack you put another one in that's like no blip in power delivery
+ That's usually what hot swappable means
+ I don't I don't I don't I think it just means like you can just pull the battery out
+ I think in terms of definitions we should make sure that's not part of it
+ I guess this comes
+ That would make it way harder
+ Yeah that's much different yes and I say this only because some people use the word hot swappable very loosely
+ Sometimes they say hot swappable meaning cold swappable where the system's gotta be cold powered
+ Yeah fair fair
+ So as long as they understand that
+ For my definition of hot swappable what I think is there's a device running you have a couple battery packs in there one's dead
+ Pull it out slap in the new one and then you could keep it just keeps going
+ You don't have to unplug anything
+ You don't have to unplug anything
+ You don't have to unplug anything but if you pull that if you pull both of them out it's probably not going to go
+ So hot swappable but we're no guarantee about continuous power delivery
+ Well like a blip a blip on the outputs would be acceptable or expected
+ Yeah if there's if you have to do a full reset that's cold flopping at that point
+ No no I'm not saying right I'm not saying but but I'm just okay a UPS
+ Yeah
+ Guarantees continuous power output
+ Yes
+ Like when the power goes out it doesn't blink for a second and then come back on it guarantees
+ So it says here that they view as a key capability for extending mission duration and increasing operation
+ Can we go to the top?
+ First of all like what is this document?
+ Liz made it I can show you the message she put with it
+ Yeah maybe cause like I think context would be important
+ Aries battery pack, CDR, CDR meeting notes
+ So this is concept design review
+ So I guess it would be good for looking at their live but it might be
+ So which document we have the first one over there?
+ The CDR was the 3rd of March
+ Right this is like I think this is the internal tab one
+ Okay so I've definitely seen the presentation version of this
+ Yeah I've only seen the presentation version
+ Well this is notes from it
+ Oh maybe just our internal notes
+ Okay
+ I'm going to read through this unless like separately unless you guys think we should go through this right now
+ Yeah so well yeah
+ Can you look at the revision history please?
+ So we had a conversation last week and Liz was going to
+ We were like okay we need to nail down the requirements
+ Like we need PAC requirements finalized
+ We need case requirements finalized
+ So she started on that
+ But there's a requirements doc already made for the Aries PAC
+ Well this is her trying to de-scope
+ So once we scroll down
+ How do I get this thing to like
+ I know you guys don't see it
+ I know you guys don't see it
+ How do you get this to go away?
+ What to go away?
+ Yeah
+ Oh
+ Just like that
+ Okay sure
+ When we start scrolling down we see requirements that are still applicable and de-scope requirements
+ I think she was trying to take a first stab at what we need to de-scope
+ Oh I see
+ So we haven't got there yet but
+ Yes this is things that the user
+ So this is a doc that you like AI genit or something?
+ No I think these are her thoughts on
+ To me this does not look AI genit
+ These are her thoughts on
+ What should be de-scoped and what should still be included
+ Yeah okay
+ Understood
+ So hot swapable is like
+ It's okay if the power output is blink
+ I think it's if I have something plugged into this
+ Yeah absolutely
+ I should be able to keep it going by
+ This thing will tell me one of the packs is out
+ I take that one out
+ I put another one back in
+ And it keeps charging whatever is plugged in
+ If the current goes down for a little bit while that one is out
+ It's fine as long as it's not going to like blow up whatever it's plugged into
+ Yeah I think so like if both packs are out your load turns off
+ Yeah
+ If both packs are in they have some amount of SOC at least one of them does
+ Yeah
+ Pull one of them out
+ You put a new one in
+ No blink at all
+ Yeah I would agree with that
+ Yeah that's what my definition of hot swap is
+ Yes
+ But we could put the language in there like
+ If you pull both of them out it's going to die
+ Which is fine that's not their emphasis
+ But there's no power in the box so
+ Well if one of them is still in
+ Say again
+ Well he said pull both of them out
+ Yeah yeah yeah
+ There would be a little bit of energy in the cap so
+ Yeah yeah yeah
+ A little bit
+ Depends on what the load is
+ Okay okay
+ Alright so it sounds like we're aligned there
+ Hard switches rather than virtual controls
+ Particularly for those that disable all radio and cellular emissions
+ So are there any radios and cellular
+ This is totally AI generated
+ Because I've read the documents that these things come from
+ So recommendations from the test report that a third ASOS did
+ So like but they didn't use that language
+ They used like more human
+ You know like less technical language
+ It's like hey it'd be cool if like
+ You know I didn't have to touch all this stuff on the display to do things
+ I want tactile feedback
+ Yeah which is
+ And then they're like hey these switches you used
+ We inadvertently touch them and it turned the thing off numerous times
+ That's the actual language that the document says
+ Okay
+ So anyways
+ What radios are they talking about?
+ Yeah is there any radio or cellular emissions?
+ No it's because it turned off and it shut their radios off
+ Oh okay
+ Because it bumped into it
+ So that's why I'm saying this is like AI generated nonsense
+ This is what it is
+ Are you okay with still going?
+ I think so
+ I'm okay with still going but it's like
+ This is like one of my pet peeves of like AI generated summaries
+ And sometimes it misses the nuance
+ Because it's only good as the ponders
+ Okay but is the first part of that true?
+ Hard switches rather than virtual?
+ I would say so yeah for sure
+ That's why I think we can still go through it
+ Okay so preference for that
+ Okay
+ You can get rid of particularly for all features it's disabled radio
+ Yeah
+ Yeah yeah
+ Because there's no radios on it
+ Anyway
+ Just toss it off
+ And then you can tell because that you know
+ AI uses that like long hyphen or whatever the hell it's called
+ What the tilde?
+ I use NM dash
+ Is that what it's called?
+ NM dash
+ Okay
+ Current prototype weight of approximately 100 pounds
+ Yeah so they said it's heavy
+ They said it's really heavy
+ Well if
+ It just depends how much we can
+ So they
+ In the previous
+ But you can tell them like
+ I can't
+ So in Aries case V1
+ What they used was these
+ Like
+ A big inductor based
+ What do you call it?
+ Inverter
+ Yeah yeah
+ The solid state inverters are substantially lighter
+ Okay
+ But it's not
+ It's not going to be like
+ Crazy lighter than 150 pounds
+ And the downside is what?
+ Cost?
+ Or circuit complexity?
+ No
+ Nader used the Victron in the past
+ And therefore he ripped it apart
+ And repackaged it
+ That's the only reason
+ Okay
+ Yeah
+ Value of adding
+ USB type C
+ And modifying the facelift
+ Sure
+ Yeah there we go
+ That's fine
+ So this is the first thing that I saw
+ In case we do
+ Conop requirements original scope
+ Fits into commercial flight
+ Carry on target
+ No one said that
+ So that's not a real thing
+ That's not a real thing
+ Okay
+ Let's cross that out
+ Cool
+ Like
+ It should definitely fit into military apps
+ But
+ Well
+ And the case fits into a bag
+ The case is
+ Oh yeah
+ Your shortcut for it
+ Yeah
+ Oh yeah
+ With the format
+ Hit format
+ I'm gonna talk about
+ Text
+ Yeah
+ Text
+ Yeah
+ What is that?
+ Oh there it goes
+ I love it
+ I love it
+ Alt shift 5
+ That's a great one
+ Ooh
+ Dang isn't that your favorite shortcut?
+ Yeah
+ I think it's alt F4
+ Or whatever
+ Yeah right
+ Control W please
+ The pack is 25 pounds
+ I'll never forget that
+ And would fit in a bag
+ So
+ Check
+ So what do you think of
+ Yeah
+ Yeah
+ So like
+ I think
+ In terms of the
+ Energy storage capacity
+ They did complain that
+ They don't believe
+ Three kilowatt hours sufficient
+ Well at least there is
+ KCV-1
+ Therefore more capacity
+ Would be better
+ But that's like
+ Everyone's asking for more
+ Okay
+ Well
+ And then in terms of carry-on
+ Like dude
+ I don't know
+ How you're gonna ever fit
+ That much energy
+ You're also like
+ Flying your own planes
+ Like it's not
+ Yeah
+ Oh yeah
+ Check this into it
+ I mean maybe you often need to
+ Check it into commercial flight
+ But
+ Okay
+ So this capacity part
+ Each area's pack is 1.5
+ Right?
+ 1.5
+ But it could go up to 1.91
+ It's a function of the cell
+ Gotcha
+ Okay
+ Well
+ 1.5 seems like a great baseline to start
+ Yeah yeah
+ If they want more energy
+ We could just shove in
+ A more energy dense cell
+ No but this is
+ This is on the case
+ Because three modules
+ Yeah so the
+ The module is the Aries battery pack
+ Yeah
+ I'm following you
+ Okay so this has two slots
+ This has two slots
+ Is there a variant that has four?
+ So
+ No
+ But there could be
+ But I think
+ In terms of the architecture
+ So we can tell them that
+ We could give a variant that has four
+ Later
+ Yeah yeah yeah
+ I think that's a good story
+ Wait the way I read it
+ Or
+ Assume
+ Interpreting it
+ Is
+ He said he wants four packs
+ Because he wants the hot swappable
+ He wants to be able to plug two packs in
+ Take two packs out
+ So are we
+ We're sticking with two
+ Or am I
+ Yeah yeah yeah
+ Okay
+ And we have
+ And it's gotta
+ It's gotta be the cold weather variant
+ So we're gonna insulate the gaps
+ And put heat
+ Okay we're sticking with two
+ That way we're gonna have to go four packs
+ Yeah let's just stick with two
+ We're sticking with two
+ We're sticking with two for now
+ And then the future skew
+ So this will
+ I don't know
+ Comment maybe saying
+ Probably just two
+ Two for now
+ Future skew
+ For four
+ Where's the tip of the keyboard?
+ And that's three kilowatt hours?
+ Yeah three kilowatt hour total
+ Yeah three kilowatt hour total
+ Not by the capitalization but
+ Yeah that's probably one
+ I think I got it right
+ Uh
+ Eight to twelve hours
+ How many does this one have on it?
+ I don't know
+ No no it's got way more on the side
+ Bunch on the side
+ Some on the top
+ Two
+ Four
+ Six
+ Eight
+ Eight
+ And we got
+ Oh we got a DC charging
+ And we got short power input it looks like
+ Okay
+ Yeah so let's say for AC outputs
+ Probably let's just do eight
+ Eight's fine
+ Yeah
+ Cause
+ I don't think
+ Eight's a lot
+ Is that a USB-C on its kernel?
+ And then
+ I would define the
+ Outlets as a
+ Oh I'm so sorry
+ Niva 550
+ It said USB-C with
+ It's also said network
+ So it's just one network
+ Yeah so in terms of
+ The
+ Connection type for AC outlets
+ I'd say
+ Niva 520
+ Okay
+ Oh yeah
+ Or maybe 515
+ I don't know what
+ 520 devices they're using
+ It's a sideways plug
+ Yeah
+ Or like the ones that
+ Or the
+ It's just a 20M one versus 15s
+ Yeah
+ Which we're used to 15s
+ And they always
+ Usually they come with the
+ Uh
+ The
+ So you think we need to look back into
+ If we want to use a 515 or 520 or
+ No let's just do 520s cause
+ Yeah
+ All 520s fit 15s and 20s
+ But not all 515s fit
+ They don't fit any 20s
+ Okay
+ So then we have a USB-C PD
+ We were thinking
+ Plus one
+ Lower lottage one
+ Right?
+ Well for the
+ This is
+ We're looking at case requirements
+ Oh yeah
+ Let's just keep it simple
+ Let's just do 2 ports
+ I think 2 ports seems great
+ 2 on the cases
+ And 2 on the packs
+ Yeah
+ Yeah
+ Yep
+ Modularity between packs
+ Uh yes
+ That's already what we've been discussing
+ Modularity between packs
+ Connectors
+ Drop-in protocol
+ She must be talking blind mate
+ I'd say like
+ Strike through the drop-in protocol
+ And maybe we could just do it through
+ Like uh
+ High
+ High power connectors
+ Yeah
+ So some like beefy boys
+ What?
+ Beefy connector boys
+ Oh beefy boys
+ Yeah yeah yeah yeah
+ Yeah yeah exactly
+ So we need
+ We just need connectors
+ It'd be cool if we could one
+ Have ones that combine
+ Power and signal
+ But
+ Cause that'd be like a
+ One connector solution
+ Oh
+ But
+ If we can't do that
+ Uh we could also do
+ A discrete power and signal
+ Yeah
+ And the connectors
+ We're gonna be using
+ Standard connectors
+ Yes
+ Yes
+ Ideally
+ There's a lot of stuff out there
+ Yeah like amp and all
+ Makes a truck work
+ Yeah
+ Great
+ Charged it via
+ Car cigarette lighter
+ Really?
+ I don't
+ I mean
+ Can we do it?
+ Can we do it?
+ Okay okay
+ So the ask isn't car cigarette lighter
+ The ask is to be
+ Clips
+ So it's
+ What they want out of this
+ Is the ability to
+ Be charged from multiple sources
+ Okay
+ So one of those sources is
+ Car batteries
+ And for car batteries
+ Like you got personal vehicles
+ Which are 12 volts
+ But you have like commercial vehicles
+ At 24 volts
+ Yep
+ So it needs to be able to do those
+ They all want
+ They also want to charge it
+ From like military vehicles
+ So like
+ What's that?
+ JLTVs
+ So 28 VDC
+ Which is
+ But they want to
+ 28 is 24 volts?
+ It's probably
+ You know
+ 14.4
+ Oh yeah
+ So can we solve
+ Is this just an adapter?
+ Exactly
+ Yeah
+ So an adapter
+ To be able to do this
+ Yeah I was about to say
+ And we put it in one of the little naps
+ Yes
+ If you could have an adapter set
+ That connects to
+ Yeah
+ Has alligator clips
+ Or has the NATO port
+ He said that's cool
+ That's what he's expecting
+ Yeah
+ Great
+ And that explains the shore power on there too
+ The shore power?
+ Yeah
+ Probably like NEMA 5
+ Yeah
+ Well actually it's
+ I don't know what interface to use
+ Because he wants to be able to charge from
+ Global voltages
+ So that's probably like
+ 240 and
+ 240 all the way down to like 100
+ Or wherever the lowest one is
+ And also 50 and 60 hertz
+ Okay
+ But in terms of outputs
+ We only need an output of 120 at 60 hertz
+ I mean the
+ For the shore power input
+ I mean
+ Sensing
+ Technology's already abundant
+ Well I don't
+ I don't think we
+ On the
+ Whatever charger we have
+ It just needs to have a wide range input for AC
+ Yeah that's fine
+ That's a solved technology
+ Yeah
+ We don't got to read about that
+ Power Starshield
+ Will it just natively be able to do that?
+ Power Starshield?
+ What's Starshield?
+ Starshield is government version of Starlink
+ No Starshield is the government version of Starlink
+ Oh no shit?
+ Yeah
+ Is it the same physical layout?
+ It's its own satellites
+ Different satellites completely
+ I mean
+ So they never asked about that
+ They specifically said like
+ They power Starlink off of it
+ I mean unless
+ Maybe the IO is the same
+ Like RJ45 plus USB-C
+ I would assume that's right
+ That's right
+ Well the RJ45 wouldn't go to this
+ Yeah yeah yeah yeah
+ But I'm just saying that's what like a Starlink Mini has
+ Yeah I mean I guess we could double check on that
+ But
+ Is it a PoE type of thing?
+ But
+ No no no
+ It has a USB-C
+ Oh okay
+ So that's important
+ Yeah but like that'll just plug in our USB-C port
+ Yeah yeah yeah
+ And we'll be fine
+ Yeah I think it's fine
+ Okay so time check
+ So 2 o'clock
+ I got a
+ I mean with the software
+ Breakout now
+ Do you have these two?
+ I think I'm going to be meeting with this
+ For the day of hyperment
+ Cause I think
+ I was not able to answer this
+ I don't
+ Can you guys continue?
+ Yeah what can I do?
+ Yeah
+ You can skip the first part
+ Like why don't you hang with us
+ To finish this flow
+ Cause you guys are in a good spot here
+ But this is the right
+ Directional process
+ Continue this to break out
+ Like I say
+ I would like
+ Like at the end of the next two weeks
+ Like A we have inventory
+ And like finalized physical interfaces
+ And kind of the exterior stuff
+ We know what our buy option looks like
+ We're buying a VMS
+ And we're going to configure it
+ With this other add-on board
+ Or like again
+ Like what's the maximum buy option
+ And is that
+ Is that viable?
+ And if it's not viable
+ We'll be able to understand why it's
+ It's not viable
+ Yeah
+ And then I want to be able to
+ I really would like to simulate the whole system
+ In all of the noise scenarios
+ Right?
+ These little questions about
+ Like oh you can charge from the case too?
+ Like we should have some kind of virtual environment
+ Like these are all the things you can do
+ One might say a digital twin
+ A digital twin of sorts
+ Exactly
+ So like I want to take a look at that tool
+ Like there's a different way
+ We got to figure out how we would actually put that together
+ But like system simulation feels like an overall gap right now in tooling
+ I don't know
+ I don't know
+ You said that there's a Siemens license
+ Yeah
+ Yes
+ There is
+ Does that do virtual
+ Can we
+ Like we have a SOLIDWORKS
+ Siemens both of those
+ Have ability for virtual
+ What type of virtual simulation do you want?
+ I want an interactive 3D view of the pack
+ With a case with four packs
+ How about we make
+ Like I'm very photorealistic
+ Or just like
+ How about we just make the
+ Use types
+ And then Mario can wrap a 3D layer over it
+ That can be done
+ Yeah
+ Cause then I think
+ It's like these are the types of ways you can use it
+ Yeah
+ And then we'll just send it over to Mario
+ And he can make the thing
+ Have like little dots that flow up
+ Yeah like we want to be able to
+ We need to have non-technical people know what's going on as Mario
+ Yeah this could be a
+ Yeah
+ This could be the sales artifact
+ Yeah I wouldn't call it a simulation
+ That's more of just like
+ I'm not proposing a full EMF
+ We're going to make a full EMF spice model for this
+ But hey
+ Hey here's
+ We have two skews
+ Here are all the things you
+ The scenarios
+ Yeah sure
+ Scenario
+ Scenario
+ Scenario
+ Scenario
+ But I don't think you need to stop right
+ I don't think you need to stop right
+ You want to make your breakfast
+ You got it
+ Well
+ This should be able to make your breakfast
+ And your taxes
+ You can put an air fryer on this thing
+ Okay
+ Okay
+ We'll keep going with this
+ And then I'll be able to go later
+ Yep
+ That's perfect
+ So I think what we should do is
+ Let's put this stuff in a requirements doc
+ I have like a template that I made
+ And then we'll put the extra categories
+ Of like what we can make it
+ Cool
+ Fine
+ Are we getting kicked out?
+ Wait
+ Are you guys doing it right here?
+ We're going to do it in the
+ We're going to do it in the
+ Fine
+ Okay
+ Just please
+ Just please
+ Please not
+ Like that
+ It's like so we can't hang out?
+ Yeah
+ We'll allow it
+ Yeah
+ We'll allow it
+ Mmm
+ Oh what is that?

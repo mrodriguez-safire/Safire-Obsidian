@@ -1,0 +1,293 @@
+ Ramp also I need to update a ramp, this is my main stuff for today.
+ Great. I'm continuing to work on CLEAR, mostly just putting stuff in linear and then writing documentation.
+ I also had to call it 130 with a potential like cloud hosting as a service.
+ Is this playing for CLEAR or would this be fun in the future?
+ This may as well use them for anything else.
+ I went to Dallas yesterday and just tried to like have it straight AI do our systems engineering.
+ Wasn't great, kind of a lot of nonsense in there.
+ So I kind of tried to dial it down into smaller parts and see if it can still help us.
+ Either way, even if we manually use it, it's a good way to organize it.
+ And then I did think of some blockers actually that I have questions for on the contract stuff but more efficient if I just ask people afterwards.
+ Sounds good.
+ I think something for Darren, something for Liz.
+ I'm currently working on seeing what Cloudflare services has to offer and where the intersection between Cloudflare, AWS and seeing if there's overlap or if we can go completely to Cloudflare and have to worry about AWS.
+ Please.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think I'll ask a question.
+ Are you doing area study?
+ Yes, I will also be doing area study this week.
+ Are you aware of the meeting and about area study?
+ Yeah.
+ Yes.
+ Yeah.
+ Requirements for areas have to be on Friday.
+ So, like, in terms of your priorities.
+ Oh, yeah.
+ Right.
+ Right.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ I think it's a good thing.
+ It's a good thing.
+ Yeah.
+ Yes.
+ Yeah.
+ Requirements for areas have to be on Friday.
+ So, like, in terms of your priorities.
+ Oh, yeah.
+ Like, we need you to fill out whatever gaps are on areas.
+ That is absolute number one priority.
+ So, like, I mean, getting anybody else unblocked on step for their demos for the end of the week.
+ But, like, 90% allocation to areas.
+ But it's your number one priority.
+ Yeah.
+ Yeah.
+ Like, again, my expectation is that on Friday we have a conversation about areas.
+ And I'm going to ask questions about off-the-shelf BMS, re-building BMS.
+ Why?
+ How many ports does it have?
+ USB?
+ Like, charge both?
+ So, is that requirements?
+ Or is that design?
+ Like, those types of things are design, which is fine if that's the expectation.
+ But maybe we should --
+ These are, like, high-level requirements that we need -- we need to store -- like, I want the story nailed down.
+ That's high-level design.
+ Like, requirements is, like, need something to manage over-voltage or whatever.
+ Not, like, are we using a COTS battery?
+ Yeah.
+ So, I think maybe we should talk a little bit after that about, like --
+ Yeah.
+ So, I was with Justin, but I thought we're going to have a spreadsheet about --
+ Well, I'm going to put it into -- nicer than a spreadsheet.
+ But, I think there's a difference between high-level design and requirements.
+ So, we should talk about that.
+ Okay.
+ Does the case require two USB ports or does it require one?
+ Right.
+ Yeah.
+ That's a requirement.
+ So, like, you're saying, like, give me the COTS.
+ Are we going to -- you know what vendors are out there?
+ So, that's more, like, design.
+ Right.
+ So, some of that may change in the design phase, but there ought to be a -- we think we're doing
+ this.
+ Like, we -- like -- that.
+ Okay.
+ What do I mean?
+ So, we can come up with a high-level design if that's what you want.
+ Yeah.
+ Yeah, you have to.
+ You have to have a high-level design to be able to answer the requirements.
+ No, I'm just --
+ So, yeah.
+ So, I definitely expect that, like, we are starting to boil.
+ Does the case need a computer in it?
+ Does it have a display?
+ Like, I just -- these, like, really basic, like, what we're delivering questions, we cannot -- we
+ cannot -- we do not have the time to, like -- some of this stuff has dragged on really long.
+ There's no reason we cannot answer the question if that case needs a display and a computer in it.
+ Yeah, yeah.
+ Like, I -- that question needs to be answered on Friday.
+ Yeah.
+ That's our requirement, though.
+ The BMS, whether the BMS is, like, built or not, the -- we should understand for the requirements,
+ if there are COTS options that we think can fulfill our requirements.
+ That is in scope for Friday.
+ Uh --
+ The preliminary high-level design?
+ Yes.
+ Okay.
+ What -- what -- what -- I'm seeing a look of -- oh -- oh -- either oh shit or --
+ No, I think -- I think we should just chat after about more, like -- yeah, I think we should do chat after, just 'cause there is --
+ -- because high-level design is, like, requirement, and I can wait to high-level design, and, like --
+ They're different.
+ -- we only have two, like, days --
+ Well, I'm fine -- I'm fine with putting in the work. I just think we should talk more about the difference and what you want, just 'cause there's, like --
+ -- we have to do a fair amount of design work to define a lot of these things.
+ We can do that, but I think, you know, from -- from an important standpoint for this, like, Friday should be the day where we're --
+ every piece of the book from Darren's end. Like, this is very, very, very, very narrowly for us to execute in one area, which I don't think I have to tell you guys that I know.
+ And I don't know if you know the implications if we don't do that. And I don't think anybody really wants to think about that.
+ Um, at the end of the day, if Darren's asking for requirements, if Darren's asking for high-level design, we should be able to push that forward.
+ And, of course, we can have a separate conversation in setting the correct expectations, moving forward, like, what constitutes as requirements or what constitutes as design.
+ I don't think we need to do that right now. I think we just need to know if Darren's asking for that conversation.
+ Yeah, yeah, that's about right. Um...
+ I think we can do it.
+ I'm not -- I guess the sub -- the notion that, like, it's going to require 20-hour days between now and Friday, like, I'm not expecting that either, right?
+ So, there could be a mismatch here.
+ I'm just a little confused on what you're asking for, to be honest.
+ Okay. So, on Friday -- here's what I'm expecting, 100%. Like, this is good.
+ On Friday, we're going to sit in a room, and I'm going to ask a whole bunch of questions about the box, and we're going to know the answers.
+ And you guys are going to say, "Well, we talked about three or four." And I'm going to say, "We're doing four." And we're going to -- that's it.
+ Like, that will be the requirement. And, like, the ambiguity here about, like, everything will go in a bucket. I'm going to make a bunch of calls if there's, like, we have option A and option B. And we will move forward on those assumptions until we can prove them as not matching.
+ So, a high-level design.
+ Yes.
+ Okay. Sounds good.
+ Yeah. And, you know, again, like, the case. A lot of this is around the case. Like, the pack is better -- BMS -- there's huge questions about BMS in the pack itself. But the case -- like, again, how many ports does that have on it?
+ Does it have a computer in it? Does it have a display on it? I still -- these are major, major, major questions. And we cannot answer the question if we have enough people in the room to fulfill those requirements if that high-level -- if the requirements and high-level design has not been done.
+ And this ball cannot get kicked down the road any further. So, that's --
+ Okay. I think I get it. I think we're on the same page. Yeah.
+ Yeah.
+ Yeah, I'm -- I'm getting it.
+ Yeah.
+ Tomorrow, we're really going to need you?
+ Yes.
+ Okay.
+ Okay.
+ Okay, that's a good one.
+ Okay.
+ Cool.
+ Um, number one, taxes. Getting your taxes sorted today, which is super exciting, frankly.
+ Uh, number two, John is in D.C. right now, so trying to support him, uh, working on the deck for him for an investor.
+ Uh, number three, working with Darren and Liz and Zizha and Gloria on planning, uh, manufacturing manufacturer for us, which is also exciting.
+ Uh, and then, number four, we have the contractor to visit today.
+ So, we're going to do the walk with them at 11.
+ I don't think we necessarily need an hour.
+ I think we can literally do it in 20 minutes.
+ So, Tommy, Darren, just to do it really quick.
+ Bah, bah, bah.
+ Discuss what we spoke about yesterday afternoon.
+ Um, and hopefully it's a lot more in there.
+ Great.
+ Cool.
+ Anyone need anything for me?
+ Um, did you see the message that Justin sent one night?
+ Why did he saw it?
+ Did you have issues with ramp contact today?
+ Yes, I did.
+ I will fix it.
+ Thank you.
+ Oh, yeah.
+ Yes.
+ I...
+ It's low priority.
+ Yeah, it's really low priority.
+ It's weird for me.
+ Put it, put it on the way bottom of your list.
+ Yeah, yeah.
+ But it's okay.
+ So, I'm going to get it done.
+ Um, everything should be good to go with Claudette, so please tell me if it's not.
+ Um, and then we are, of course, going to be moving standout from 10:30 to 9:30.
+ Um, and we're going to be shipping it to Monday and Wednesday and Friday versus every day.
+ Um, utilize the bot on Tuesdays and Thursdays to give people some time back.
+ Um, but I think it would be good for us to kind of kick off our day at 9:30.
+ And I think of getting myself, Darren, and Warrior getting wrong questions from John earlier in the morning.
+ So we want to be able to answer them, you know, in an accessible manner.
+ Um, trying to have a bit of a concern about the 9:30 thing.
+ I mean, when I took the train, I pretty much can't get in before 9:45.
+ Okay.
+ Um.
+ Or I could go in a complete hour earlier trying to get in at 8:45, but that's a pretty early train for me.
+ If, Corey, we can, uh, offline this, if you would be willing to be flexible in terms of maybe getting in a little bit earlier on those days,
+ then we could leave earlier or we can kind of come to, you know, uh, a comfortable day.
+ Okay.
+ Yeah.
+ I could potentially be flexible.
+ What, what days would that be?
+ So we're going to be doing, uh, stay at home Monday, Wednesday, Friday.
+ Okay.
+ Yeah.
+ Yeah.
+ I, you know, this is how you usually work from home on Fridays.
+ Yeah.
+ Yeah.
+ I mean, we can discuss this.
+ It's just, you know, if it was just even a half an hour later than that, that I wouldn't
+ need to change my current commute.
+ Is it so critical that it's at 9:30?
+ Um, I think that there's just some concerns and bottlenecks, uh, from John in terms of questions
+ Um, that we want to try to get those handled.
+ Um, but let's offline it, um, and if they're trying to compromise around in terms of time,
+ I think, you know, I'm getting on and not saying that I need to do this.
+ I'm staying through this.
+ So I just want to press that.
+ It's like, I'm starting my day probably around 6:37 because obviously jobs on the East Coast
+ and I know that, but at the same point in time, like if we're waiting until like 11 to get answers to him,
+ like that's not good for anyone.
+ Um, so that's what we're trying to alleviate by moving that type of movement.
+ It's just that I feel like these stand ups, I mean, you can get answers outside of these meetings, right?
+ I mean, you know, this is more of a sink.
+ Um, let's all find this.
+ Okay.
+ Um, yeah.
+ Cool.
+ Um, yeah.
+ Um, yeah.
+ Um, yeah.
+ Um, yeah.
+ Um, yeah.
+ Uh, yeah.
+ Um, yeah.
+ So, yesterday I finished, I got a scouting code for the monorebo for the EOS.
+ Um, I do have some things to fix because right now it's the, my machine works, but like transferring
+ it into Mario, there's some influence.
+ So, I'm going to spend most of today working more on the CIC pipeline to make sure that it's
+ like SMS is possible.
+ Okay.
+ Great.
+ Okay.
+ All right.
+ Corey.
+ Uh, yeah.
+ So, today I'm going to work on this requirements doc that Dan wanted me to do for EOS.
+ And then I'm also going to, at least on my to-do list, I want to see if I can get my stat
+ tracing working not just for my modules, but for Lucas and Mario, your guys as parts of
+ EOS as well.
+ Um, now I know, Lucas, you're kind of migrating stuff for monorebo, so there might be some
+ additional like work that might be better done yesterday, but I want to see if I can get
+ some of that done today as well.
+ I mean, sorry, better done tomorrow because I'll be in person tomorrow.
+ Um, but, but I, I might want to take a stab at some of that today as well.
+ Uh, Dave, well, it's good that you're doing that now because it's going to test by GIF
+ and skills and, so yeah, that's a good test.
+ Great.
+ Okay.
+ Um, just a quick, uh, note on a couple of things.
+ So, um, you know, I guess Friday will be the end of the sprint.
+ Um, you know, we'll carve out time for show and tell and also going through linear to kind
+ of close out.
+ So ahead of Friday, uh, well today, everybody should be thinking about what, what if they
+ have something appropriate to show and kind of demo, uh, should also be in linear and kind
+ of back, back document, back port, any tasking that kind of happened through the week and have
+ an accurate up-to-date view of like what actually got done and what's for me, right?
+ So imagine that there was a backlog of 10 things in a task or a couple of tasks at the beginning
+ of the sprint.
+ It's likely that not all those got done.
+ So it is nice to be able to look at the ticket and see, okay, these eight got done.
+ These two did not.
+ We then can have a conversation about what to do with the did not get done stuff, which
+ is it didn't get done because it isn't important to do or it needs to roll up and it's, it is
+ important and become sort of the first things, uh, priority for the next sprint if appropriate.
+ So, um, anyway, yeah, uh, please, uh, you know, uh, spend, touch linear, spend time on there kind
+ of tracking the work, uh, that is being done and, uh, we'll be, that'll be part of the review
+ on Friday.
+ Uh, are we planning to do demos in the morning or afternoon Fridays with that?
+ Uh, morning I would say, um, I mean, we, we, we have, we can, we'll, yeah, yeah, let's,
+ there's, there's some flex on that so we can, we can figure out what works.
+ Okay.
+ Okay.
+ No, it's a decoy chat.
+ Thanks, Corey.

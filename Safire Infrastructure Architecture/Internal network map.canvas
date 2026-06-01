@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"83d3d28ff07de1f5","type":"text","text":"# **Think System** \nIP Address (Static): 10.1.16.20\nLocal DNS:  [zephyr.josh](http://zephyr.josh) \n## Docker Container Services\n","x":-840,"y":-390,"width":1320,"height":1250,"color":"2"},
+		{"id":"941e67d3274c974c","type":"file","file":"Safire Infrastructure Architecture/WireGuard.md","x":-800,"y":-180,"width":260,"height":115},
+		{"id":"54fac29680ae3dc3","type":"file","file":"ClearML.md","x":-480,"y":-180,"width":691,"height":360},
+		{"id":"f17c1c998987d0e3","type":"file","file":"Nginx.md","x":-800,"y":220,"width":760,"height":440},
+		{"id":"f9a384db1db573ae","type":"file","file":"Safire Infrastructure Architecture/Ubiquity Dream Pro Max.md","x":520,"y":-322,"width":400,"height":400,"color":"4"}
+	],
+	"edges":[]
+}

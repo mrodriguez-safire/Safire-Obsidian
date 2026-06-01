@@ -1,0 +1,1413 @@
+ kind of coming up with both interface kind of end-user feature specs like
+ technical specs on deliverables as well as plausible how we might fulfill some
+ of those subsystems and some of the internal stuff. Is that safe? Generally, yeah.
+ General kind of picture of things. Okay, so we have heading into this call we have
+ some competing interests maybe said slightly different better way people's
+ lenses on the objective of finalizing requirements different so you have like
+ John's perspective which you know he was there at the very earliest versions of
+ the contract has drafted and has the broadest scope in terms of timeline on
+ how it's evolved and in general his approach is minimize scope as much as
+ possible we want to deliver as soon as possible and meet our requirement that's
+ kind of his view. There is Brent's perspective which is kind of reading the
+ contract to the letter as it's written right now and interpreting things that he
+ believes to be requirements and he and so he's sort of like contract as it is
+ contract as it could be after mods and he's trying to kind of understand what that
+ gap is and then what he's going to need to do to get get there and then from our
+ perspective we've been working on like a little bit of all that right understanding
+ the contract and documented requirements as they stand as well as I think trying to get
+ to something that we can deliver that might be a valid product I would say yeah
+ it's uh what can we de-scope to still make a somewhat decent product that will show
+ them functionality that maybe they'll want to invest in or you know buy some more and what
+ the contract needs to reflect to have us be able to do that. Okay so I think the points of contention in this next call are going to be
+ what I just like read the contract and he's if is there is there stuff in the de-scope and I guess we could highlight and we went through the
+ de-scoping items yesterday. Well we went through features this is like strictly from a task on the contract and deliverable but yes.
+ So I think I think the broad question is of stuff that you guys have proposed as de-scoped is there are there references in the contract what are the what are the references in the contract in its current form that
+ that like we definitely have that that you guys are aiming to definitely ensure are not excluded in the mod.
+ So it's all these other form factors of a battery pack being the bb250 the stub and the 6t battery packs.
+ Okay questions about those are those dumb batteries or smart batteries?
+ I believe they all have BMS. The 6t is definitely a smart battery it's got vests and a BMS.
+ BB2590 is something I'm not sure.
+ They do have a BMS and then I love them on this too.
+ Okay cool.
+ Yeah okay so I don't know I don't know where what I don't know if that is de-scopable or not.
+ I don't know if John like I know John like as I understand the mods that have definitely happened is like de-scoping the vehicle form factors and demonstration units of this.
+ And the shear thickening electronic.
+ And the shear thickening electronic.
+ The smaller form factors I don't know so we can we'll discuss that.
+ Okay go on.
+ The other things that need to go away is NAPC S9 310 certification that's like a year-long process.
+ Okay.
+ And a ton of money.
+ I'm gonna join because Brent can join for a little bit now so I figured it would be helpful.
+ Okay.
+ Okay.
+ Okay.
+ Let's keep this internal for you.
+ Okay.
+ Year-long ton of money and solid chance we don't need it and then have to go back again.
+ And what is that SIRT generally?
+ It's just the Navy's SIRT for lithium ion batteries.
+ So here's UN 38.3 which is commercial.
+ It's got some tests here and then this is what the Navy tests for instead.
+ The only ones that really carry over is short circuit, charge, discharge, and altitude testing from the UN 38.3.
+ The rest of them we can say we're like designing with that in mind.
+ But like this is like having certified to MIL standard 810 meaning we got it now sent it to MIL standard 810 lab for a bunch of vibration testing, rain testing, humidity testing, sand testing.
+ Okay.
+ So UN 38.3, let me ask a question about that.
+ Does that apply to cells or does that apply to packs?
+ Both.
+ So we're gonna buy cells.
+ By the way, if it's an or question, wrong answers from everybody.
+ The answer is if your cells are in a pack, you're trying to sell packs, it has to apply to the pack.
+ However, to do that, we're buying cells that are already certified and then there's only like
+ a few of these that we need to retest at the pack level.
+ So Zizia is having the cells certified.
+ Yeah, we're not going to use Zizia cells.
+ We're going to buy cells that are already certified.
+ Okay, but did we agree on that?
+ Okay, maybe we didn't.
+ But then Zizia cells aren't going to be ready for us in time, are they?
+ And we had a discussion with Element about Zizia brought up 38.3 testing with them
+ during the Larry's meeting and they wanted like 40 samples for cells, I think.
+ And at the pack level, I think it was in like 10 packs or something like that.
+ So if it's like 10 packs, Zizia cells, it's like 840 cells of Zizia's to be able to do like
+ even 10 packs for us is like a little bit.
+ I mean, that's just a lot of manufacturing time and a lot of money.
+ Yeah.
+ Well, okay.
+ So 38.3 for the cells, he's producing right now 40 cells and is shipping them off to the lab to get
+ the ultra cells validated for 38.3.
+ Okay.
+ Do we need to send a pack or a couple of packs with random cells in it
+ that the cells are pre-certified so that the pack goes through a similar sequencing?
+ We will and that is what I have as a goal right now.
+ But that's one thing that I knew Denny's input on and he had good input this morning that
+ I'm like, the concern is the volume of packs that they're going to need.
+ And if they need 10 packs, like we may want to reconsider doing that just because it's going to be a lot of
+ time and money for us to get them 10 packs.
+ Mm-hmm.
+ Like when you say they need 10 packs, does that mean like-
+ We're not getting those back, that's like 10 packs that they have.
+ Yeah.
+ Oh, just like packs.
+ We're going to get the certification.
+ Yeah.
+ Yeah, a lot of these are destructive or potentially destructive.
+ And he's going to need 10 or we won't give you the certification.
+ They need some number of packs as their samples to run through each test.
+ So that is like a this week linear task is like email all these labs, see how many packs they need.
+ But as of right now, I'm leaning towards we should go for UN 38.3.
+ But do you feel the other way?
+ I mean, I can ask what Todd thinks we need for packs.
+ Can you ask him about the prototype exemption too?
+ Wait, what's the question?
+ Hold on.
+ What are we drawing to AI?
+ How many packs do you need for UN 38.3 certification if my cells inside?
+ I mean, does the case need UN 38.3?
+ No, because it doesn't really have any lithium ion cells in it.
+ So it looks like 12 packs.
+ It still has to go through TI.
+ So it looks like 12 packs.
+ Why is it saying 12?
+ Oh, yeah, yeah, yeah.
+ So it's just 12 packs, which there's 48 cells per pack.
+ Yeah, I mean, but I think us producing 12 packs with like early on in our development cycle,
+ that's a lot.
+ No, that's a lot.
+ A lot.
+ Well, I don't think, and then we also have to make another 12 packs.
+ Just like Money Wise, like that's going to cost a lot.
+ Don't, let's not optimize on cost.
+ Just for reference, we're paying $185 for each dry cell for Ultra.
+ Yeah, I mean, so that's another reason why I don't want to use...
+ So like costs, like we do need to do a costing exercise, but like in relative terms,
+ like us producing 10 of those is more expensive than us producing 12 packs of off-the-shelf batteries.
+ It's not just the cell, like the enclosure.
+ I understand, I understand.
+ The enclosure might be really expensive at that volume.
+ Is the...
+ I gotcha.
+ Could that be cool if you have a prototype exception for the Harry's packs?
+ What is the context of a prototype exemption?
+ There's an exemption allowable under 33 for like...
+ I think the intent is so you could ship it to the testing facility without having the certification,
+ but maybe it could be also used for like...
+ I've shipped lithium packs to people and we totally did not have 383 on them.
+ Sure, but we can't.
+ Like we can't fulfill the contract requirement of UN 383.
+ Then we get them modified, so we don't.
+ Yeah, so that's what we need to present today.
+ Yeah.
+ Well, they can't issue a purchase order to buy packs if it's not certified.
+ Correct.
+ Yeah, but they're not buying packs as part of this, so like...
+ Yeah, but that is true.
+ There's...
+ I mean, and I guess...
+ So then the other question is like the pragmatic risk aspect of this is like,
+ this is a new electrolyte.
+ It's a new cell manufacturing process.
+ Like the risk is in the cells.
+ The risk is not largely in the case, even though that's a secondary manufacturing work.
+ Oh, I think we're going to pass it.
+ I agree, but you still have to get through it.
+ Yes, so case...
+ I guess on that slide, can you break...
+ You have to break that bullet into two tracks.
+ So like if this is...
+ If that's a checklist...
+ This is the...
+ From the contract, the different tasks we have to do.
+ So right now it says all Aries cells.
+ I'm going to put...
+ I was going to put in...
+ I guess it's not a plan.
+ Maybe I shouldn't use that.
+ Wait, did you add NPACs?
+ Yeah, but also this is a 20...
+ Yeah.
+ Okay, but on the other side, I guess on the...
+ If you can go back to 16 or whatever it is, what's the slide that was...
+ For testing.
+ Yeah.
+ Okay, so like this should say...
+ Compliance test.
+ Okay, so this slide is all over our compliance tests.
+ To get these two certs.
+ Okay.
+ We don't have a test line, but...
+ So like I would propose adding here for conversation like UN383 ultra cells only, not PACs.
+ Like right now that annotation cells will already be certified.
+ Well, this is for the PAC.
+ This is your cell test.
+ This isn't like just like in Fendix for my reference.
+ But yeah, your sapphire cells are going to be certified.
+ So maybe I should double check on the contract, but you're right.
+ The wording that...
+ Again, this is like a cloud summary, but UA38.3 certification for all ARI cells.
+ So maybe it doesn't mean PACs, but like we're shipping them a PAC under prototype exemption,
+ which is fine if I guess it's...
+ Yeah, because like I shipped a ton of PACs without 383 testing,
+ because there's no way we can make multiples of them.
+ Oh, there it is, but it's just...
+ Like some of them are 280 kilowatt hour.
+ They're freaking massive.
+ I can't make a ton of them.
+ Yeah.
+ Yeah, so...
+ So I think we delete this, and we tell Brent that
+ we are not planning on getting the certification plus for the PAC.
+ The sequencing scheme of things, like that's phase four.
+ Phase five has the ARIs PACs in case.
+ Maybe it's not now.
+ They're kind of, they go back and forth, like even on a schedule.
+ That's terrible.
+ They have like ambient phases.
+ I know, but it's just shitty.
+ Well...
+ Because like there's a pivot towards ARIs PACs and ARIs chases,
+ and so it's like, oh, well, there's not a lot of prototyping opportunity,
+ you know?
+ Whereas like these other things would have had prototype opportunity,
+ like the 6T, the BB2590, the two variations.
+ The battery gear.
+ So there's two, I guess, how are you guys thinking about this?
+ There's like this path moving through the contract requirements, right?
+ And then there's the, there's the, this other path of if we were manufacturing this product
+ today, could we be selling this?
+ And the answer is basically yes.
+ Like to some extent, the contract is running slower than market demand.
+ Actually much slower.
+ Like, I am about 90% sure if that pack was available, we could send a truck,
+ a pallet of those to Ukraine today.
+ Maybe not, you know, not with ultra per se.
+ Yeah.
+ We said Zoom.
+ Just.
+ No, no, no, no, no.
+ Yeah.
+ No, advertising is really good.
+ Um, so the pacing of the, of these tracks are, are definitely different, right?
+ Like there's a scenario where, where like we kind of create a point person and their responsibility
+ is manufacture and sell what we have like immediately.
+ And that means manufacturing packs with cot cells and it's not ultra, but 95% of the use cases are
+ not negative 20 C, right?
+ So that's like this form factor solves a logistics set of logistics problems.
+ If it's just functional without ultra and then for the guys that need the ultra packs,
+ they can buy that upgrade, right?
+ And when it's, when it's ready, like, so like, like how, how are you guys reconciling that
+ from like a scheduling standpoint and as it relates to the contract?
+ Where you're, this contract is, is before the manufacturing phase.
+ Like right now we don't like, we don't have a working pack.
+ So the contract is to get the prototype working pack and then after that is when we would have
+ to go in and do redesign for manufacturability and like long-term reliability.
+ Like right, like we're just making a, a thing full of COTS components, which
+ some parts of that you can sell as an actual product.
+ Some parts of it are going to need to be redesigned in house to make your custom reliable product
+ and optimized for manufacturing.
+ Yeah.
+ So like, I agree with you and on the business side, contract is lagging behind the demand,
+ but on the engineering side, it's kind of the opposite.
+ Like, like we're going to need all the contract time just to get a working prototype in the way I see it.
+ Okay.
+ Okay.
+ Fair enough.
+ Let's go back to the NFC requirements.
+ Okay, so that is called out in the requirements?
+ Yeah.
+ It's a phase four certification, NFC certification for all area cells and prototypes.
+ Oh, this one did have for, for all ultra cells and prototypes.
+ Yeah.
+ So I want to get rid of and prototypes and just, just have to talk about the cells.
+ There is in phase two testing and evaluation for our own internal
+ safety testing, which I think that's what we're going to test for.
+ I'm assuming this new 12 pack volume.
+ We're going to do our internal testing to prove that it's
+ a safe battery pack, but we're not going to get the certifications.
+ Do we have the capabilities to do that?
+ Well, if there's some, I don't think, yeah, I think we still might get that out.
+ Okay, got it.
+ Unofficial.
+ Well, see, that's the balance.
+ If we're sending it out anyways, should we just send it to an official one?
+ Like, maybe.
+ Well, okay, let's come back.
+ I'm not, I'm not, I'm not, you haven't told me yet that we're not getting the NFC approval.
+ But on NFC approval, the thing there is it's a year processed and a lot of money.
+ I'm fine with getting that, but not as part of this contract.
+ I mean, that's pushing the contract out two years.
+ But, but it's not on us.
+ Like, that's external testing service.
+ We don't even necessarily need to pass, like.
+ Like, I guess, per these certifications, is it that we've sent stuff out for certification,
+ or that we've sent stuff out, we've gotten feedback that stuff didn't work,
+ and then we've, we've, we've fixed those issues and then got it recertified.
+ And that's a great question.
+ The way I read this for these tasks means you've gotten that product certified.
+ That's the way I read it, but that's, we, that's something we need to be sure.
+ Okay.
+ So basically, you're saying, yeah, in terms of like the timeline,
+ for that section too, it's like, what, five months on there?
+ Yeah, five months.
+ Yeah.
+ Oh, and then the time sequencing, look.
+ Is it, is it five months?
+ Because that's iteration loops for us to fix stuff, or is that?
+ I'm just saying when it's written.
+ Is that?
+ I think these are probably previous contract loops.
+ Yeah, these are previous.
+ I haven't updated this yet.
+ Yeah, so it's like interesting because the, the phase four stuff happens,
+ it looks like after the phase five stuff.
+ Well, over the, over the.
+ Or during.
+ Yeah, yeah, yeah.
+ I guess because you want to bake some stuff.
+ I haven't been sent it out.
+ That's cool.
+ Ah, yeah.
+ And then still keep making stuff.
+ So is the timeline for that testing bound by them, or us, or iterations?
+ That's what we need to confirm with Brent.
+ The way I read it, it's bound by us and the pop date of our contract,
+ meaning we have to have it certified by the end.
+ So your, your concern is that we can't possibly get that sent off and get the results
+ and iterate and meet the deadline.
+ Yeah.
+ Per the contract.
+ Okay.
+ I, I think that is flexible.
+ Uh, you guys know what the DPA is?
+ Defense Production Act.
+ Uh, so it's a executive, it's like a veto right.
+ So president alone, I don't think Congress has any vote in it, can, um, authorize the Defense
+ Production Act and basically they come to LA and they say we're making rockets in every studio
+ in Los Angeles, beginning, beginning today.
+ Uh, so the DPA will almost certainly, if, if we're still in Iran in like 60 days, it almost
+ certainly will get authorized and it basically means dollars get dropped, certification windows get
+ accelerated, testing gets like greatly accelerated and basically the government's going to be like,
+ okay, here's a gazillion dollars and make, get it done, make munitions as quickly as possible.
+ We're going to get a million dollars?
+ Oh, we don't know that.
+ Uh, uh, we're going to get eight billion dollars.
+ Yes.
+ Well, I, I think like we're in the, we're in this, we're in this game somewhere.
+ We, we are in this game somewhere and for stuff like this where it's like, oh yeah,
+ we can get batteries to the warfighter in like 24 months and we, you know,
+ the testing lab is going to take seven, like the DPA is like, oh no, testing lab,
+ you're going to hire 10X your current staff and you're going to, you're going to run,
+ you're going to get stuff turned around in 30 days moving forward.
+ And so that it happens in lots of little ways.
+ So I feel like that's a good thing to bring up, but I don't think we should be obligated on paper
+ relying.
+ Okay.
+ But, but for the, for the, for the purposes of, I think kind of moving through this process,
+ I think, I think we have to send off for the, like, we do have to incorporate this into the plan.
+ We definitely can talk to Brent about expectation of passing versus starting the process.
+ And whether it's sales only or like with this, do you guys have a different opinion on if the PACs,
+ so the PACs and the cases are potentially NAVC, require NAVC?
+ No, PACs or the case still doesn't do that.
+ Probably just the PACs.
+ But, but if we're going, you know, full certification, then like technically the case should probably have
+ actual mil spec 810 testing and actual EMI testing, like there's a whole,
+ yeah, to make this a product that the military needs, there's a lot of other certifications.
+ I mean, if we've got those certifications, it basically means the Navy can buy it.
+ Yeah.
+ Yeah, now if we do another round of engineering for scale manufacturer and we change components,
+ how much of that has to be redone?
+ Because like, this is like test, LREP, maybe purchase order, right?
+ So test, LREP, re-engineer, or test?
+ Or does the, does the optimizations for scale up somehow get you out of having to recertify?
+ No, if the design's different, you have to recertify.
+ I bet it depends.
+ I swear on 33, there's, there's maybe like provisions for like how much it deviates by.
+ I bet there's some process where it's like, oh, well, I only changed this portion of it.
+ Maybe it's like I changed the switch that's in there.
+ Maybe you need to now subject it just to external short and that's it.
+ No, I agree.
+ I think there's probably, as long as you can make an engineering justification
+ as to why it's not going to affect that, I think that's probably okay.
+ But for full rate manufacturing, at least on the case side,
+ we're going to have to change some things that are going to delete some of the tests.
+ Okay.
+ Okay, so we can talk to Brent about kind of the scheduling of this,
+ but like I would say, I think Napseed, we want to move forward.
+ If we think this is a, well, I guess John could have come in the opinion of like,
+ actually for, he could say that he doesn't want to ever sell these products.
+ I don't know if that's his view.
+ I don't, I don't think it is.
+ I haven't heard that.
+ Like again, I'm assuming we want to make something that we could, could get purchased.
+ And then from just a form factor standpoint, ultra or no ultra,
+ I think the PACs solve a form factor gap right now that is of interest.
+ So yeah, I would say that the plan that we put together in this meeting, I had with the lens of
+ getting the contracts modified and getting the areas program back on track and moving forward.
+ I think it's, maybe we shift this meeting to be that, but I think that's a different conversation
+ about like general battery productization and how the two align.
+ Like everything I made is just kind of how we can.
+ Fair enough, fair enough.
+ Okay.
+ So and your, your position is if the timeline is fixed, the Napseed is a non-starter.
+ Like there's no way we get through that whole Gantt chart on the Napseed approval because.
+ Yeah.
+ There's also just a big factor of if we can cut it out,
+ we should just because of, we're not getting any more money from this contract.
+ The better we spend.
+ Which comes back down to the production track question.
+ Yeah.
+ Because like if the contract is the end of the road, that's.
+ Yeah.
+ That's, yeah.
+ Okay.
+ So we can ask that question.
+ I don't know if that meeting needs to happen first.
+ Yeah, I think it does.
+ I think it does.
+ Okay.
+ Okay.
+ All right.
+ It might change.
+ All right.
+ Go on.
+ Is there, do we have a, is there a grid that basically is like test, test, test,
+ test, test, and then column for cell pack?
+ That grid does not exist right now.
+ Okay.
+ Uh, can you, can we put that summary grid together?
+ Uh, because we may have to.
+ Yeah, by two?
+ Uh, maybe.
+ I mean, you shouldn't, you should, it's kind of,
+ we're kind of moving through the conversation right now.
+ Do you think that's possible to put together by two?
+ I mean, I'm relying on Denny's expertise a lot for the, for the testing stuff.
+ Well, I think it's, I think it's just a summary of what you already have here basically,
+ but it's just expectation about which things we, like we're saying that we don't have to do
+ cell impact for 38.3.
+ So yeah, just, just a chart with checkboxes in it is all I'm saying so that we can,
+ so that very quickly Brent and John can grok like what we're, what we think.
+ Yeah.
+ We want to do that.
+ Yeah.
+ Yeah.
+ Um, okay.
+ So yeah, that, that's it.
+ Just a checkbox grid with like all that in one of those, one shot.
+ Okay.
+ All right.
+ Go on.
+ Sorry.
+ So that's kind of, so we left off at the Nazi.
+ Um, the other thing we're taking out is just the, I'll rip of the SLTV in the bag.
+ Yep.
+ And instead we're giving them some ultra cells, a case and four packs, which I think we're all
+ going to align that.
+ Okay.
+ And I guess the other big de-scoping thing is the timeline.
+ Uh, we're proposing a six month extension.
+ So right now our pop date is August 11th.
+ Uh, we want it to be pushed six months.
+ And I, I have a bit of a timeline breakdown to go through, you know, what each phase of the
+ design is going to take.
+ Okay.
+ Sorry, get back to that again.
+ And then I have to update this since our conversation this morning, but this is the task that, or this is the
+ chart we send them in our monthly report with the new dates of when the deliverables are going to be due and when the, you know, tests are done.
+ Yeah.
+ So I made something similar to this in the past, the case, not the pack.
+ And it took, took me and another dude and a PM about seven months to do it.
+ To do what?
+ To make something like, like the case.
+ It was like the case, but they didn't make the pack.
+ Yeah, we didn't make the pack.
+ So it had like, uh, AC inversion, AC, AC charger, MPPT, um, and then, uh, power distribution unit.
+ And then we also didn't have, since we didn't do the pack side, it already has a PMS.
+ We just did the configuration.
+ And it was packaged somehow, right?
+ Like it wasn't just straight.
+ Yeah, so it's like an enclosure that bolts to the ground.
+ And then there's an HMI.
+ It's like a power button and MPPT controls.
+ And then it's time with time when we have two packs and case and testing.
+ Yeah, the only thing that really changes this for me is if,
+ one big mystery, mystery to me, I guess, is we delivered a V1 case, right?
+ Any work that went into that V1 case, to me, seems to be kind of like into the abyss.
+ Like we have a report from it and some good feedback.
+ But any of the engineering, it seems like, from what I can see, they kind of just like,
+ put it together, right?
+ There's not much documentation.
+ We can't repeat what they did.
+ Unless, like one thing that I could see maybe speeding it up is like,
+ we go through those laptops and there's like,
+ already a good bomb and design for the battery internals.
+ I don't know.
+ Like, I think what could speed up all of this is if that hot swappability was thumbed in the trash.
+ Like, if the case was inclusive of the battery, that would accelerate everything.
+ Okay, but that's the only real selling point.
+ So why do you think, I feel like the hot swappability doesn't have too much complexity.
+ Like, all it is is a communication between the BMS and the case saying charge or discharge.
+ I actually think it does add a lot to complexity.
+ Well, it's like modularity is what you're talking about.
+ One is like having to do another layer of connectorization, like signal power.
+ One is like designing how the cells lives within all these things.
+ Like, instead of having one USB-CPD, you know, we have to have,
+ yeah, on both devices, NetWire on both devices.
+ Agreed.
+ Yeah.
+ It's a little bit of duplicating the same thing, but I agree.
+ It does add.
+ That's why they were able to accomplish the Aries case V1 so much faster.
+ It's because it's all in one.
+ Yeah, it's all in one.
+ And then you're right.
+ I think the big differentiator is the form factor of the Aries pack
+ and then ultimately the hot swap ability to the case.
+ Yeah, you can put it into like a bigger library bank.
+ Yeah, because people can like jump in.
+ Everyone has one.
+ Maybe you only have one case and then people just slap something in there.
+ I mean, that's without the cold cells.
+ Like, the two differentiators of the product is like the specified for military use from like a
+ standards ruggedness perspective, as well as, you know, some of the ports that we put on it,
+ the blackout mode, whatever.
+ And then the other thing is the hot soft ability.
+ And that's the only thing that makes it unique.
+ Yeah.
+ So, yeah, I don't know if you cut that.
+ We can, that is like, to deliver the contract, we can cut that.
+ But I don't think it gets to send you when you're on product we can sell.
+ Yeah.
+ Yeah.
+ Because then it ends up looking like what's already out there in the market.
+ Yeah.
+ It looks exactly the same.
+ Because like they're, everyone, at least like Solar Stick.
+ And then I think from what Tony was looking at, Chariot.
+ And then Rebel Systems.
+ And then kind of essentially in industries.
+ They all have something that looks just like Aries Case B-1.
+ No one has anything that's like Aries Case B-2.
+ So that's, that's a good point.
+ They have power electronics, energy storage, all in one container.
+ That's Rebel Systems does it for sure that way.
+ Chariot looks like they do it that way too.
+ Essentially in industries doesn't do it that way.
+ There's a little different.
+ And then what's other ones?
+ Solar Stick definitely does it this way.
+ I think they call it like battery on system, BOS.
+ So that's, that's, that's their like building culture point.
+ So these things, like to delete them makes it so that we're just like everyone else.
+ What would it be like if you wanted D to be bigger?
+ Yeah.
+ That would be, that's the sweet part.
+ Like ripping apart it.
+ Yeah, D.
+ Which is, which is I think what they did on B1, right?
+ Yeah.
+ They just kind of like, yeah, they kind of, no, they, they cobbled their own thing together.
+ Yeah.
+ Yeah.
+ Yeah.
+ Like Big Tron.
+ Yeah.
+ Yeah.
+ Big Tron stuff.
+ And they wrapped the BMS over a cell stack.
+ From what you know, do you think they have solid documentation on what they did?
+ Or do you think it's mostly assembled in the lab?
+ I don't know because like, I know Hua and he likes documentation.
+ He loves it.
+ Oh.
+ But Nader might not be, I don't know Nader that well.
+ And I don't, I think Nader's kind of see in the pants kind of guy.
+ Yeah, I mean, yeah, there's, there's nothing, uh, in the drive, at least, that documents
+ have.
+ I don't think, I, all I know is Hua said that this was the worst build of his life.
+ And I've done a lot of builds with the guy.
+ And, uh, I was like, what the hell, what does that mean?
+ So.
+ V1 was the worst or V2 build?
+ V1 was the worst build he's ever done.
+ And I was like, this is what he used to do.
+ Because.
+ I think they just, they just bought things and like, put them together and see
+ if they worked and then.
+ Oh, maybe it was like hard or worse like hard?
+ Worse is hard, hard.
+ I think it was hard not in the technical execution front, but more of like, like project management
+ side, I think.
+ I think they were disorganized in me of the documentation.
+ Yeah, I agree.
+ I think it sounded like a scramble to me.
+ Yeah.
+ Very much so.
+ Which is why we're like, sorry.
+ What do you think is reusable about the, like.
+ I mean, really not that much.
+ It tells us, it tells us the general battery architecture, which we can look up on Google
+ and open that up and I don't care.
+ Like.
+ There's nothing unique about the contract.
+ One thing that's helpful is the COTS-VMS side might be helpful.
+ Yeah, but I.
+ I don't know if there's contact controlled or not.
+ No, I just looked into it.
+ It does not, it relies on extra SSRs that we buy and then both integrate with them.
+ Which is fine, but for us, we just need a driver board.
+ We can certainly find stuff we bought before, right?
+ Like.
+ Yeah.
+ Yeah.
+ Like, yeah, there's a chance we find like a few components that are like, oh, like that's
+ just what I'm looking for.
+ Yeah, and we're already going down that route.
+ Okay.
+ Found many of those.
+ We could also request the unit back.
+ It had been at 9530 before the SOCOM event, so.
+ Yeah, now they have it, right?
+ So we.
+ Cause like we had to service it before it went back out.
+ There was some weird shit Nader was doing in there.
+ I think I cut a bunch of wires.
+ Cool.
+ And taped them off.
+ He had like a, I think he had an external DC port that was pointless.
+ That tape.
+ No, no, just electrical tape.
+ There was a lot of.
+ Capcom tape.
+ It's like Capcom tape to the heads and then Capcom tape to the wall.
+ High end, I like it.
+ Yeah.
+ Back when, like, I don't know, around early or late November, uh, time when I joined,
+ uh, saw them at like, they were burning the midnight oil.
+ I was there like midnight, 1:00 AM.
+ They were there cranking it out.
+ No, they did.
+ They had a deadline at the time.
+ They were going to Las Vegas.
+ Right.
+ And there's, there's no way you're making like a proper like TDP.
+ Yeah.
+ To document what you did.
+ If, if you're like, I think they were just putting it together.
+ Who knows?
+ So I think another thing, um, and yeah, that's another part of the contract that makes it hard is, uh,
+ we do have to have proper documentation that we delivered to them and we have to have right now.
+ Oh, this is a good thing to bring up right now in our contract.
+ It says we need NSN assignment, uh, national stock number assignment, meaning that
+ we have to have a pretty organized, uh, bill of materials and every part we need,
+ we use has to be from like a real manufacturer, preferably in the US.
+ Like we can't order things on, on Amazon.
+ Um, it makes the sourcing part a lot more complicated.
+ So my experience, especially at Lockheed is like, that's just how it is.
+ Like that's, if you're going to sell something to the government, it has to be that way.
+ If we can take it out of the contract.
+ Now that, now that said, like we need to break a lot of this into iterations.
+ If you guys could have a case up and running that used some Chinese parts in the near term.
+ That makes it so much easier.
+ There's a question, well, um, yeah, we're going to do a bench top build where we are working on
+ our, uh, supply chain policy.
+ We're starting to draft our supply chain policy.
+ Because what's, uh, Lori is the most paranoid about this.
+ And she is like, we cannot email Chinese companies.
+ That's kind of her position.
+ We can't have any comms with like, like that's sort of, that's the position she's taking.
+ That's a different conversation.
+ Yeah.
+ So then, but then the question is like, well, yeah, can we look at Chinese websites?
+ Like what's like, what do you draw?
+ Okay.
+ Uh, but like then from a parts perspective now, now here, here's the question.
+ I don't know.
+ Can we build a prototype that is a version we know we could never share, but like functionally
+ it all works and we got a Chinese BMS from Amazon and it works.
+ Now we just got to find a U S company to either reverse engineer it or give us something
+ with really similar specs or we're going to build it ourselves.
+ Yep.
+ Like from an iteration standpoint, that's fine with me.
+ Definitely.
+ I don't know if that's allowed in the scope of the contracts to do an iteration like that.
+ Well, that's, that's, um, like we can do that as part of our product development process,
+ but this LRIP unit that we give to them has to match the technical doc, like the documentation
+ package and the NSN documentation that has a full bomb and we can't have nonsense parts.
+ Wait, hold on.
+ Is, is the government buying, buying Yeti and, um, it's called goal zero.
+ Like the definitely those parts are not all made in America.
+ I doubt it.
+ It doesn't have to all be mold in America.
+ That's not a requirement.
+ Every part has, has to have, uh, like full traceability and come from a real OEM manufacturer
+ with a gauge code and a lot of places in China don't have that.
+ Yeah.
+ And there is have, it says in our contract, heavy preference for U S manufacturing,
+ which could change.
+ So like, like the, the actual requirements for defense acquisition, we're getting opinions on this,
+ but again, that could change very soon.
+ So like it becomes a risk analysis that we have to do internally.
+ But I think, I think my general position right now, and we can get this value with, right.
+ Like we should build a version that as quickly as possible, this feature complete.
+ We're 100% source any way we can, as long as we're not breaking the law.
+ Do you guys see that as bench top build or actually fully enclosed package in that case?
+ I feel like a bench top build has got to happen.
+ I feel like, I feel like that approach is only for the bench top build before it goes in that case.
+ I would love to do both actually, and, and say like, Hey, it's not available right now,
+ but we can get it over there.
+ You know, like what if we do source the Chinese BMS, but maybe we can find a German BMS
+ and say like, well, we would swap this out.
+ Yeah.
+ Very much do.
+ Deliverables.
+ We can't just deliver the knife shop, right?
+ Like we've got to make sure it's a factor on it.
+ Yeah.
+ Whatever we deliver them has to have a bond.
+ Like we have to tell them what's in it and they have to match.
+ So I agree.
+ Maybe that is a thing of saying like, to me, that was kind of what this was, the V1.
+ But maybe we can negotiate with that.
+ So, so like there's, there's a model, a mental model of this.
+ That's like one big delivery.
+ And I'm like, like, like let's have two bench top builds.
+ Like let's have the bench top build that cobbles together as much stuff as we can immediately.
+ And then there's a bench top build.
+ That's a little bit more realistic.
+ And then there's a Frankenstein pack and case build that had to cut a hole and stuff.
+ Cause something didn't fit.
+ And then there's an iterate.
+ Like, like if we had six iterations here, I'm fine with that.
+ Now to do iterations like that though, you have to have internal product development.
+ And what I mean by that is cells, we need to have a cell supply chain that is consistent and repeatable and available when we need it.
+ We need to have cell arrays as a product.
+ Like there's like an internal skew for standard, standard lithium ion cell arrays.
+ How many cells are in the pack?
+ 84.
+ 84.
+ 84.
+ 84.
+ It's a high capacity battery.
+ It's a high capacity.
+ But that is a product.
+ So how many 84 cell packs can we produce a month?
+ Like, and we need to be producing those.
+ Even for all of the long term, it's for serviceability.
+ It's like, oh, we had one that got dunked in water and you got to replace that.
+ We're just going to replace that component.
+ But that is an internal part that we need to like think about manufacturing all the stuff.
+ So I know about the replacement front.
+ Most of the lithium batteries nowadays, the cylindricals are not replaceable just because of like glue.
+ Yeah, everyone kind of glues it in.
+ And also the welding part on each of the.
+ No, no, that's my, that's my point.
+ Like you could crack the case open, you could crack a path open, take the array out, put a new array in.
+ No, everyone glues it in.
+ Yeah, you can't do it right now.
+ Yeah, most of the glue it in.
+ The whole thing?
+ It's just because of the form factor, the cylindricals, like it gives mechanical strength.
+ Like maybe we could design it so that.
+ That's surprising to me.
+ Well, I don't think you, your everyday consumer is supposed to fix this thing if it breaks.
+ Well, they, EcoFlow does recondition units.
+ So they take it back, right, run a health check.
+ And then they themselves can replace the prismatics.
+ But the form factor here is like a block.
+ So it's cylindrical formats could be designed in a manner where you could replace the before unit.
+ The cell stack.
+ The cell stack.
+ Yes, they can be designed in that way.
+ It's just like, I was going to glue that thing now.
+ From a software standpoint, different domain here.
+ Being able to test some components in isolation is an absolute requirement.
+ Being able to test cell stacks and replace cell stacks and modularity.
+ Like I would argue it's an implicit requirement.
+ Like we need, we need this capability.
+ If it's only internally for us that we're going to, at the benchtop scale, we're going to have
+ six packs on a tabletop and like we need to be able to drop cell stacks in and out, pull them out.
+ We got an ultra one we're going to put it in now.
+ See if it works with the BMS.
+ So the BMS needs to be reprogrammed.
+ And all of this is in our, like our project development timeline to do that benchtop build.
+ You know, take things in and out, replace them, get closer to the final product.
+ But like what you mentioned about then taking the battery pack at the same time and turning it
+ into a mass-producible unit is not in my mind what I have as part of these 10 months.
+ You know, that's like kind of a separate thing.
+ Like I don't think our designs are going to be optimized for it.
+ At least our current manpower.
+ Well, so, so I, I, this may be just sort of a, a mental model thing about, but like I don't,
+ maybe the main topic is like just modularity, right?
+ Like I, I think it, I think we have to have a very modular design methodology here, right?
+ Like we're talking about ordering an Amazon BMS that doesn't meet our supply chain requirements,
+ which means we need to be able to rip it out and put in a better version.
+ And we need to rip that out and put in a different BMS that is homegrown.
+ Like that has got to be modular.
+ And I think from a system design standpoint, again, same thing we talked about with the software team,
+ the interfaces are more important than what's inside the black boxes.
+ Yeah, uh, as far as a modularity standpoint from software, uh, I have no, uh, no worries on that part.
+ Everything as far as BMS goes and communication between devices is pretty standardized.
+ Um, outputs, relay controls, um, we'll be, if we don't make them in-house and we have to buy them,
+ uh, I would, my software would change a little.
+ You're worrying of different stuff.
+ Yeah, that's what our system design is right now.
+ It's all pretty modular, whether or not we package it in something that is going to be serviceable.
+ So like, I think to me for the mechanical side, it's not so much like each piece is the modular,
+ but more of the design language.
+ Like this is how we construct cell arrays.
+ This is how cell arrays interface with enclosures.
+ That's the modular part, not so much the, cause like, yeah, 14S, 6P, whatever.
+ But defining how these all come together, that's the modularity.
+ Like, oh, now I can make 28S and 1 million P or whatever.
+ The design language for the most part stays the same.
+ And if that's the modularity I'm looking at, um,
+ I think that's on, this could just be language.
+ I think we're, I think we're tracking on the same thing of like,
+ being able to like swap parts in.
+ So let's just talk about the cell stack, right?
+ Cause the cell stacks, like this is actually an interesting internal product.
+ Okay.
+ So he's proved, he produced two bench top scale standard lithium ion cell stacks.
+ Yes.
+ Like two weeks ago before, before last, like wasn't that one of the last things that you found out?
+ Yeah, I was working towards it, but there's like designer visions.
+ I want to do to, to make it better.
+ Okay.
+ It would be a minimally functional version.
+ There's a version in, but you've, you delivered, you delivered two in.
+ Not welded, but there is something there.
+ So the product's not done.
+ It's not, not usable for, it's not.
+ Not usable, no.
+ Okay.
+ So we don't have a product then.
+ Okay.
+ Wait, we need, we need, we need cell stacks to start coming out.
+ We need cell stacks.
+ Wait, just so that we all agree on terminology.
+ When we say cell stack, are we saying that like, oh, the cells are just positioned?
+ Or are we saying they're welded?
+ Or are we saying there's taps?
+ Yeah.
+ So it's a cell stack.
+ What it means is, not on the process side, but in terms of components, it's like bus bar,
+ our current collector, cell holder, cells, cell holder, and then current collector again.
+ And that to me is a stack.
+ Got it.
+ Now in terms of the process that's applied to either glues and then some sort of welding
+ for the electrical connections.
+ I don't care about any of that.
+ Yeah.
+ What's the interface?
+ The interface is bussy.
+ So right now, it's like.
+ How many wires?
+ It's just two for power, and then.
+ Some data sense lines.
+ Well, and then thermistors.
+ How many, how many thermistors?
+ Not however many.
+ You guys find six somewhere around there.
+ So we got eight.
+ Eight wires.
+ We got eight wires, and we got a black box.
+ We have eight wires coming out of the black box.
+ So 14 plus, hold on, hold on, and plus one, 14, so that's 15.
+ Where am I at?
+ 15 plus two plus 12.
+ What is that?
+ No, I'm not making this shit up.
+ This is like real.
+ 15 plus two plus 12 is 29.
+ Okay, so 29 connections.
+ 29 wires coming out of a cell stack, a black box.
+ Yep, yep, yep, yep.
+ Okay, that, I care about that.
+ And like everything else, like internal, like yes, it's important.
+ But like, it's a black box.
+ Like, I just, I need something that is going to be within a rough standard size
+ that I can then plug in to interface with.
+ And that's so you can sell it to people separately, or for internal product?
+ Internal product.
+ Okay.
+ Internal product.
+ Like, it may never, it may never end up anywhere, but we need to start producing those.
+ Well, that's part of the, that's why we broke it up into systems,
+ and then everyone's trying to take a system and figure out what's, what's inside of it.
+ So like that, that, that, that, um, okay.
+ So, but now we can talk, now we can talk about some optimization stuff, and, and skews internally.
+ We need, so we've got a standard lithium ion version of this with $2 cells, right?
+ You're going to find $2 cells, $3 cells.
+ Great.
+ So 3 times 80, like we're at 200 cost, 300 bucks in material cost to produce one of those.
+ Great.
+ Like, that's a baseline.
+ The ultra version of that is going to be $200 times 84.
+ What's that?
+ A lot.
+ A lot.
+ A lot.
+ $210 times 80.
+ 168 something something.
+ $20,000.
+ It's going to cost $20,000 to have the ultra version of that.
+ So, like, that's a whole nother issue.
+ That's an older problem.
+ It's another, uh, it's, it's another thing working on, um, well, but, so.
+ This ties back to everything, because like Zizia is making right now a Ferrari ultra cell.
+ He's making a Ferrari ultra cell.
+ To fill the contract, not to mass produce stuff.
+ Like, they're just, this quantity thing though, he's like,
+ Oh, it just gets cheaper when it quantity.
+ And I'm like, mm, no, we're actually using this.
+ No, there's really no.
+ Sela nano treatment on the anode also.
+ And I don't know how much that costs per unit.
+ That might be, that might be like $12 per unit.
+ Just that one little thing.
+ So we got to break down the supply chain.
+ I asked him today explicitly.
+ I said, let's put the ultra electrolyte in a fell off the truck.
+ Dry cell.
+ Like, I want a 50 cent dry cell and I want our electrolyte in a 50 cent dry cell.
+ Yeah, it's not going to have the energy density, like top line mark.
+ But we can produce these, like sample ultra packs, right?
+ With lower, slightly lower energy density.
+ But it's not $20,000.
+ It's like $2,000 now, right?
+ Like, it moves us in the ballpark.
+ Where again, we have multiple SKUs.
+ So we start producing those.
+ And now we can talk.
+ Because in terms of quantity, we need a lot more than this contract says.
+ So yeah, just again, like big picture.
+ Like if we're doing that, where we're designing every subsystem to be its own
+ producible product, it's just going to add way more.
+ It's going to be way more than 10 months.
+ Like, 10 months is to get to like a working prototype all enclosure where we're not.
+ Like, his cell stack is just like Zizia's.
+ It's going to be Zizia's version of the cell stack.
+ It might cost $10,000 to build.
+ And that's a crazy number.
+ But it's going to be Zizia's version of the cell stack.
+ But why does it take more?
+ Like, when he makes it, if Danny's responsible for making the cell stack,
+ like, what's the more consideration here?
+ Every cell stack he produces is going to have 29 wires or whatever that number we just came out with.
+ So that interface now is standardized.
+ It can go in that system diagram.
+ If we need to pre-manufacture some connector sets, now we can pre-manufacture some connector sets.
+ And everything he produces in these cell stacks is going to meet that contract.
+ I mean, you can answer that if you want.
+ But, like, the version that we're going to produce in this might be a 3D printed structure.
+ It might have some tape in it.
+ Definitely tape.
+ Yeah, it's going to have tape in it.
+ It might have like a stock.
+ You're talking about the pack.
+ The cell stack.
+ It might have some solder in it.
+ They're all things that you, like, just aren't made for mass producing a product.
+ They're made to have the product work once.
+ And then you have to go in and redesign.
+ In terms of what the next steps look like, it's like,
+ FPCs, ultrasonic welding, or the FPC connection.
+ But if we're going through those steps for every single cell system, then it's going to add a
+ shit ton of time to your whole system.
+ To me, there's like this.
+ To be achieved.
+ One is like, which I'm more aligned to, is the contract completion in the fastest time possible.
+ The other one is like, saleable product and future trajectory stuff.
+ And so, I feel like these are kind of at odds with one another.
+ Like velocity versus...
+ Unless we decide right now we want to make everything be a scalable product.
+ And I need to shift that 10 months to close to like two years.
+ Yeah.
+ And the reason why I say it's at odds is like, yeah, if we change the velocity,
+ then we can start really like, melding these two things together.
+ Okay, let me, let me, let me ask one.
+ Go ahead.
+ I have a question.
+ Why do we want to scale up Danny's cell pack when there's like a lot of battery manufacturers?
+ You can tell them stuff.
+ Yeah.
+ You can tell them to make what Danny's making, but they'll make it way better,
+ more professionally.
+ Yeah, yeah, yeah.
+ And then why we're having Danny make it is because we only need like, five, ten.
+ But I would like to transition over to like...
+ Yeah.
+ Because like where Michael used to work, he's like, Custom Power did that all the time,
+ of making custom packs for people.
+ Okay.
+ Yeah.
+ I don't know why we're trying to get that higher.
+ But I think like if we lock in the interface layer, then we can kind of,
+ we'll, we'll swap in whatever we can to file with the interface layer.
+ Let me ask, let me ask Stroppel, Stroppel, how many cell stacks do we need to produce
+ or will we have to produce by the time we deliver this contract?
+ Ten.
+ And then plus.
+ I'd say if we have to do the testing.
+ Couple different iterations.
+ We're going to say no UN 38.3 full testing.
+ We're delivering four cell stacks.
+ I think we might go through like, I don't know, four, five iterations, four iterations maybe.
+ I don't know.
+ So like, sans testing?
+ No, no, no, no, no.
+ Oh, inclusive of testing?
+ I think like somewhere between 16 and 20.
+ Let's pull the game on this one.
+ Yeah.
+ I mean, let's just assume 10 goes to testing, then 10 for each one we use.
+ Wait, but we also have to make it for the customers too.
+ We have to make any for Lori when she goes to, you know, BD stuff.
+ How many BD things do we need?
+ How many marketing things do we need?
+ I mean, I think we're closer to 50.
+ I think we're closer to 50.
+ Probably, yeah.
+ I think that mix of 50, some of them are going to have ultra cells in them.
+ Like a couple of them are going to be really expensive.
+ Uh, we need, we need to make a really cheap, there needs to be like a really cheap version
+ that we know we're going to blow up or like, like, are disposed, destructible, disposable like,
+ for rapid prototyping.
+ So like, well, I have some questions about that, but like, there's going to be,
+ we're going to need closer to 50.
+ I think, no, I think the numbers are closer to 50.
+ And I think there's variations of, of these cell things.
+ But the interface needs to be locked.
+ Yeah, yeah, yeah.
+ Like that piece.
+ And, and like, how ugly the welds are, I don't care.
+ It doesn't matter.
+ But you don't care if you're in the field if it broke it.
+ So I do have one question, which is, is there a seal?
+ Isn't there a way that, like, what can we seal the battery back with so that it's like a gasket?
+ A gasket?
+ Or, or an RTD or something.
+ Seal it in which way?
+ Like, uh, like shrink wrap.
+ There's like thick shrink wrap plastic.
+ You like put on something and you heat it up.
+ Oh, oh, you mean for the cell stack itself.
+ For the cell stack.
+ Oh.
+ And now it's just got a, uh, uh, uh, insulation.
+ It's like a plastic insulation wrap.
+ And now it just looks like a blue cube with a wires hanging out of it.
+ Like, can we, can we seal that and just like make it so it's enclosed?
+ Yeah, so for just the production or for bench top or?
+ As a general standard, as a general standard, would you not seal?
+ Do not want to because like, uh, it impacts the thermal performance.
+ Like usually insulators of electrical stuff is insulators of, uh, so we want, we want to maximize heat
+ dissipation.
+ Also, I know where your mind's going from this.
+ I know the pictures that are in your mind, like the blue heat diagram.
+ That's for typically LFP or, uh, lithium iron phosphate.
+ Okay.
+ Uh, PACRA is not for lithium.
+ Like they do that stuff, but it's, it's probably like relative to the loads and the size of the cell array
+ and the thermal mass offered, it's more than mine to be like, oh, I can put all this heat into my cell array.
+ Whereas like, we want to reject it to the environment.
+ It's, it's like, it's like distinctly against, uh, good thermal, uh, heat transfer.
+ Okay.
+ Yeah.
+ So open, open question.
+ Like any drone battery I've ever seen is sealed.
+ Most of them have some kind of like seal it, but they don't have some of the thermal issues
+ optimizations we're going after.
+ There is also a handleability feature here, which is like, hey, yeah, we made this thing
+ and they're on the shelf.
+ Drones, like the baby drones or the DJI big ass ones?
+ Think about the ones that we have on our desk right here.
+ Like those.
+ Yeah, the little ones.
+ There's no BMS.
+ It's like the ESC just kind of goes to town.
+ Yeah.
+ And then it starts beeping.
+ It's a cell stack.
+ Yeah.
+ It is a cell stack, but it's like.
+ The simplest one possible.
+ Yeah.
+ Those are very simple ones, but like, if you look at the industrial DJI batteries,
+ it's like, oh, they're not in case, they're like pouch cells, micro channel.
+ Yeah.
+ Fair enough.
+ Well, the pouch cells.
+ Yeah, they're pouch cells.
+ Yeah.
+ They're sealed.
+ Wait, what?
+ They're in a pouch.
+ They're in a pouch.
+ They're in a pouch, but like this.
+ Okay.
+ Anyway, there is a handleability thing here, which is like, hey, the battery, the cell stacks
+ with like all the metal tops are like, that's dangerous.
+ Yes.
+ Yeah.
+ This should not be handled by any of the people.
+ We shouldn't be putting that on the rack outside.
+ Yep.
+ Of the clothing.
+ So, so there's a safety piece to this.
+ I understand.
+ And maybe, maybe for production, but I would propose, in making this module,
+ that's not much cluttered.
+ We do seal, we potentially find something we can seal them with in, in, for general engineering,
+ and that when they go in the pack for production, we are removing the seal so that we get the
+ max thermal covers on it.
+ And the whole idea of this is because Sapphire Ultra Cell Stack is a product of ours.
+ That's the reason we want to do that.
+ Yes.
+ Okay.
+ And, uh, guys, guy yesterday, Chuck, right?
+ Is that his name?
+ Uh, Charlie, I think.
+ Charlie, I think it's Charlie.
+ His name might have been Chuck.
+ I think we call him Charlie.
+ We're going to call him Charlie.
+ You met Charlie.
+ Who else met Charlie yesterday?
+ Maybe not.
+ Is that the guy who had an app on?
+ Yes.
+ I didn't need advice on him.
+ Very, very briefly.
+ So, what, what, I don't know what his...
+ He would buy, I, I don't even know if he, I don't know if he was interviewing for a job,
+ if he's a contract, like a consultant, or, or what his actual role is, but what I did get out
+ of the conversation is he can sell, or he can sell battery packs to the Navy tomorrow if we could
+ modify the form factor of the case, sorry, sorry, of the pack.
+ What does he want with the pack?
+ Like how does it work?
+ Submersible.
+ Oh, okay.
+ I don't know, that'd be sick.
+ Yeah, we can, we can, we can do anticipation capability.
+ Just think about the problem.
+ We, we can do that.
+ It could be infinite.
+ So, so, like product, like it's not really a product, but if it were a product internally,
+ could we sell it?
+ Probably.
+ Yeah.
+ Like, like, again, with, and we bring in somebody like him and be like, okay,
+ actually, we got another product line there.
+ We're going to commercialize the cell arrays.
+ We're going to build a version of the pack that is just, like, like...
+ But the question about is that, is that inside this contract, or...
+ No, it, it isn't.
+ It isn't, it isn't, but...
+ Yeah, but before this meeting this afternoon, like, I assumed four engineers, mostly full-time,
+ right?
+ I understand.
+ I understand.
+ So, I understand.
+ So, it's not all the table together.
+ It's something that we need to...
+ The modularity, like, again, if John, we...
+ The first question for John is, like, John, are we aiming to sell a product in this arena,
+ right?
+ Because, like, we, we have a pivot, right?
+ The company, strategically, we've pivoted from being our to our company, but we have contract
+ obligations.
+ We're definitely finalizing that, you know.
+ Again, I think we're selling hardware and software.
+ That's sort of where my head is, and...
+ And, and...
+ So, like, we need EOS because we want to monitor all this stuff, and we're going to sell it all
+ as a package, but we need to be selling batteries.
+ Whether we're just licensing, working with partners, and, like, they're licensing our logo,
+ or they're licensing our electrolyte recipe, or their whatever, I don't really care, like,
+ which way that goes, but I think we're bundling a full solution here, which includes the hardware.
+ And again, what we have as a competitive advantage is access.
+ We had Chuck in here yesterday, right?
+ Like, nobody had, nobody else had Chuck yesterday.
+ Chuck has great stories.
+ Chuck has great scenarios.
+ He has use cases for well-packaged batteries.
+ So there's an opportunity there, and on the, and we have to get to the commercialization side,
+ as, unless we're just going to be a research organization, which I don't think anybody has
+ appetite for, so.
+ So, so yes, we have competing interests here, because there is contract focus and, and that track.
+ The modularity is really important to me.
+ I think, I think, I think just internally, in the scope of the contract, you know, thinking about the BMS as a black box, I would, I would love to, I know the answer to this question.
+ Is there a standard BMS interface spec?
+ Awesome.
+ So ideally, oh, you're in this, you're in this power range.
+ Oh, you need the XYZ, all the BMSs are compliant with the XYZ, uh, BMS interface spec, and you got 12 ports you can plug into, but you need to plug in three, and the other ones are optional.
+ Yeah, so they, they do that, so like the physical layer isn't defined, but, like, the pinouts are based on what S counts you want to address.
+ So that, that exists, like, this can go up to, I don't know, I'm going to mix the numbers up, 16S.
+ Yeah, but, but that's not standard across manufacturers, per se.
+ It's not, it's not, but it's like a harnesses thing that interface.
+ Yeah, so that, that would be ideal, but.
+ And also, to just dial back real quick, in the sense of, like, being able to have these additional capabilities, like modularity in design,
+ because, I guess, while what you're saying is not working, we're not going to build towards this as the end goal to be able to, like, have everything, like, you know, he has a cell pack right now,
+ but through this contract, we are already building that capability, so why not make it such that we can, you know, use these systems that we're designing for later use?
+ Yes, we can, we can, we can likely commercialize sub-components of areas before we can commercialize.
+ Got it, okay.
+ So I think we should pick what portions we are, you know, sub-licensing, and then I, we just have to, like, adjust our contract timeline to meet that.
+ Like, yeah, there's only some things that we're going to be selling as a sub-product.
+ Oh, also on the, uh, manpower front, um, is it off the table for hiring, or is there that, like, something that you're thinking about as a high likelihood that we can hire soon, because that would be nice.
+ So there's two considerations there.
+ Number one, just straight gaps.
+ We don't have, like, there's, there's some area of this project that, like, we don't, in this room, we don't have the experience base.
+ We kind of haven't done before, and we're not particularly well up the learning curve in being able to do it the first time with a high degree of certainty, so we want to bring in outside expertise.
+ So that's one, definitely open and, and possible.
+ The second is, hey, we've got a timeline, here, here's the long pole in the tent on the Gantt chart, and it's, I'm gonna, I'm gonna pick on Zizia.
+ Zizia can produce 10 dry cells a week.
+ If we had four Zizias, we can produce 40 dry cells a week.
+ If we need 840 dry cells for 10 Ultra Packs, we need more Zizias.
+ So, we're gonna, we, like, again, show me an opportunity where adding more manpower can shrink the timeline, and we will, we will take that case by case and, and address it, so.
+ So, I don't think, I don't think this modularity mindset necessarily affects timeline at all, I really don't.
+ I just, from a, it's from a systems perspective that the BMS is modular, and we're taking out version one, and we're putting in version two, we're taking out version two,
+ and putting in COTS version three, we're taking out version three, and putting in a custom version.
+ Like, we need, knowing that we're going to need the BMS to be modular, we need to standardize on what that interface is going to be,
+ so that when we're looking at COTS modules, the work that we're doing is all the, all the, making the COTS BMS compliant with the interface IO that we need,
+ and that we can drop something in if it's got the right physical and pin, pin assignment connectors, it'll come, we know it can confidently work.
+ And that allows us to use partners too, right, for all this stuff, right, custom power, like we go to custom power,
+ we got to give them a spec, dude, give us a battery pack, it's got to be this big, and it's got to have 29 wires on it.
+ That's 90% of the conversation, right, um, on that front, do we need 84 cells in a stealth stack?
+ Yeah, to hit that 1.5 kilowatt hour target, like, it's still shy of, like, the runtime that they wanted to see.
+ I understand, for Benchtop, can we have four cells?
+ Yeah, but, like, depends on if you want to do power stuff, that's the catch.
+ So, for Benchtop, I want to do functional, I want to do functional.
+ For Benchtop, we can use a DC power supply, you know, like, you know.
+ Yeah, we have that capability right now.
+ We can switch out certain things.
+ So, like, initially, if we're testing our whole switching circuit, just using DC power supply,
+ that gives 50 volts or whatever.
+ That's just for discharge.
+ Yeah.
+ Yeah, like, the long pull in the tent for me is behavior, it's the behavioral testing, yeah.
+ So, well, it depends what you're verifying.
+ If you're verifying the cell stack itself, then you can't.
+ I'm verifying the user story that I just got a battery pack in the field,
+ and the first thing I'm going to do is plug it in and charge it.
+ I'm going to get it up to 80% or whatever is recommended,
+ and then I'm going to unplug it, and then I'm going to plug my phone in,
+ my laptop, and I'm going to have it power on my laptop.
+ Well, that sounds like power energy stuff, so I would
+ say then, in that case, we would need a full array.
+ I mean, unless we're going to get a very expensive piece, a lot of equipment, they can do all of it.
+ If you're verifying the cell as a product, you can do that with three, four cells, whatever.
+ If you're verifying our pack as a product, you need the full stack.
+ I'm just going back to the cell stack.
+ How many partitions do we have in the cell stack?
+ Aren't there only four sections?
+ Yeah, there are 14 sections.
+ Okay, do they all need to be connected, fully connected?
+ Yes, to get total voltage.
+ So we need 14 cells.
+ Okay, so can we make some 14 cell stacks?
+ We can, but then we can't do the, like,
+ I want to charge it at 80%. How long does this take?
+ I want to charge my laptop.
+ That's where the problem comes in, because the total energy is not the same.
+ Like, what does that effect through the rest of the system, though?
+ I mean, just like if we're not testing the cell stack itself,
+ if we're testing the system, we might as well use a DCP.
+ Yeah, yeah.
+ But that's only for discharge.
+ I mean, we have, we have, hold on, for discharging,
+ let's say we're doing for charging, we have a dynamic load of load tester as well,
+ then we can see how much current will come in.
+ And these are all, you can put a load on the other side.
+ Okay, let me ask another question.
+ How many firmware revisions are we going to have before this contract?
+ We're going to have, like you said, we build out each individual system.
+ He's going to have really light firmware to test each individual system
+ before we hook it up to the broader system.
+ So what's the number, what do you guys think?
+ Are you counting the testing firmware as a firmware revision?
+ Like how many, as far as like revisions?
+ Like of the full final firmware product?
+ Yeah, so he, so we get to firmware 1.0.
+ Yep.
+ Which is like, it's got, it's got all core functions in it.
+ Yeah.
+ And then we install it on a, on a battery, a pack.
+ And we start testing internally.
+ And we start going through the behavioral testing.
+ How many revisions post that?
+ I guess I don't want to get caught up too much on how much like revision means.
+ Like, is that a commit?
+ Is that a, you know, but.
+ Iterate, okay.
+ Iteration.
+ How many, how many, how many times do we need to upgrade the firmware on the pack for,
+ till we're.
+ I could see me doing those.
+ Truly feature complete.
+ I could probably see me doing like a hundred.
+ I think it's a hundred.
+ I think it's a hundred.
+ I think it's a hundred.
+ I mean, the iteration looks pretty quick.
+ So, so like we got it, we got to do like very, very, very, very quickly through the iteration cycle
+ time is actually is the bottleneck in a lot of these scenarios.
+ So, uh, and to your point, as far as like, just being able to spin up, uh, spin this up and run,
+ uh, like, uh, got the can devices, got some Chinese BMSs.
+ Yeah.
+ Um, I can start making, uh, firmware to have our own, uh, Sapphire communications
+ with canvas to start like now.
+ Okay.
+ So, so my, my rhetorical question here about the cell stack stuff is like, what's the dumbest,
+ what's the simplest, lowest cost, most basic, real cell stack?
+ I understand that we don't get the full capacity, but like, don't we just have a lower,
+ like the fuel gauge chip, for example, on the BMS gets programmed with chemistry.
+ It doesn't get programmed with capacity.
+ So, what are we, what are we, what are we like, I guess, getting out of making this dump pack?
+ Do you want to make it a product or?
+ Oh no.
+ So with this like bare bones level of pack, I think to do functional testing, like do these feature
+ sets work?
+ Yeah, we would need like, I don't even know if we need 14 cells.
+ Cause like, it would just be a supply or something like that.
+ Or you could put 14 of these things together.
+ I think it's pretty basic for that.
+ And then we could just take thermistors on.
+ But if you're like, you had an example of, I don't know, charging phones or whatever,
+ um, then it's not representative just because.
+ Well, it doesn't tell us how long a real pack would be able to charge.
+ But we could put loads and have equivalent, you know, like, oh shoot, this is six times plus the size.
+ Well, let's reduce the no load by 6x and we have a good estimate.
+ We could do that too.
+ So it costs us, uh, let's see, it's a tenth of the cost for us to create these mock cell stacks.
+ That we can actually kind of take all the way through the bench top engineering construction cycle.
+ Test the firmware, test like all the behavioral stuff.
+ Yeah, all of them together in like a week.
+ Yeah.
+ And it's just.
+ Well, it's just because we have those ARPIN, uh, cell holder teams.
+ Yeah.
+ Are we proposing a 14S1P instead of a 6P?
+ Not for, no, no, no.
+ Which I agree.
+ It's just for accelerating the bench top development work.
+ Yeah, yeah, yeah.
+ Or accelerating work, that's what I'm saying.
+ Yeah.
+ Yeah, yeah, yeah.
+ So it's six times less the cost.
+ Yeah, it's less cost.
+ It's less, again, we're not, we don't need to build to capacity, right?
+ We know, we know we can add more cells and, and hit a higher capacity thing.
+ But like, uh, again, the iteration is, if, once you get to your iteration speed is our bottleneck.
+ Being able to rapidly produce multiple cell stacks that we can have wired up and,
+ like, it's sort of like if everybody had two cell stacks on their desk right now,
+ that potentially opens up our ability to ask if we've only built two 84 cell stacks,
+ we have a bottleneck that we might build a little bit.
+ I don't know.
+ I don't know.
+ It's easy.
+ We can order.
+ Uh, we can start putting stuff together very soon.
+ Okay.
+ But it won't be too...
+ I don't, I don't know how, like, I think we should make all the systems individually first, but...
+ Yes.
+ Yeah, we can.
+ I mean, but we have the capability.
+ So, so when you say we can order one?
+ Yeah, I can order an 18650 version.
+ Hopefully get it in.
+ Because it doesn't, like, it doesn't have to be cylindrical.
+ What's the 18650?
+ Oh, it's an 18 millimeter.
+ It's, it is a cylindrical, that's smaller, but I can get other form factors.
+ Or, I, I have, like, a ton of LTO cells in my garage.
+ I mean, like, again, so what's inside the black locks, I don't care about.
+ The interface is the important part.
+ 29, 29 wires and, like, whatever, visible standard connector, so that, uh, but yeah, we can have,
+ I, I, okay, so that doesn't, that doesn't really solve the problem, right?
+ Like, there's no difference between the 18, yeah.
+ Yeah, yeah, yeah.
+ But it's, it's, it's just more readily purchasable.
+ Why is it more available?
+ Oh, I think more hobby level stuff is run in the 18650s.
+ I see, yeah, I see.
+ It's a little common one out there.
+ Okay.
+ All right.
+ I mean, yeah, maybe, like.
+ Yeah, yeah.
+ I think there's many ways to skin this cat.
+ Okay, okay.
+ Uh, chemistry is the same?
+ Yeah.
+ For the 18650s, totally.
+ Just for a factor.
+ Yeah.
+ Uh, yeah.
+ Okay, all right.
+ Anyway, so, cell stack as an internal product, GMS as a black box, like, just think about
+ the modularity here, um, because, uh, it will enable us to move quickly, pull in a partner
+ and say, hey, can you build this part of it?
+ And here's a, here's a prototype we built.
+ Now build.
+ Tell us how you can spec the same thing.
+ Uh, okay.
+ What time is it?
+ Lunch time?
+ All right.
+ Um, okay.
+ So we got a framework for this conversation.
+ We'll see how it goes at two, three?
+ Two o'clock.
+ Two.
+ Two, okay.
+ Right after lunch time.
+ All right.
+ Let's break.
+ Thank you.
+ Thanks, everybody.
+ See you guys here.

@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "969717ee03d9d31c",
+    "type": "split",
+    "children": [
+      {
+        "id": "fe64f5220f941e71",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bde906178700b000",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "c2edea9fa740af6a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ARES/Test Plans/TP-04 MIL-STD-882E System Safety Test Plan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TP-04 MIL-STD-882E System Safety Test Plan"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7dedb25616d4a21a",
+    "type": "split",
+    "children": [
+      {
+        "id": "862d5f67b06d633a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "29317381ab06dce2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b4ca4377ea64e140",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "hot swa",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "81c254348bbff7e8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 206.5
+  },
+  "right": {
+    "id": "40901929a5f9a5b4",
+    "type": "split",
+    "children": [
+      {
+        "id": "a779ce077093780b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "353eea2a8b47b346",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Drone.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Drone"
+            }
+          },
+          {
+            "id": "7d46c2f8dc2d8ba5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Drone.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Drone"
+            }
+          },
+          {
+            "id": "3dbb1823818e8e50",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b5a959478a446db2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Drone.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Drone"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "c2edea9fa740af6a",
+  "lastOpenFiles": [
+    "ARES/Test Plans/README — ARES Test Plan Index.md",
+    "ARES/Test Plans/TP-04 MIL-STD-882E System Safety Test Plan.md",
+    "ARES/Test Plans/TP-06 General Functionality and Safety Test Plan.md",
+    "ARES/Test Plans/TP-07 Failure Mode Test Plan.md",
+    "ARES/Test Plans/TP-03 UN 38.3 Li-Ion Transport Test Plan.md",
+    "ARES/US-01 TACP Operator — Power and Charge.md",
+    "Builds/Drone Build/Drone Build.md",
+    "Builds/Drone Build/00 - Hub.md",
+    "Builds/Safire Drone Setup.md",
+    "AGENTS.md",
+    "Builds/Drone Build",
+    "Meetings/2026-05-11T15-22-Voltaiq-consultation-with-Tal.md",
+    "Meetings/2026-05-11T12-46-Bevco-consultation-with-Hugo.md",
+    "Tooling/transcripts/2026-05-11T15-22-Voltaiq-consultation-with-Tal.txt",
+    "Tooling/recordings/Voltaiq consultation with Tal.m4a",
+    "Database.base",
+    "Tooling/transcripts/2026-05-11T12-46-Bevco-consultation-with-Hugo.txt",
+    "Tooling/recordings/Bevco consultation with Hugo.m4a",
+    "Tooling/transcripts.zip",
+    "Meetings/2026-04-27T16-42-Advisor-Issac.md",
+    "Tooling/transcripts/2026-04-27T16-42-Advisor-Issac.txt",
+    "Tooling/recordings/Advisor Issac.m4a",
+    "Untitled.canvas",
+    "Bolt/Bolt Dev.md",
+    "Risk Analysis — Danny Kim Departure.md",
+    "Home.md",
+    "Meetings/2026-04-27T12-34-Danny-Hand-Off.md",
+    "Meetings/2026-04-27T12-43-Danny-LARES-DUMP.md",
+    "Tooling/transcripts/2026-04-27T12-43-Danny-LARES-DUMP.txt",
+    "Meetings/2026-04-14T10-42-EOS-architecture-talk.md",
+    "Meetings/2026-04-23T17-59-New-Recording-14.md",
+    "Meetings/2026-04-22T15-17-ARES-SYNC.md",
+    "Meetings/2026-04-23T15-05-ARES-DESCOPE.md",
+    "Meetings/2026-04-21T12-30-Epik-systems-Tim-CEO.md",
+    "Meetings/Meeting - Redundancy, Data Centers & Energy Arbitrage.md",
+    "Meetings/2026-04-22T13-57-Pre-ARES-sync-internal-discussion.md",
+    "CLAUDE.md",
+    "Safire Infrastructure Architecture/Internal network map.canvas",
+    "ESO Dev ecoSystem.canvas"
+  ]
+}

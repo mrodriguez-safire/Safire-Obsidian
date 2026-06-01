@@ -1,0 +1,3237 @@
+ yeah and if you have if you look at like a table of time like timing the timeline all the phase
+ four activities actually occur towards the tail end of the phase of the l rip activities of phase
+ five activities so there's overlap and then they continue on so because like that would make that
+ kind of like more indirect evidence saying like the testing was supposed to happen after you made
+ articles yeah so agree it very explicitly says we need not only to do the test officially but we
+ actually need to pass the test and get certifications the UN 38 3 8 weeks 25 K 12 packs like maybe doable
+ Nazi we just can't do it's it's 12 months 500 K and 45 packs oh Jesus wow
+ give me give me where are those stats in the spreadsheet those stats that I just said yeah
+ those are nothing from oh oh so you know they're all ranges but UN 38.3 is going to take about eight
+ weeks this is just for for any for like our pack yeah long I think it's any small battery or large
+ the sample sizes are pretty similar the sample sizes are pretty similar and I'm assuming the timings are similar
+ she's off today okay okay give me those numbers again 33 what how long eight weeks 25 K 12 packs
+ okay and now see 12 months 500 K 45 packs packs so how many cells what's 84 times 45
+ 84 you got a touch screen yeah 84 times 4780 times 180 a piece yeah holy cow 700,000 and 12 what's 12 times 84
+ A thousand. Obviously there's the pack itself and the assembly too, but yeah, it's good to go off of.
+ Okay, so the original framework we're thinking about that actually, what did we determine about if this applies to cells versus packs versus cases versus strike?
+ Yeah, that's the hard part because it says, the language in the contract says cells and prototypes. Cells is very clear. I think the prototype is actually pretty clear.
+ Yeah, I think the prototype is pretty, like we can, that's like our only out is to try to argue like, whoa, actually this is a limited rate of production, not a prototype.
+ But like, it's pretty clear that it's at, for every pack, so the mini, the strike, and the pack, and then I think you also have to run that for the cell itself.
+ So you're talking four times that for both of these is what the contract says.
+ Why would you read that?
+ Take me through that one more time. Why four times for each one?
+ So like, you're getting a certification per pack? Well, I don't really know what the strike is. I'm going to assume it's some sort of battery pack.
+ It seems, well, no, I can only talk to Stub, because I read about Stub. But Stub was a battery pack too.
+ Yeah, so you got to do, we'll do UN-38, you got to do UN-38 for ZSL, you got to do it for the strike pack, for the mini pack, and for the Aries pack.
+ So four separate testing runs.
+ Not for the case.
+ Not for the case. The case doesn't have any batteries.
+ The strategy for the case is to not ship the packs inside the case.
+ Well, no battery inside, yeah.
+ Exactly, yeah.
+ Okay, but that applies to NAPC also?
+ No, I don't think so.
+ No, the case, it's only for the PMI on.
+ Yeah, we're not going to put any battery in it.
+ Okay, so the case for shipment is out of scope, does not need to be...
+ For a certification.
+ For a certification.
+ Yeah.
+ Yeah.
+ Okay.
+ And then your NAPC, same thing for four runs.
+ Yeah, so you said, you gave pack counts.
+ Yeah.
+ For like, you said 12 packs.
+ What does that mean for UN-38 for the ultra cells?
+ Like, he's sending 40, because he's just sending 40 cells to get certified right now.
+ So that's only 40.
+ So that's only 40.
+ So this, the 12 packs is a pack count.
+ Yeah, for a pack level, sort of.
+ So you need 12 units?
+ Is it, like, 12 units?
+ Is that, is that...
+ Yes, yes.
+ Okay.
+ So, like, at the end of the UN Standards and Test Manual, Section 38.3, they have tables that define, like, how many units you need based on the categories it falls under.
+ So our, the weird thing about the Aries pack is that it, the delineation is 20, sorry, 12 kilograms.
+ And the Aries pack is 25 pound target.
+ So it could be a small battery, or it could be a large battery, but the sample size variation is not, it's not an order of magnitude different, so.
+ Who does the, the NADC, the 500K, who does that go to?
+ Um, generally, there's this lab, it's called, um...
+ There's, like, one official lab, and then a few certified labs, but it's generally the Navy who's giving you that approval.
+ The NSWC Crane is a designated lab, and then there's the...
+ Is that the Naval Special Warfare Center?
+ That's what it means.
+ Sounds about right, yeah.
+ It's, it's the Navy that's certifying it.
+ Where's that?
+ I don't know.
+ Yeah, it's the surface warfare center.
+ In Marin County, Indiana.
+ We do all our best seafaring research in Indiana.
+ You're right next to the ocean?
+ Yeah.
+ Exactly.
+ What would you do?
+ Looks like they got a little river right here.
+ That's pretty funny.
+ Um, alright, so that's, that's the big, like, uh, you know, maybe some could call it a negative thing.
+ The rest of it's, like, pretty achievable.
+ Okay, so let's just do the UN 38-3 track, because we've got to ask questions about this.
+ The notion that we're going to do the NAVC, we're going to pay $2 million, like, that just doesn't sound right.
+ You know, part of the interpretation here is, like, what's the, what's the intent of the contract?
+ Right.
+ Like, which is different than what it might say.
+ Ah, I got a good thing.
+ So, phase four of the contract says, the Ares program, this is the summary of what the certification phase is.
+ The Ares program will be product validation and certification requirements to ensure advanced battery systems and solutions meet the specified safety and transportation certifications necessary for end users to integrate products into field operations.
+ So, technically, our prototypes, we could ship to them for them to integrate in their field operations with a prototype exemption.
+ So, via ground.
+ And I think that's the, the tough part about it.
+ Yes.
+ But you couldn't get it, I, I think every lithium, lithium battery that goes on a boat needs that NAVC thing.
+ But we're working with the Air Force, so.
+ I, I mean, I don't know.
+ Yeah, right.
+ Like, like, the, the summary says the point of it is to get it, it, it needs to have the certification so that we can get them the products in the field.
+ Yeah.
+ As long as there's a road to the Air Force Base in Alaska, Fort Wainwright is where third A sauce is out of during the winter time, or maybe before the winter time.
+ Uh-huh.
+ Uh-huh.
+ Uh-huh.
+ Uh-huh.
+ Uh-huh.
+ Uh-huh.
+ Uh-huh.
+ Okay, so there's a, there's an option here where this is, we're getting the ultra cells set.
+ I mean, the pack, the pack with cells is like, going to perform better than the cells by themselves.
+ Yes.
+ Just 'cause like, for instance, one of them is, uh, an external short circuit test.
+ Well, if you connect the terminals together, but you're behind FETS or a contactor, you can't short circuit, therefore it's like a pass.
+ It's like a performative test.
+ It's like a performative test.
+ We're using pre-certified cells too, so as long as you don't do anything crazy.
+ But that's one test example.
+ Um, for the cells themselves though, when you apply an external short circuit, something is gonna happen.
+ You, you know, like connecting the plus and minus together.
+ Yeah.
+ It's gonna get hot.
+ Right.
+ It's gonna get hot.
+ And hopefully the current interrupting device will be, you know, like, you're gonna get hot.
+ Right.
+ It's gonna get hot.
+ And hopefully the current interrupting device will be, you know, like, you're gonna get hot.
+ Um, it's gonna get hot and hopefully the current interrupting device inside, it's like a pressure device, um, ceases the electrical connection.
+ I think that's the hope.
+ Um, look, um, can you open the spreadsheet and go to the last tab, test test metrics there?
+ Okay.
+ Let, let me ask you a question here.
+ So, if we were only going to do one 38.3 test, what would it be?
+ One?
+ One test?
+ One test?
+ Or one test?
+ One certification.
+ One certification.
+ Um.
+ It would be the pack with ultra cells in it, right?
+ I think it'd be the cells.
+ I think it'd be just the ultra cells.
+ Like, what's the most valuable to the customer, probably?
+ I actually don't think the cells are valuable at all.
+ Cause they're, they're just cells.
+ Yeah.
+ I mean, to the end user, it's probably more important to have packs.
+ With the cells?
+ With the cells.
+ Understood.
+ But this is about transportability, right?
+ This is about, the same reason I can't take lithium chargers on a plane is the chemistry.
+ You can.
+ You can take them on a plane.
+ Wow.
+ Just up to a certain amount.
+ Fine.
+ You know what I'm saying.
+ Okay.
+ But, but it's the chemistry.
+ It's not, it's not a, unenergized electronics are not a threat.
+ So, from, from an engineering perspective, like totally like, logically having the cells
+ be certified, I think is more important, right?
+ Like if you, you think adding the pack around certified cells adds a lot of risk for safety
+ issues?
+ Like, if you're trying to.
+ Like this standard is for transportation.
+ I want to get stuff from here to there.
+ Yeah.
+ And it's not going to blow up.
+ It's not going to blow up.
+ When it shakes around a little bit.
+ Right, right, right.
+ So, I would, I don't really care about the ultra cells being in a pack.
+ Yeah.
+ We could certify it and then just ship cells like that.
+ I don't know.
+ But getting it to the end users, I think the most important part.
+ Because we have to do field evaluation trials.
+ Yeah.
+ But they, okay, the certification exists to de-risk a truck spontaneously combusting.
+ It's probably more an airplane.
+ Okay, fine.
+ Yeah.
+ Whatever it would be.
+ Because like you can't pull over in an airplane.
+ Yeah.
+ But, but, but Casey, but so like really, but this is a, but my point is the pack without
+ cells, for example, would not need to go and be certified.
+ Correct.
+ Right.
+ So, we only need to certify the chemical, the lithium ion bits.
+ Like we could ship.
+ From a safety perspective.
+ We could, if we, if we talk just about 38.3.
+ Okay.
+ New requirement.
+ The pack gets closed up by the user afforded one.
+ So like literally we ship them separate.
+ Yeah.
+ Can, can you ship them a cell stack, not enclosed in a pack under UN 38.3?
+ I bet it needs to have its own testing.
+ If you just sell.
+ For the cell stack.
+ Yeah.
+ Cause like, you know, the people I was looking at a custom packs.
+ Yeah.
+ They, they, they do 38.3 and they're just key trained.
+ Yeah.
+ Yeah.
+ I think you have to.
+ Yeah.
+ It's really realistic to assemble a cell stack.
+ It's probably more dangerous once you put it in a cell stack.
+ Two.
+ I personally think like to get the cell certified, like do that and then get a contract mod to
+ not certify.
+ The prototypes.
+ The prototypes.
+ Cause it's like, oh, it's like really, really expensive.
+ Yeah.
+ I mean, I think it's probably possible maybe for us to do the packs UN 38, but it's going
+ to be a huge pull and a lot of money and a lot of effort, but there's no chance for
+ doing NFC.
+ Yeah.
+ So, I mean, these are like rough priorities.
+ Like this we do.
+ I mean, again, I think there's a rationale that the pack just doesn't need to be, it's like
+ that the risk profile is well understood enough at that point.
+ I think from an engineering perspective, yeah.
+ But I don't think like the shipping people care.
+ I think it's either the pack has it or does it.
+ Yeah.
+ What is the objective of 9310?
+ A more extreme version of UN 38.3.
+ Yeah.
+ Yeah.
+ Just one that's recognized by the Navy that have batteries on their boat.
+ Justin has a slide with like tests on it.
+ Okay.
+ We'll come back to it.
+ Okay.
+ We know there's going to be testing.
+ Let's come back to it.
+ Yeah.
+ And either way, phase two of our contract is like internal safety testing and that.
+ Okay.
+ We'll come back to it.
+ Okay.
+ We know there's going to be testing.
+ Let's come back to it.
+ Yeah.
+ And either way, phase two of our contract is like internal safety testing and that.
+ Okay.
+ All right.
+ So here's kind of what we're planning on delivering.
+ Oh, look what you did.
+ Dang.
+ That looks amazing.
+ Yeah.
+ We looked at it this morning.
+ It looked totally different.
+ It's not super organized, but it's good enough.
+ So we can start with the case and we'll start with big picture stuff.
+ Yeah.
+ Actually, yeah.
+ I think that's a good idea.
+ I think that's a good idea because it gives you the power targets.
+ Yeah.
+ So.
+ Okay.
+ So we have, just so I'm interpreting this right.
+ This is like three columns like MVP.
+ Yeah.
+ Awesome version and then something in between.
+ Yeah.
+ It gets better over here.
+ I can give them better titles.
+ But yeah, this side is going to be a better product.
+ This side is the bare minimum.
+ And green kind of here is the features we've picked that we want to deliver to them.
+ Thylate and green.
+ That's what we want to build.
+ So we want our case to have two Aries packs that are hot swappable.
+ Oh, you guys went five levels out on this.
+ Yeah.
+ But I mean, not for everything.
+ Just kind of in general.
+ It's a spectrum.
+ Yeah.
+ Okay.
+ Okay.
+ All right.
+ All right.
+ Two Aries packs that are hot swappable.
+ Um, the case is still waterproof.
+ Um, all of your, which, which cell are you on here?
+ Sorry.
+ I mean, I can walk.
+ Should I wait as close to that?
+ Well, I've got it open.
+ I just have tried to follow along.
+ Does that not highlight his, what he's highlighting?
+ Maybe, but it's big and I can't.
+ Oh, dang.
+ Where are you?
+ Which cell are you on?
+ Bottom right.
+ Over here.
+ No, it's around here.
+ I'm not sure the spreadsheet is quite organized enough to, to, to go cell by cell, but we can
+ do it.
+ Uh, so we're going to have two NEMA 515, uh, power circuits on the outside of the case.
+ So that's a dscope from three.
+ So there's, there's four plugs, four AC plugs.
+ And now they're not 520 plugs.
+ They're 515 plugs, which nothing ever uses 520 plugs.
+ It's just a little bit less current.
+ Right.
+ Uh, two USB C 100 watt, uh, plugs on the outside.
+ Uh, it's just decreasing from port.
+ Uh, we don't think we want to use Netwarrior.
+ It's kind of complex, has a lot of control, uh, elements to it.
+ You have to like do, yeah, you have to talk to it too.
+ So we get to eliminate control electrons.
+ And a potential solution to go over this if they really need it.
+ It's just plug in an AC adapter for it or USB C to Netwarrior adapter, right?
+ Definitely the AC adapter.
+ That one exists.
+ Okay.
+ So in Netwarrior, this is just, it's just a power.
+ It's just a power.
+ So, okay.
+ So, and it would like, there are adapter adapters.
+ Yeah, there's definitely an AC adapter.
+ Cause like he showed it earlier today and I believe there shouldn't be a USB C to Netwarrior adapter.
+ Hopefully.
+ So, but if this is just power, like, mmm.
+ It's not just DC power though.
+ It's a standard that does anywhere from, uh, 12 to 20 volts with like very specific communication pins.
+ So we have to have a controller.
+ It's like you can be seen.
+ Yeah.
+ It's like it's negotiated.
+ It's negotiated.
+ Yeah.
+ So we can't.
+ It's just a serial port that's attached to itself.
+ Or 232.
+ So we put it as like a stretch goal, but like adds complexity.
+ And things that we think is low hanging fruit that we can cut off to make sure we deliver on that.
+ So he doesn't love it.
+ So I'll put it as orange.
+ Purple?
+ I'll take purple.
+ Okay.
+ Um.
+ Like, I think if we could find a COPS controller converter.
+ It's pretty musical.
+ Cool.
+ But I think that's at the end of our, after everything else is done.
+ If we finish our bench build.
+ I'd be surprised if there's COPS for Net Warrior.
+ Yeah.
+ But if it's ours 232, it's not that big of a complexity.
+ There is.
+ There is.
+ I found a hub.
+ There is a hub that we could probably, we'd have to put in our own boost box converter.
+ Oh yeah.
+ And then like mount a few things and feed it 19 volts.
+ Or we can sneak 120 AC through that transformer and then power the hub that way.
+ Uh, through that, like on the power cable that comes with it.
+ Yeah.
+ Through the inside.
+ Yeah, yeah, yeah.
+ We could just be sneaky about it.
+ Yeah.
+ Yeah.
+ So that's possible, but it adds a lot of parts, a lot of ports, it's just like extra work.
+ Yeah.
+ It might be, well, this is just going, still going down the Net Warrior rabbit hole.
+ I can't imagine it being where like, if it's just serial communications, I can handle serial
+ communications.
+ If we just need a Net Warrior device, I can test it on.
+ It's, it's a little bit, it's like SM, SM bus or whatever.
+ It communicates over.
+ Bot bus?
+ It's like some battery specific bus.
+ It has SM bus communication.
+ It has one five volt pin.
+ And then it has a bunch of other pins that are like variable voltage.
+ Whatever the case is, I feel like there are alternative solutions that don't require a custom fan.
+ Yeah.
+ There are, there are hot sinks, but it's like adding it.
+ It takes space.
+ Yeah, yeah, yeah.
+ I mean, it could be that we've got pockets in the lid, right?
+ Like we can ship with a whole bunch of adapters.
+ Yeah.
+ Yeah.
+ Totally.
+ If you're confident there's an adapter, like that, that gives us a workaround or we, we, we.
+ I think Net Warrior has two T's.
+ Yep.
+ Yeah.
+ That's one thing that I've spelled around in all of our documents.
+ Or maybe you're spelling it right and someone else spelled it wrong.
+ Yeah.
+ Like why would you put two T's in there?
+ Yeah.
+ Yeah.
+ Does such a thing exist?
+ A USB-C to Net Warrior adapter?
+ Sure.
+ Looks like it.
+ But my guess would be this is.
+ Maybe it's only five volt.
+ I mean.
+ It's a way they could plug their Charger Net Warrior devices.
+ It looks like.
+ Anyways, anyways.
+ I feel like there's stuff available.
+ So yeah, we don't really want to commit to that.
+ That's our proposal.
+ Here's the big one.
+ We don't think you need to charge the batteries through the case.
+ We think you can just, you charge the packs and then you put them in the case.
+ You don't.
+ You don't.
+ You don't ever plug it in the case and get charged.
+ It makes everything much simpler because now the case only has one power.
+ So yeah, I feel like there's stuff available.
+ I feel like there's stuff available.
+ So yeah, we don't really want to commit to that.
+ That's our proposal.
+ Here's the big one.
+ We don't think you need to charge the batteries through the case.
+ We think you can just, you charge the packs and then you put them in the case.
+ You don't ever plug it in the case and get charged.
+ It makes everything much simpler because now the case only is one power.
+ And the case still gives you like all your ports, all your AC power.
+ So we do have it in parentheses, the stretch pole.
+ If there is a bidirectional AC inverter, then it could have it in there.
+ But it adds complexity.
+ So like, yeah, I guess we're trying to come up with something we can deliver in the formats
+ and we want to make sure that this isn't going to be too shitty if we don't have that.
+ And I feel like if it's hot swappable, you don't really need to charge them through the case.
+ You can just keep their running fresh batteries.
+ So what's the primary user story with the case?
+ It's for getting AC power.
+ You can't use DC power from the battery itself.
+ And also it allows you, since it's hot swappable, it allows you to, like it gives you more power.
+ You can continuously power the vehicles.
+ I think one of the missions could be like a bunch of guys jump out of an airplane.
+ They all have Ares packs.
+ They're charged up.
+ Some dude has a case.
+ They gather together and they pull their stuff out and they start slapping it in the case and start exporting AC power to power devices like, I forgot the name of it, but it's some device that marries all different types of communication channels together.
+ Other people might join you later and they also have Ares packs and they can slot them all.
+ So how do you charge the packs?
+ Probably more than like the home base, like wherever that might be.
+ Well, you have a charging cable.
+ Oh, sorry.
+ How do you charge the packs by that?
+ We would include an AC/DC charger.
+ Yeah.
+ So it's like the AC/DC charger, you plug it into the wall.
+ And then on the output side, you just connect it to the high current connection and then connect the signal cable.
+ Every pack comes with something like this.
+ This would be a little bit bigger, but yeah, it'd be bigger.
+ So, but if I want to charge two packs, I mean, two packs.
+ Yeah.
+ Charging cable.
+ If you want to do it simultaneously.
+ I feel like this may break the intent guideline, right?
+ Because like, wasn't there also conversation about like solar and stuff?
+ Yeah.
+ Well, obviously.
+ So not the solar.
+ Solar is easy to say we cut, but that you would have a port where you could plug solar into.
+ Yeah.
+ So that's the tough part.
+ It's like being able to, a conversation was had with Captain Shaw.
+ I had it with him and he wanted like to charge car batteries.
+ Yeah.
+ So there is like a way where, you know, you can still charge the pack through those methods,
+ but we would now have to design a separate DC to DC.
+ That's true.
+ Yeah.
+ Charging cable for the packs that wasn't really.
+ Wait, we want to touch on the solar.
+ I don't know what it looks like for their setups.
+ Are they just getting raw solar panels delivered?
+ So like they just.
+ Yeah.
+ There'd be some, assume there'd be a little block somewhere that.
+ But like if they're getting delivered raw solar panels, they don't have their own MPPT controller
+ or any sort of other like supporting electronics.
+ They'll just expect it.
+ Something simple, but.
+ Most power stations like that one even has an MPPT built in.
+ Yeah.
+ Like it goes through the XT-60 part.
+ Yeah.
+ Well, as far as MPPT integration.
+ Well, it's de-scoped right now.
+ What do you guys think about putting in just a, you know, 100 volt, 30 amp.
+ It's a small little like, you know, a Victron MPPT controller.
+ And then we just route cables.
+ On the pack or on the case?
+ On the case.
+ Oh, you're right.
+ On the case.
+ On the case.
+ It would be in the case, but I see what you're saying.
+ Can't go on the pack.
+ Well, I mean, we could put it on the case, but yeah, we're just reintroducing the bi-directional
+ stuff.
+ Yeah.
+ I think our difficulty in all this, like there's many things we could do, but it's like, what,
+ at least what I gathered from the meeting with John yesterday was like, just delivering
+ on the contract and that's it.
+ That's it.
+ Yeah.
+ And then we can take my product in whatever direction we have.
+ And I just don't want to be the dude that comes up there to, ta-da!
+ Yeah.
+ Yeah.
+ So it's like, we're trying to be mindful of a device or products that just completely suck.
+ Yeah.
+ Yeah.
+ Yeah.
+ That is one thing that has just been, is the ability to charge from car, solar, stuff
+ like that.
+ Okay.
+ So let's go back to the, I kind of want to go back to the, the MVP here is important
+ to me also.
+ And the reason why is I think this may yield iterations, right?
+ Within our contract or just how we do it internally.
+ Okay.
+ Just how we do it internally.
+ Right.
+ Like to the extent that like, you can't, you know, the feature here is like, you can't charge
+ the case or the case can't charge batteries, right?
+ That's the feature we're talking about.
+ So like as an MVP, as like a, a, a first version that we build, that's possible.
+ And then my question is like, when we actually have a case here that has that lack of capability,
+ can we take the cover off and add some components and then add that capability to it?
+ Yeah.
+ So it's, it, so it becomes very iterative, right?
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ And we enhance, we enhance.
+ So it becomes an order of priority as opposed to like a full solve.
+ Agreed.
+ Cause none of this stuff is in the contract.
+ Yeah.
+ Yeah.
+ I will say the Aries case V1 had an input AC port.
+ So you could charge it cause the batteries are internal to it and you had to charge somehow.
+ So it kind of, but it just was a pack.
+ Yeah.
+ Pack plus case.
+ It's a power station.
+ It's a power station.
+ Yeah.
+ Power station.
+ Yeah.
+ Yeah.
+ I agree.
+ Like that would be some, probably like the first priority of what we iterate on.
+ Mm-hmm.
+ Is to try to give it charging.
+ Yeah.
+ It's whether or not we think we'd have time in the four months to iterate it as well
+ as the Mini and Shrike.
+ It's like just not guaranteed, but hopefully.
+ Yeah.
+ Yeah.
+ I think the integration of an onboard charger that's COTS, it's, it's pretty trivial.
+ Okay.
+ Like it's just a mean well charger.
+ And then you just tune the knobs and then just throw it in the device.
+ It's already encased.
+ I'll just hook up three lines for AC and then two lines to the battery or DC bus.
+ And it kind of runs just so well.
+ Yeah.
+ We rely on the inverter to be bi-directional and have charge.
+ Which we have.
+ So if we have a bi-directional inverter, one with the charger built into it, then we don't
+ need that mean well unit.
+ But it makes it so like, one is an iterative approach where it's like, okay, unidirectional
+ inverter and a charger.
+ Right.
+ You can have it on the way.
+ Yeah.
+ Or go all the way and try to find a bi-directional one.
+ Would the charger deal with, I don't know, like discharging and charging at the same time?
+ The charger would just always be pushing it.
+ If there's an AC source in there, it'll always try to push.
+ Yeah.
+ Yeah.
+ So I don't know if we need to run an enable pin to the microcontroller, but maybe.
+ Yeah.
+ Is the rare column here what you guys believe is required to fulfill the contract?
+ Yeah.
+ Yeah.
+ Yeah.
+ Is this in like, cooked on this?
+ Yeah.
+ So that means you...
+ Medium is the best way to eat your food.
+ Which one?
+ Medium or medium air.
+ Well done.
+ Oh no.
+ Terrible.
+ Four LED indicators, five LED indicators.
+ What are the LED indicators?
+ Why does it go to five?
+ State of health.
+ It's just more graduations for our SOC indication.
+ So that's all, the category here is visual display, right?
+ So display is either the e-paper and/or the indicators.
+ Yeah.
+ Or the, yeah, for the back, right?
+ Yeah.
+ Or both.
+ Like, the design right now is both.
+ I don't know if it's not live update.
+ Okay.
+ No.
+ Well, I copied it.
+ I don't want to screw yours up.
+ I'm just trying.
+ I don't think it was good.
+ Okay.
+ So, but coming back to, so the column C here is what you guys think fulfills the contract.
+ Fulfills it.
+ Fulfills it.
+ Column C.
+ Yeah.
+ We kind of took the, as a trivial brainstorming effort of like, bare minimum, yeah, probably
+ fulfills the contract, but it's like, really shitty.
+ But yeah.
+ Like it, yeah.
+ Like it's really shitty.
+ It's like, kind of like the anchor pack that he has in his car.
+ Maybe worse.
+ Probably worse.
+ Probably worse.
+ Probably worse, yeah.
+ So.
+ But lots of energy.
+ And, and it's a significant, I think one hard part is we delivered them a V1.
+ And we're trying to stay at least on par with the V1.
+ That would be good.
+ Okay.
+ So C does that or C does not do that?
+ C does.
+ I think.
+ C does not quite do that.
+ I think it does because it adds the module, like, just from like a level of product.
+ I think it does.
+ It does add the modularity, hot-solvability.
+ Uh-huh.
+ Which I think is understandable if like some of the performance.
+ So the only, the only performance thing it doesn't do is just like the amount of cords.
+ It doesn't charge.
+ And it doesn't charge for the case.
+ But.
+ Yeah.
+ That's the only way to charge V1.
+ But yeah, it doesn't charge for the case.
+ And I think V1 might have a DC in.
+ Maybe.
+ I'm not 100% sure, but I swear I saw like an Anderson connector on the side.
+ Yes.
+ Yes, I saw one.
+ Swear I saw.
+ But I don't know if it's hooked up to anything.
+ I don't know.
+ The case upstairs is not V1.
+ Oh.
+ Yeah.
+ I'm talking about the actual view.
+ I saw it.
+ Oh, yeah.
+ The case upstairs is not V1.
+ Got it.
+ Yeah.
+ Okay.
+ Uh, call me.
+ Just in terms of, if you want to switch to the second.
+ Are you on the second tab now?
+ If you want to switch to that.
+ Let me just make sure.
+ Can you see my.
+ Yeah.
+ Okay.
+ So these zero NEMA 520 ports.
+ Yeah.
+ Zero NEMA 5-20 out.
+ Means it has no AC capabilities.
+ It's DC.
+ So it has nothing.
+ It has nothing.
+ Mm-hmm.
+ Okay.
+ So the category here is, I think, outputs.
+ Output power.
+ Yeah.
+ So what does the minimum, what's the minimum output power ports?
+ The bare minimum is one USB-C port.
+ So, well, you have two.
+ Two?
+ Uh.
+ Is the minimum two USB-C?
+ Yeah.
+ I think two.
+ Sure.
+ Yeah.
+ Okay.
+ So the minimum is two USB-C ports.
+ No AC out ports.
+ Yeah.
+ It doesn't do AC power.
+ It only does DC power.
+ Okay.
+ Uh.
+ The NW controller, what is this?
+ Net warrior?
+ Net warrior.
+ Net warrior.
+ Net warrior.
+ Net warrior.
+ And that is a charging.
+ That is an output as well.
+ Uh-huh.
+ Yeah.
+ But this would not have network.
+ Correct.
+ Okay.
+ Oh, those ones are the component labels.
+ The categories on the left.
+ One.
+ Column eight.
+ There's no.
+ I just want to get the way down, but.
+ Um.
+ Okay.
+ Um.
+ Okay.
+ Um.
+ Oh.
+ Those ones are the component labels.
+ The categories on the left.
+ One.
+ Uh.
+ Column eight.
+ There's no.
+ I just want to get the way down, but.
+ Um.
+ Okay.
+ So, like.
+ Okay.
+ So here.
+ So here, like, so then here, NEMA, like, where does NetWarrior get introduced? All the way down here.
+ Okay, so, base version has two USB ports. The next version up has six, well, this is, okay, this is two NEMA or three AC ports.
+ So we wrote duplex in other areas, but duplex meaning just two of them together.
+ So if it'd be two duplex, it'd be four ports total.
+ Is that right? Four AC ports.
+ But looking at how the language is written on the next one over, it says two duplex, I think that one has four AC ports too.
+ So probably the column D should just say two AC ports.
+ Two AC ports.
+ Yeah, we gotta use this as a brainstorming sheet, as you can see.
+ Yeah, no, I understand this. But like, well, I'm just reworking this just so I understand it more clearly.
+ I see this more as like a spec sheet, right? It's sort of like, it's pack one, two, and three.
+ It's like configurations of each one.
+ And understanding where the complexity like increases and then ultimately getting to an order of operations here, right?
+ Like, does it make sense to build a city that just has a lot of empty space and we know we're gonna have to like,
+ yank stuff out and put better alternatives in or, you know, how much interconnect is there in all these things, right?
+ So talking about like the cell packs again, like the cell packs basically need to be interchangeable.
+ So the dependency is that the EMS gets a configuration specific to the cell pack.
+ So that's, there's a dependency, there is a dependency there, but.
+ Okay, so output power ports. Are any of these other things output power ports?
+ Uh, not on the case.
+ No.
+ Okay, so input power.
+ Okay, so the USB-Cs could be input.
+ And on our base one, I think that's what it is, is it's just, everything's just like USB cables connected to each other.
+ Like, even from the back.
+ Oh, for power distribution?
+ Yeah, on the super low level one.
+ I guess.
+ It's just like, it's just not enough power to do anything with it.
+ You can charge your phone.
+ Well, I have a USB-C output, so yeah, I can, I guess.
+ So, I can charge my phone with the case.
+ I can't, there's no input power.
+ Like, the answer here, I think, is none.
+ Or are we saying...
+ Oh, on the case?
+ On the case.
+ Yeah, it's not, it's not ever...
+ If, if it's a modular thing, you never...
+ I mean...
+ I guess not.
+ There's nothing.
+ Bare minimum is not.
+ There's also nothing in the contract that says it needs to be modular.
+ So, the bare minimum is, the case is the PAC.
+ And, like, it's all in one, just like we delivered for V1.
+ And meaning that it does need input power.
+ Unless we're assuming modularity is base level, this is a necessity.
+ I think PAC, well, my understanding was that he...
+ I guess it does say case and PAC.
+ Yeah, the case and PAC was the modification part of the compromise there.
+ So, I'm assuming, I'm assuming still, pick case and PAC, but the, but the case has how many input power ports?
+ Zero.
+ Zero.
+ Zero at the bare minimum.
+ Yeah.
+ None.
+ Okay.
+ DC to DC converter.
+ Only supported fixed DC charging, but this is not right either.
+ This is none.
+ It's none.
+ Yeah.
+ Okay.
+ Yeah.
+ Mm-hmm.
+ Okay.
+ So, that's just gone.
+ Gone.
+ Gone.
+ Like, that doesn't actually happen until here.
+ DC.
+ Yeah.
+ DC to DC converter.
+ Okay.
+ So, that's only needed for, that's a sub-component that's only needed for input power scenarios.
+ Correct.
+ And we, why would we call it, why do we call it out here as a line item?
+ What do you mean?
+ Like, it's a component we would need to buy to support input power, but like, does the
+ user care about this at all, like from a spec sheet perspective?
+ No.
+ No.
+ But from an engineering complexity feature perspective, it makes a difference.
+ So, if this is spec sheet strictly feature based, the feature that it changes is ability to charge
+ DC, so from your car battery, from your solar panel.
+ So, without the DC, DC converter, you can't do that.
+ Yep.
+ So, that's the feature it's changing.
+ Okay.
+ We'll come back to it.
+ Uh, AC charger.
+ What is this?
+ What does this mean?
+ Uh, it's like AC charging, um, basically.
+ So, for the packs, right?
+ Well, we're in the case.
+ So, it means whether or not, how you can charge it from AC, so on all of our lower tiers, well,
+ it's kind of no charging, right?
+ But then, one tier above is, uh, we give you this cable, and then one tier above that is,
+ uh, you just need that cable, and it has the, uh, AC converter built into the case.
+ Uh-huh.
+ Uh-huh.
+ Uh-huh.
+ Uh-huh.
+ Uh-huh.
+ Okay.
+ Uh-huh.
+ Help me out.
+ I'm so confused.
+ I'm confused.
+ What does this mean?
+ What does this have to do in case?
+ Whether or not you can charge it.
+ Charge via AC wall.
+ Yeah.
+ Input power.
+ Yeah.
+ So, it's AC, can charge AC question mark, you know, can charge DC question mark, is the
+ question that these two rows are answering?
+ Uh-huh.
+ Uh-huh.
+ It's just, like, input power.
+ Those two are input power categories.
+ So, none?
+ Yeah, none, because we're not charging.
+ Yeah.
+ Okay.
+ Um, connects to one areas pack.
+ Yeah, so, there's a version of the case two that only has one areas pack, it doesn't have
+ two.
+ Why?
+ Why, why, why, why?
+ It's less work.
+ It's easier.
+ Uh, no hot swapping required.
+ Yeah.
+ And, if you're not doing hot swapping, then there's not that much value in having two
+ packs.
+ Like, there's some.
+ I don't think there's any.
+ But, yeah, you might as well.
+ Like, if you have to stop the power to change packs anyways, then you might as well just take
+ the old pack out.
+ Okay, but what do I need the case, what do I need the case for?
+ AC power.
+ AC power.
+ Yeah.
+ There's no AC power.
+ It's coming out, there is.
+ So, like, if I want to charge my laptop off of the battery using this table.
+ In the bare minimum configuration, there's no AC out either.
+ Yeah, there's no AC out.
+ Yeah, there's no AC out.
+ So, then I guess, yeah, it would just be for nothing.
+ Wait, no.
+ Because the packs already have USB-C, but in their bare minimum configuration, I think
+ we've stayed in one USB-C. So, I guess it's just for more USB-C charging capability.
+ I mean, well, let me go so far.
+ The case only takes one pack.
+ I don't think the case has any value at all.
+ Well, you could have another guy that has another pack and swap it out.
+ Yeah, so.
+ It's not hot-swappable.
+ Yeah, but we're talking about the only feature we have on the case is two USB cords.
+ No, it has a...
+ Oh, in this bare minimum value?
+ Bare minimum.
+ Yeah.
+ The case has no value at all.
+ Yeah, yeah, yeah.
+ So, yeah, I guess it would need...
+ Yeah, so that, but I don't think that's the minimum.
+ Like, the case, we have to, the case has to have value.
+ It has to have a purpose.
+ We agree with you.
+ It's just that, you know, it seems like relative to what John said yesterday, to be able to close out this contract faster, the bare minimum could actually be nothing.
+ I mean, I, I, I...
+ Okay.
+ So, the case could...
+ The value in that scenario is the case has a screen that lets you check out some...
+ That's why we made a green column.
+ His little butter stick has a screen on it.
+ Like, again, if it's on the butter stick, if it's on the butter stick...
+ Sure.
+ Yeah, I mean, it's a shitty product.
+ We put it on there.
+ I'm with you.
+ No, the case has got...
+ That's why we put the green, because this is like the least shitty thing we want to do.
+ Which is why we didn't spend too much time on it, because it's like a fantasy land, like we're not going to give up.
+ Okay.
+ So, okay.
+ So, two, two...
+ Well, yeah.
+ I mean, again, I, I think realistically here, right?
+ I think output power, we got to have some AC jacks on there, too.
+ Agreed.
+ Right.
+ Which is a big value.
+ Yes.
+ So, I, so I think this, this, this definition is...
+ Okay.
+ Okay.
+ No.
+ So, then I got rid of, like there are all these does not have features, right?
+ So there's...
+ The next category here is like features, right?
+ Just kind of general catch all, which...
+ Okay.
+ So, display, display is one.
+ Okay, great.
+ So, like display, we can move up a little bit.
+ Four LED indicators.
+ Why?
+ Four.
+ You, a battery's pretty useless if you have no idea how much charge is in it.
+ So, it'd be like four LEDs is it's close to full capacity, SOC.
+ Three is 75%, two, 50%, one, 25%.
+ This is on the, we're, we're still on the case.
+ We're still on the case.
+ Mm-hmm.
+ So, there's four LEDs on the case.
+ What, what do they tell me?
+ SOC.
+ How much do you see it?
+ Mm-hmm.
+ In what?
+ Depends.
+ Whether the packs are connected.
+ If you got one pack, I mean, it'll just tell you what the one pack is, even though they
+ get that pack to tell you.
+ But, two packs, it can tell you the accurate.
+ The ideal use case of the case is with the lid closed.
+ Let's see, that's the way it's like recognized.
+ Like, it's not really made to be used for the lid opening.
+ Okay.
+ Oh.
+ This scene is really bad.
+ Yeah.
+ Yeah.
+ Yeah.
+ Like, we could give them that and the contract's fulfilled.
+ So that, that's what they actually...
+ I mean, are they fulfilled?
+ Probably not.
+ That would, that would be a hard question.
+ Yeah, I'd be pissed.
+ Yeah.
+ Absolutely.
+ I'd be like, thanks guys.
+ Which is, which is why we didn't, we didn't go with that.
+ Yeah, there's a minimum contract viability.
+ Whoa.
+ So we went with five LEDs on the outside, yeah.
+ Yeah.
+ And then we also have this screen on the inside.
+ And just tell them, we're talking LEDs on, off.
+ No, no, no, no.
+ One, two, three, four, five, 20%, 40%.
+ But each one of those is going to be either on or off.
+ Yeah, yeah, yeah.
+ Five pixels.
+ We're talking five pixels of information density here.
+ No, you also have this, the version we went with also has a screen on the inside.
+ Yeah, yeah, yeah.
+ That you can scroll through, similar to a big battery pack.
+ Yeah, because I would want to know the actual percentage.
+ Because like, as your pool of energy gets bigger, those little percentages actually do matter.
+ Versus like little tiny packs.
+ Yeah.
+ Like multi-segment indications.
+ Yeah.
+ Each LED has a storm or whatever.
+ This is, like the LED thing I think is a non-starter.
+ This isn't a, this is not a interface-less appliance.
+ Like it is not a plug and it's running or it's off.
+ Like there's state, there's diagnostics, there's, so I think there's two.
+ And that's why we wanted the display inside.
+ At least they could look at it and we could cycle through a fault screen, an SOC screen, power.
+ So wait, that's, that's this guy down here?
+ That's this here.
+ Display with button to cycle through?
+ Yeah.
+ Yeah.
+ But this is what we want to do.
+ E-paper display.
+ Okay.
+ So, okay.
+ So this is, this external display.
+ Is this external display and internal display?
+ Yeah.
+ Okay.
+ External display when the case is closed.
+ Yes.
+ Okay.
+ Okay.
+ And then internal display.
+ Okay.
+ And then internal display.
+ Okay.
+ Internal display is that.
+ Okay.
+ So we can, let's just move that up.
+ There you go.
+ Okay.
+ We got our external display.
+ So external display, four LEDs.
+ So, okay.
+ Okay.
+ This makes a little bit more sense.
+ So when the case is shut, you can know what's in it.
+ Yeah.
+ Cause I don't know if the soldier cares about it at all.
+ I bet they do.
+ Like, I feel like they just want to plug it in and...
+ I don't know, man.
+ Like even my dishwasher, it has a single LED for status and it pisses me off.
+ Cause like, if it's lit up, is it running or on standby or...
+ Is it idle, ready to go?
+ Yeah.
+ I don't know.
+ It like infuriates me to no end.
+ I know it's a stupid dishwasher, but...
+ So you think you remove the e-paper display to the outside?
+ Yeah.
+ It's...
+ Complexity-wise, it's pretty comfortable.
+ So if we put the e-paper display on the outside, that's fine.
+ I guess so.
+ Yeah.
+ Thinking about it.
+ Yeah.
+ E-paper outside seems solid.
+ Like we're going to put a display in it.
+ Might as well put it outside.
+ Cause then you can see it lid open or lid closed.
+ You know, the dishwasher is running or not.
+ Yeah.
+ They're like, if they saw the multi-segment, maybe they'd be like, this is just like my
+ stupid dishwasher.
+ Yeah.
+ Okay.
+ I mean, this needs to be worked a little bit more just from the context of like, well, a couple
+ things, right?
+ Again, from a cost perspective, right?
+ Like these basic displays are...
+ Oh, it doesn't matter how much these things pass.
+ We...
+ Yeah.
+ In a cost basis.
+ So like we have to assume there's...
+ I think we have to assume there's screen.
+ You could go screenless.
+ I'll tell you how you could go screenless is that you can connect with your phone over Bluetooth.
+ Yes.
+ That's a lot of complexity, I think.
+ Yeah.
+ Well, it's also software complexity, which runs on a separate track.
+ Yeah.
+ I can see that being viable.
+ I've actually even got...
+ It's an option.
+ Sure.
+ ...chips here.
+ Little tidbit.
+ Yeah.
+ Yeah.
+ Yeah.
+ EcoFlows totally have an app.
+ When I'm driving my car, I do use the app to do stuff on my EcoFlows.
+ Maybe I want it to like...
+ Is the freezer running?
+ Is the refrigerator going?
+ But...
+ I really like to just do it on the device.
+ It's just easy.
+ Like on.
+ Look at this.
+ Call it in.
+ Well, yeah.
+ I mean, I think...
+ So the human device interface here is interesting, right?
+ Like what are all the things the user actually needs to know, right?
+ And potentially, it's like which ports are live?
+ Which batteries have power?
+ How much power do they have?
+ Mm-hmm.
+ So your display bandwidth, how rich this display is is the limit factor on how much information
+ you can express?
+ Yeah.
+ We talked about...
+ That's why we wanted a button.
+ A button that you can cycle through.
+ Yeah.
+ Different screens.
+ If there's a screen.
+ Yeah.
+ A button cycling through LED, right?
+ Okay.
+ The LEDs, again, I come back to like what's the real purpose of the LEDs?
+ Those are your state of charge.
+ Just...
+ Yeah.
+ Yeah.
+ Like it's a visual indication.
+ It's like, "Oh, I'll get that."
+ It's like a status bar, you know?
+ Like on the top of your iPhone, but just less pixels.
+ A lot less pixels.
+ And is it near the ports?
+ Mm-mm.
+ Near the switch panels.
+ Yeah, just somewhere.
+ It might be near some ports.
+ Maybe, like, AC ports here, DC stuff here.
+ I mean, the LEDs, like, I think are actually out of the bubble.
+ Like, I don't say they're not...
+ Scrap them!
+ I mean, from which perspective?
+ Is it from the perspective of fulfilling the contract or making sure they don't hate us?
+ If we put the e-paper on the outside, then the LEDs become very redundant.
+ Yeah, it's like...
+ Like, I think the LEDs aren't enough.
+ I think the LEDs aren't enough to fulfill the basic, humid interface needs.
+ But, for the contracts?
+ I mean, I agree, but it's not agreed.
+ I don't like it either, but if...
+ You haven't seen battery packs that just have...
+ Like, I have, uh, phone battery packs that just have...
+ They have exactly that.
+ Five LEDs on them.
+ They piss me off.
+ They piss me off.
+ Yeah, it's not great.
+ They piss me off.
+ What if we fall on fulfilling the contract versus giving them something that's better than the contract?
+ Like, how far away are we going to go?
+ Well, that's why we're doing e-paper display is what we want to deliver.
+ Oh, but just as far as alignment, like...
+ Okay.
+ Like, just all of us, John and everybody, like...
+ I mean, I...
+ I...
+ Okay.
+ I would propose we bump these LED indicators.
+ Like, I...
+ Again, I think...
+ Do you need any indicators?
+ Like, on an MVP...
+ Again, we're talking about the case here first, right?
+ So...
+ The battery...
+ What's the...
+ What's the minimum display for the packs?
+ Not the LEDs.
+ Okay.
+ Possible.
+ For the case...
+ Like, I just don't think you can tell me anything.
+ I'm gonna have to read a frickin' three-page guide to understand...
+ How to interpret the LEDs.
+ Yeah.
+ Like, the blink sequences.
+ Exactly.
+ Like, to just...
+ No, I don't...
+ I don't want...
+ So, like, I just think it's not enough for the case.
+ Again, you've got two batteries in there.
+ Like, okay, I want to know if there's two packs in the case or not.
+ Can I tell that from the LEDs or not?
+ Like, we've got to...
+ Anyway, it's like...
+ Creating all of them.
+ Yeah, yeah, yeah.
+ Pull it.
+ So...
+ So, it's either kind of all or nothing on the case.
+ Like, if there's no...
+ There's either no display and they just...
+ You want to know if there's two packs?
+ You open it.
+ Like, it's all physical interface.
+ And then...
+ Then once you go to a screen...
+ Now the question for the screen is, like, do we need to put a screen in it?
+ Or do we build a software to connect with a phone or a laptop and Bluetooth?
+ I mean, ESP32 or a little Nordic SOC, right?
+ Like, you run a web server on that.
+ Like, it's...
+ Yeah, from the software perspective, trivial, I would say.
+ I don't think any one of these is a...
+ Is going to be, like, the straw of the book to the camel's back.
+ It's the...
+ In aggregate.
+ LEDs.
+ I mean, I'll tell you another usage of LEDs is inside USB ports.
+ Like, my car has LEDs inside USB ports.
+ So, like, at night, I can put the plug in and I can actually see it.
+ That has, like, utility.
+ I understand what that utility is, but, like...
+ So...
+ Yeah, I think we could scrap that.
+ So, a minimum.
+ There's no requirement in there.
+ What was the display on the case for the 1.0 case?
+ Was there anything?
+ Ah, yeah.
+ There's a...
+ There's an actual, like...
+ Touch screen.
+ Yeah.
+ It's from the Victron controller.
+ A touch screen.
+ A touch screen, yeah.
+ And do we know if there was any feedback?
+ Oh, this is awesome, or we don't care, or...
+ Uh, there was feedback on the switches they had on there.
+ They didn't, like...
+ They wanted locking switches because those ones could be easier.
+ Bumped in.
+ Nothing.
+ On the touch screen.
+ Yeah.
+ I don't recall.
+ And then I think there might be, like, a...
+ Counter of some sort that's on the outside.
+ I don't remember exactly.
+ Yeah.
+ I don't know what it's for.
+ It's just a little.
+ So, what do you guys think the MVP requirement is for the internal display?
+ I mean, were you proposing to pull that here completely?
+ The MVP...
+ MVP...
+ We're proposing we want an e-paper display that is lit up on the outside.
+ You know, there's a button and you can cycle through displays.
+ You can't click on menus or anything.
+ The minimum to deliver the product is a minimum.
+ But...
+ Like, why would you cut that from a minimum?
+ The touch screen?
+ Well, I think touch screen versus display.
+ Like, button...
+ Like, touch screen is actually a cost thing.
+ And actually...
+ Wow.
+ Your question is, why would we cut a display...
+ Yeah.
+ From...
+ To...
+ MVP.
+ Yeah.
+ I think it's ultimately, like, for contract satisfaction.
+ And making it easy.
+ Like, you can use the battery without it.
+ Yeah.
+ But...
+ I mean, I don't know.
+ We can put that in there.
+ I don't know how much...
+ value we have.
+ Because we're not going to chase that.
+ We're going to put a display on it.
+ I think for me, it's like the...
+ Guidance from the meeting yesterday seems like it's like...
+ Oh, just get the contract done.
+ But does that mean...
+ Like, you can use the battery without it?
+ Yeah.
+ Like, you can use the battery without it.
+ Yeah.
+ So...
+ But...
+ I mean, I don't know.
+ We can...
+ We can put that in there.
+ I don't know how much...
+ I...
+ For...
+ Value we have.
+ Because we're not going to chase that.
+ We're going to put a display on it.
+ I think for me, it's like the...
+ The...
+ Guidance from the meeting yesterday seems like it's like...
+ Oh, just get the contract done.
+ But does that mean, like, strip it of everything possible?
+ Or try to deliver something that we could be proud of?
+ I'm not...
+ I'm not sure.
+ Yeah.
+ No.
+ I...
+ I think that's a fair question, right?
+ Like, I am trying to...
+ I've been trying to come from another acid test here, right?
+ Which is like, okay.
+ Everybody in this room has to assume that you're the one who is giving a presentation to Sean.
+ Sean.
+ Yeah.
+ And so, we are trying to eliminate the...
+ Holy shit, the same doesn't have any EC ports on it?
+ Yeah.
+ Like, what the F?
+ Yeah.
+ Like, that...
+ Like, we have to get ahead of those questions a little bit, right?
+ Like, do any obvious...
+ I think...
+ Doing the obvious, smart thing...
+ Like, and this is directly from John, and it's a little bit of a mindset shift from the consumer world to the government contracting world.
+ It's like, if they want something better than what's in the contract, we can say that's a great idea, but we need to modify the contract to give us extra dollars to add that feature.
+ Like, that's like, what your contract is.
+ That's a good point, in my eyes.
+ That's a good point.
+ Yeah.
+ So...
+ Yeah.
+ The, you know, the flip side of that is that the customer has a need, right?
+ We are delivering something to fulfill a need, and this, again, this is a base test of, like, something that could be purchased.
+ So, okay, talking about the screen, does the screen add value to use cases here?
+ Yes.
+ Totally.
+ Absolutely.
+ Yeah.
+ Is the phone interface, instead of a screen, viable, like, worthy of discussion, or...
+ From...
+ From my side?
+ I don't know.
+ Yeah.
+ Well, I mean, I may be worthy of discussion, but I think it's unnecessary.
+ And I think it's how the end user...
+ I think it's a value add, but as a replacement, terrible.
+ Just imagine you have that thing, and you have no idea what the hell it's doing, unless you use your phone.
+ Yeah.
+ I'm with Daniel on this one.
+ Yeah.
+ In the field with gloves on.
+ Yeah.
+ Right.
+ The feature benefit here is, like, this device itself contains.
+ You don't need anything.
+ Yeah.
+ I would also argue that, does that mean that we're going to make an app for them to...
+ Yeah.
+ Possibly.
+ And, uh, are we still beholden to that, uh, app store of YASPA that we're having?
+ Well, that's why I said, well, we have a host of web.
+ Security things.
+ Yeah.
+ But then that means, are we going to connect to a network?
+ Are we going to create our own?
+ Uh, we have a Linux box in there?
+ Uh, do they have to connect to an AD?
+ They've downloaded the Sapphire app, and they would recognize it.
+ That's my idea.
+ Smart devices, which I will say, strategically, from a company perspective, like...
+ Oh, we should...
+ Yeah.
+ We should have had that yesterday.
+ Like, we absolutely need...
+ Like, that these packs in the field can't connect to, like, EOS.
+ Yeah, yeah.
+ I agree with that.
+ I think that is, like, there's a strong argument, but...
+ Oh, yeah.
+ I mean, this also...
+ Hello, Ryan.
+ This also gets back to, let's get the contract out and then we get there.
+ Okay.
+ That said, I just...
+ I feel like, in terms of, like, spec and components, like, I think we need to put a screen
+ on here.
+ Like, we can...
+ The screen can do more stuff later.
+ Yeah.
+ They could just show the logo for right now.
+ But...
+ And then we can...
+ It is...
+ It is strictly a software upgrade to get the screen to do more stuff.
+ Yes.
+ I think getting a screen in there is very viable.
+ Yeah.
+ So, that's what we are going for.
+ Okay.
+ So, e-paper display...
+ Is that an e-paper touch screen display?
+ No.
+ There's...
+ Our...
+ What we're proposing has no menu selectability.
+ It just displays things and you can cycle through things.
+ Okay.
+ How big is the display?
+ I don't know.
+ I mean, it's not defined, but, like, probably, like, the size of the one that's on the packer
+ right now.
+ Yeah.
+ Three...
+ Three or four inch display.
+ Is what...
+ Dude, aren't you connected it to my app?
+ Look at how fast that is.
+ The e-paper display that's on there is about this big.
+ It's a fairly BB size one.
+ Yeah.
+ I mean, I might be, like...
+ It might be, like, four by six.
+ I don't know.
+ I wouldn't do the diagram.
+ It's a diagram.
+ It's a diagram.
+ It's a diagram.
+ It's a diagram.
+ It's a diagram.
+ It's a diagram.
+ It's a diagram.
+ It's a diagram.
+ It's a diagram.
+ It's a diagram.
+ It's about a six.
+ It's probably not a phone.
+ Honestly, it's just about the same.
+ Yeah.
+ It's about 4.6.
+ I see it as about the phone size.
+ But, again, that's not...
+ Regardless of the actual size.
+ But, again, this is kind of like a spec sheet, right?
+ Yeah.
+ As we take this to the business team, like, we have to...
+ I don't know.
+ The jargon...
+ A lot of the jargon of spec stuff is, like...
+ They can understand this as a potential consumer product.
+ Oh, I see.
+ Yes.
+ Okay.
+ And then button...
+ Buttons.
+ Interface.
+ So, what's the button proposal?
+ So, the button proposal is there's one to cycle through the display.
+ Mm-hmm.
+ There is one for blackout mode.
+ There...
+ Oh, it looks like there is one for AC power shutoff, one for DC power shutoff.
+ And then...
+ That's it for, like, buttons.
+ There is a...
+ Um...
+ Battery cutoff switch, also.
+ Which is, like, a hard cutoff switch, safety thing.
+ Okay.
+ So, this...
+ Now, you guys had cut all these from...
+ The MVP.
+ Yeah.
+ Yeah.
+ Just, like, always on.
+ Yeah.
+ Yeah.
+ Yeah.
+ Just, like, always on.
+ Well, for example, these are always on on this swishing.
+ I think maybe MVP is not the best word to use for it.
+ Because it's not a minimum viable product in the market.
+ Yeah.
+ Minimum contract.
+ Minimum contract.
+ Yeah.
+ Fair.
+ Fair.
+ What is that the contract requires?
+ Like, the cutoff switch, is that not a safety feature that is practically required?
+ No?
+ Okay.
+ Um...
+ Okay.
+ So, like, we've got two.
+ We know we have two packs.
+ We have one case.
+ Yeah.
+ Hmm?
+ Do we need any buttons?
+ To deliver the contract?
+ I don't know.
+ Maybe just a power button.
+ It's the bare minimum.
+ Yeah.
+ Why?
+ Just because, like, like, let's say you have no buttons to turn these on and off your outputs,
+ there is a chance that you could short it.
+ So, I would say software power button is at least required so you can make sure it's off.
+ You know, so that way the outputs are off.
+ Okay.
+ Yeah.
+ For transportability.
+ Okay.
+ So, one power button, that's it.
+ Yeah.
+ And that lights up all the ports.
+ Yep.
+ It turns everything on.
+ And can I...
+ Okay.
+ And then what's the next most important button?
+ Uh, I think it's a big drop off.
+ And then I think maybe the next important button is the cycle display, or the display cycling.
+ Mm-hmm.
+ Mm-hmm.
+ Mm-hmm.
+ Um, and then maybe blackout mode?
+ Which blackout mode?
+ Just turns the lights off on the outside of the case so they can use it at night.
+ If it had an antenna, it would turn that off too, but...
+ Wait, wait.
+ Say that again?
+ It just turns the lights off on the outside.
+ But it makes...
+ What lights?
+ Oh, like, on status indicator.
+ Where are those?
+ It would probably need to be somewhere on the outside.
+ We have an on status indicator.
+ We have an on status indicator.
+ We should have an on status indicator.
+ We should have an on status indicator.
+ It could be the screen too.
+ Yeah, I thought the screen just...
+ It could be that.
+ It could also be to like, turn any lights off that might illuminate e-paper.
+ Because I don't think we ever got to any conclusion of...
+ Well, we talked about the e-paper.
+ The e-paper has its front light, so...
+ Yeah.
+ Yeah.
+ It could also be to like, turn any like, lights off that might illuminate e-paper.
+ Because I don't think we ever got to any conclusion of...
+ Well, we talked about the e-paper.
+ The e-paper has its front light.
+ So...
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ It could also be to like, turn any like, lights off that might illuminate e-paper.
+ Because I don't think we ever got to any conclusion of...
+ Well, we talked about the e-paper.
+ The e-paper has its front light, so...
+ Yeah.
+ So...
+ Yeah.
+ The e-paper has lights on it, so you can see it at night.
+ Mm-hmm.
+ So, it turns that on.
+ I mean, at this point we have no LEDs.
+ Like, blackout...
+ So, yeah.
+ Like, blackout mode maybe is just like, a separate feature.
+ Mm-hmm.
+ Yeah, it is a feature.
+ Um...
+ And it's like, a really easy feature for us to say like, we made this for the military.
+ But...
+ That was the...
+ Uh...
+ I mean, well, so actually, and you have two things there.
+ You have like...
+ Well, again, we don't have any night mode features yet either.
+ That's a blackout for this.
+ Mm-hmm.
+ It's...
+ Like, I hear what you're saying, yeah.
+ The idea is...
+ There's nothing to black out, is my point.
+ If we...
+ If we just got rid of LEDs, and we don't have an external screen, when the case is closed,
+ it's just black, and there's nothing to see.
+ Mm.
+ I see.
+ On the minimum contract deliverable one.
+ Yes.
+ Yes.
+ And then, so then the next question is, okay, so beyond that, what are we...
+ What are we...
+ What lights and indicators are there on?
+ Like a power button.
+ Power button.
+ So it's a lid.
+ It's a...
+ It could be a lid power button.
+ It could have an LED indicator next to it.
+ But something to say the status of the device, if it's on or off.
+ It's probably a little button.
+ It could be a little button.
+ But, the idea right now is that our ePaper display has a light on at all times.
+ Fair.
+ Yeah.
+ Okay.
+ So that's what it's turning off.
+ Right.
+ And that could happen.
+ So I said for the, like, display menu buttons, like this could be, right, this is gonna be,
+ I don't know, it's like back, select, like, you probably end up with like four or five
+ buttons here as well, and then you could also have backlight, toggle.
+ So there's some buttons set just for the display.
+ So, but on the outside, like, is there night mode features?
+ Like, do you have an LED on every AC port so you can see which ones are live?
+ Do you have an LED inside the USB-C ports so you can find them?
+ Nope.
+ Not as part of our idea right now.
+ I think that somewhere on the spectrum, well, they have NVGs to see it.
+ And then I come back to, are we, the only thing we're lacking out is our only native power button?
+ Yeah.
+ And the screen, yeah.
+ But the screen's inside the case.
+ I thought we talked about putting it external.
+ Yeah, I thought we'd change it to being on the outside.
+ Yeah.
+ Oh, I, uh, no, I had not followed that.
+ Oh.
+ Oh, yeah.
+ After we had our discussions like five minutes ago or ten minutes ago, we came to the conclusion.
+ Oh, I was still thinking it was like that form factor where, so.
+ No, I think it's like on the front or whatever.
+ Uh-huh.
+ Like, the idea is you can use the whole thing from the outside.
+ Yeah, case closed.
+ I see.
+ I see.
+ Okay.
+ So that is not, in fact, an internal display.
+ Not anymore.
+ It was.
+ It is an external display.
+ In the beginning of the meeting.
+ And when you open the case, there is none.
+ Yep.
+ There's no display.
+ Yep.
+ Okay.
+ Um.
+ So, waterproof, night, blackout mode, or add-on features.
+ No AC/DC out switches.
+ Well, no charge, discharge at the same time.
+ Port's only accessible from the inside of the case.
+ What's that about?
+ Makes it a little waterproofing easier.
+ Like, you can only use it during non-rain.
+ Like, every port that we make accessible to the outside of the case has to be a waterproof port.
+ How hard is this?
+ It's not that hard to make it waterproof on the outside.
+ I mean, it is every port is most likely going to need a cap on it.
+ Um.
+ That you have to, like, unscrew to.
+ Okay.
+ So, this first area is actually external output ports.
+ And we have internal output ports.
+ Of course.
+ So, are the two USBs.
+ On the easiest possible product, the two USBs are on the inside.
+ Um.
+ Um.
+ But, you can only then use the case with the lid open.
+ Meaning, if there's any type of bad weather, or mud, or anything like that, it's not good.
+ Because your weather barrier is the outside of the case.
+ Uh.
+ Which is why we think all the ports should be on the outside.
+ Why is the case so big?
+ Uh.
+ Right now.
+ Yeah.
+ Right now, it's got, um.
+ A big inductor in there.
+ Versus being solid state.
+ So, the big thing in there is, uh, the conversion to AC power.
+ It gets even bigger if you have, uh, like, bi-directional AC power.
+ Or, that DC in port.
+ You have to put another piece of electronics in there.
+ Uh.
+ Is it space optimized right now?
+ No.
+ Uh.
+ I think it's going to be a tight fit.
+ What else is taking up space on the, I mean, those are.
+ So, the Aries case V1.
+ The thing that takes up the most space is the inductor.
+ It's, like, huge.
+ It's huge.
+ It's crazy heavy.
+ It's just a bunch of copper wound around.
+ Cool.
+ Yeah.
+ The inductor's for what?
+ It's, it's for the AC inverter.
+ It's not a solid state AC inverter.
+ Yeah.
+ It's not a solid state AC inverter.
+ Whereas, like, an inductor based one has this huge chunk that does a bunch of the work.
+ Uh, the solid state ones for, like, I don't know, two kilowatts might be about this volume.
+ But this MVP as defined now doesn't even need that.
+ The inductor or the AC inverter?
+ It doesn't need the AC inverter.
+ Right.
+ Yeah.
+ Correct.
+ The MVP here is pretty small and simple.
+ And it takes that out of it.
+ I mean, this isn't even a case.
+ I think, what point is this?
+ If we're talking about two USB ports, uh, it's like an adapter.
+ It's like a little octopus adapter, right?
+ Like, you snap it on case one and type it on case two.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ I mean this isn't even a case, I think, what point is this, if we're talking about two USB ports, it's like an adapter, it's like a little octopus adapter, right, like you snap it on case one, snap it on case two, it's like it's a little wire, pretty much, pretty much, yeah, well if it has two packs, it has higher battery life, clip, clip, and gives you some handles, maybe like
+ yeah, it's not doing much, the part I'm stuck on is really just what are we trying to deliver, if you can give us guidance on what we're trying to deliver, this is like so much easier, deliver something that doesn't embarrass the shit out of you, it's like okay, yeah, nice, we can do that, we can do that.
+ Yeah, and I think it's taking the last report that they submitted of our ideas and just like making that into an actual product, basically, which is kind of what we selected, other than the only things we're cutting out from what we selected is the Net Warrior and cold weather.
+ But the argument for cold weather maybe is that like once you put these sapphire ultra cells in there, it will be cold weather, but.
+ Okay, how many, okay, let's take the lens of, I would not be, I would, I don't want to be embarrassed presenting this to someone who is senior, how many AC power ports does this thing mean?
+ I think like four or six, yeah, I mean, I think four, four AC power ports is, yeah, four is barely enough, yeah, I don't know, six, I, you know, I have the eco flow and I don't want that one, I don't want that one, it looks like maybe three.
+ Okay, so we're saying four external power ports, yep, AC, AC, yep, yep, USB ports on the outside or on the inside of the case?
+ For sure, for sure, if they have to be in a place, I would like them outside, that way I don't have to open the stupid thing.
+ Yeah.
+ And I would want at least two.
+ Yeah, I think that's a preferable.
+ For a nicer product.
+ Yeah.
+ If we were to have them in both, outside and inside.
+ What do we need inside the case now?
+ Kind of nothing.
+ Yeah, you don't really need much, like obviously you need the interface to connect the pack in the case.
+ We were thinking, yeah, you don't really need much inside, which I think is the goal, like, because I think you should be able to use the case from the outside.
+ But it would be cool to stow stuff in there.
+ Okay, so.
+ Yeah.
+ Like charging it, you know.
+ So we are to go above what the contract says, not much, but there's a, what the contract says,
+ there's where we don't get embarrassed, we're going to lean harder to the, building something that is not going to basically get us laughed out of the room.
+ Okay, I think we can build to that, right?
+ Great.
+ I think we're aligned there.
+ Then, because some of that makes, especially on the, on the spreadsheet, I think we disregard the rare and medium rare.
+ I mean, I feel like what we came up with this morning, doesn't get us laughed out of the room.
+ The only feature that's questionable is the charging.
+ Yeah, I think it, I think it definitely needs to be charged.
+ Yeah, it needs charging.
+ The previous one was able to, yeah, the previous one was able to be charged and I'd be like, what the hell?
+ Yep.
+ I too would be like that as well.
+ Okay.
+ What about, what do we think about NetWarrior?
+ NetWarrior?
+ NetWarrior, I'm not sure.
+ That one, we can put the port in and we can see what we can slot in later.
+ I don't think that's worth seeing or worth thinking over right now, other than saying, yes, the port will be there.
+ Okay, so put, put the port there if the electronics were short.
+ Yeah.
+ I, I haven't looked, or I was looking into NetWarrior right now.
+ Seems doable.
+ Um, that's just preliminary, preliminary run through.
+ If the port, say, fails in the field, well, we deliver it on something and at least they can say like, hey, it didn't work.
+ And then everything else, the only other one that, the only other feature that I can see like, getting laughed at for is the, not having it be cold weather, but I don't know.
+ I don't think they're going to be, I don't think it's, I don't think it's a laughed at thing, but it's like, uh, yeah, that kind of blows.
+ What do you, what do you guys mean when you see not cold weather?
+ Like my, like it's just going to be the same temperature range as any other battery pack.
+ Yep.
+ Which is, uh, negative 10, negative 20 discharge.
+ Uh, the, the, the, the, the, the, back on the pack now, like, this is, this is, this is about, like.
+ This is about the cells themselves.
+ I'm, I'm still on the case.
+ Uh, yeah, it's, it's, it's going to have some nominal insulation in it, right?
+ Like, it's going to not be in a shell at all, like.
+ Well, we were envisioning a shell.
+ Yeah.
+ Mm.
+ Okay.
+ Yep.
+ Like, what is, so the, part of the contract, which doesn't say anything about cold weather.
+ Contract doesn't really say anything about the battery.
+ Other than it needs to exist.
+ Yeah.
+ Because it's, it's all about what's been in our technical reports and what, in our conversations
+ with Shaw, or our, our monthly reports in our company.
+ Shaw mentioned that he, uh, the places that he goes to, uh, the, the, the, uh, Eastern Pacific.
+ And he says that, uh, you know, of the Asian countries that he goes to, he wants it to be able
+ to operate there.
+ I mean, the best thing that we can do to infer is look up historical weather, see how cold
+ it gets and just build that stack.
+ But, but you gotta remember his home base is Fort Wainwright, Alaska.
+ Like, that's why, you know, I'm the one who asked him about this.
+ Like, where does he operate?
+ Um, he says Western Pacific and they're based out of Alaska.
+ The MVP.
+ The MVP.
+ Okay.
+ So the MVP for the case and the pack do not have cold weather.
+ I don't think so.
+ We need to be producing multiple skews of cell stacks, right?
+ And so like, we, we have, this is decoupled a little bit because the ultra, all the ultra
+ development is happening here in one track and then the Aries packing case form factor is
+ the second track.
+ We will like, at the end of this, we will, they'll be able to find a battery pack in different
+ variations.
+ Right?
+ So the case itself wouldn't, isn't going to have any real, well, insulation, more insulation
+ would be the cold weather mod if there was a cold weather case, but then the pack itself,
+ it would be the ultra cells and, but again, that would be a different, it would be a different
+ skew kind of post contract.
+ So I think that is fine.
+ Okay.
+ Yeah.
+ It's like an owl.
+ It's like there's plans in place to make it cold weather.
+ Yes.
+ Okay.
+ No charge discharge at the same time.
+ We've decided that's not right.
+ Yeah.
+ What's this right here?
+ No, we have that.
+ This is the last report that we delivered to them that talks about cold weather.
+ I don't know.
+ I'm trying to find it.
+ I don't know.
+ I don't know.
+ I don't know.
+ I don't know.
+ I think I did that.
+ I don't know.
+ I think I did that.
+ Thank you.
+ Um.
+ No.
+ That's cool.
+ So it might have been actually in, we have one report that's written that is in our working
+ documents folder.
+ documents folder that, based on that, I'm going to guess, didn't get delivered, but who knows
+ what happened in Nina's email inbox.
+ Who knows what happened in Nina's email inbox.
+ Well, Al has access to Alive.
+ Who's with the report submitter?
+ You might be able to get Nina's access to her email or Elijah's.
+ I know Al has gotten Elijah's.
+ Okay, while we're looking at it, what is the input power then?
+ How do you charge through the case?
+ Yeah.
+ So in the not crappy version, it would need to be a wide range DCN covering 12, 24, 28,
+ and then MPPT function.
+ What kind of, what port for DC?
+ We'd have to figure that one out.
+ Port X, but it's, it's a mil-spec connector that, uh, yeah.
+ Oh, there's like an actual one?
+ I mean, Kevin Shaw mentioned he wanted a mil-spec connector.
+ No, no, that's on, to connect to vehicles.
+ But like, I think we would just pick a mil-spec connector that works for our needs, right?
+ Yeah.
+ And then we could provide dongles or whatever.
+ Yeah.
+ Yeah.
+ Okay.
+ So that's it.
+ One for, that's DC side.
+ For AC side.
+ We need to figure out some sort of AC connector that will satisfy worldwide input voltages.
+ Are we still talking about, like, like, that's a product that would wow them.
+ I thought a product that would wow them.
+ That's like, what he asked for.
+ Yeah.
+ Yeah.
+ But our, our, our, our, IEC, still push.
+ Okay.
+ So, the two.
+ I think.
+ What else was it saying?
+ The 240, the 240 version of that.
+ I'll push back on that button.
+ Maybe an IEC, do you know if IEC cables can do 240?
+ Yeah.
+ Yeah.
+ Cause like, they're used on the, these guys too.
+ These are usually wide range ends.
+ Yeah.
+ But this one says 125.
+ Okay.
+ How much, how much input?
+ So what does it need to go up to?
+ Okay.
+ So for input power wise, what I think would be good is be able to charge somewhat quickly.
+ Yes.
+ So we have three kilowatt hour, like a bare minimum version of charging would be like, Hey,
+ I want to charge this whole thing up to full capacity while I sleep.
+ So I think we could say maybe like six hours or something like that.
+ That means we need to at least do 500 Watts.
+ About 500 Watts.
+ At least 500 Watts.
+ That's very doable.
+ I think.
+ I think it is doable.
+ Uh, but ideally it'd be nicer if it was like a thousand Watts.
+ Yeah.
+ Okay.
+ Three hours.
+ How do you get a thousand Watts?
+ Through the charger.
+ You can pull it out.
+ Wall outlet.
+ Wall outlet can supply you a thousand Watts.
+ Like just at the end.
+ So there's two approaches.
+ One is thousand Watts through the AC port.
+ Okay.
+ So that would be whatever the bi-directional AC inverter or AC charger would be able to support.
+ It'd be power limited.
+ The other approach is on the DC inside.
+ Usually these MPPT is have a power limit or a current limit, whichever one you get first.
+ So it might say like this one's input power is only 200 Watts.
+ So that's the maximum.
+ Okay.
+ Yeah.
+ I don't think we should have a DC and an AC anymore.
+ But in that scenario.
+ Yeah.
+ Well, he, he specifically asked for the ability to charge a worldwide AC.
+ So 50, 60 Hertz, 90 to 250 volt.
+ And he specifically asked for charging from car battery.
+ But our, our answer to that should be, uh, that, okay, let me see if I can get the contract
+ modified to get that in.
+ Yeah.
+ Yeah.
+ Sure.
+ How, how do we make it modular so that we have a story now and then we can add a capability
+ later, like what's, so if we only had one input port for charging, would it be DC or AC?
+ DC.
+ I'm not sure.
+ Well, I mean, it's gotta get down to DC at some point.
+ I think it's, it does have to get down to DC at some point.
+ Easier to have DC and then come with an AC charging brick, you know?
+ I was going to say like, oh, I see what you mean.
+ Yeah, maybe.
+ But like an AC charging brick, like this one's how many?
+ Yeah, I know.
+ But at 500 Watts, we could, we, it'd be a thousand Watts.
+ It'd be too big.
+ A thousand Watts would be pretty big.
+ How many?
+ Um, I don't know.
+ 500 is fine.
+ Just big.
+ That big?
+ You sure that?
+ Don't some of these gaming laptops go up?
+ Yeah.
+ So we looked at that one over there.
+ That's 400 Watts.
+ Yeah.
+ So can we show them the 400 watt unit?
+ Yeah.
+ Now these bricks are going to have the same.
+ This plug is going to be the same for 500 or a thousand.
+ Yeah.
+ So we could terminate however we want it.
+ Probably not a barrel, but whatever RTC interface is.
+ Maybe it's like a Anderson SB 50 or something.
+ Okay.
+ Okay.
+ Okay.
+ All right.
+ So this would be like a, a fast charger right here.
+ This guy, he's about this big.
+ This, this is 400 Watts.
+ So I don't know how much bigger than this we should know.
+ And what's the, what's the, what's the plug?
+ The thing is we're going to need a, yeah.
+ Waterproof.
+ What is that?
+ A proprietary plug by Lenovo.
+ Yeah.
+ Good for that.
+ Yeah.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ But this is fine.
+ So on, we put on, we put on, and so like, but bricks, bricks, we can find comics.
+ Yeah.
+ Or we can turn that into a brick.
+ Yeah.
+ Yeah.
+ Like we, this is like a, they have one that's an enclosed version.
+ That's 3000 Watts.
+ That's 3000 Watts.
+ I mean, this thing has got some gravity in here, but, but we can totally impose that.
+ Okay.
+ And if we can tack it to the Velcro, it's a case for a good chance.
+ Yeah.
+ Static output, right?
+ Static output 48 volts.
+ We need it to be a little bit higher.
+ So that, uh, it need to have like current volume capability.
+ Yeah.
+ This is like the minimum.
+ We need to try to build something that you talk about inside the parts controller.
+ Mm-hmm.
+ Which could be inside the case.
+ Yes.
+ No, you have it all in one device.
+ Okay.
+ Meanwhile, cell is a charge controller.
+ Okay.
+ Uh, more questions.
+ Okay.
+ So, fine.
+ A single input, DC, and then there's a brick.
+ Comes with a brick for a wall.
+ Into that DC port.
+ Yes?
+ Yeah.
+ All in favor.
+ Okay.
+ I think that's easier than the AC charge port.
+ Yeah.
+ Yeah.
+ It's got the AC stuff that's where.
+ Like that, do we still need the big inductor?
+ Yeah.
+ Oh, yeah.
+ Yeah, but that's for the AC inverter.
+ That's the output size.
+ But it is, it gives you more options to pick a smaller one because it doesn't need to be bi-directional.
+ Yeah.
+ So, the bi-directional thing probably adds more complexity.
+ We probably don't need the inductor version.
+ We could get a solid state version, which is small.
+ Yeah.
+ Yeah.
+ If we don't have AC in.
+ No.
+ If we have AC out.
+ We could talk to AC in or AC out.
+ AC in, but it's good.
+ We're on the same.
+ Oh, okay.
+ Cool, cool, cool.
+ Okay, I'm going to go plug me in his laptop back in.
+ I don't know.
+ Okay.
+ This is pretty good.
+ We're getting there.
+ DC to DC converter, gone.
+ AC charger.
+ The DC to DC converter is the DC charger.
+ Is the brick?
+ The input.
+ No, not the brick.
+ I thought we were talking about AC to DC.
+ AC to DC is outside.
+ Wait, sorry.
+ The line item I just deleted was DC, DC converter.
+ That is for DC in.
+ Do you have a DC in section?
+ We have input power ports.
+ One DC mil-spec connector with a 500 to 1,000 on target.
+ You can delete that one.
+ Okay.
+ What is an AC charger?
+ AC charger is that brick thing.
+ Yeah.
+ Whether it's a needle or a thing or the brick.
+ And it could be inside or outside, but I think we've agreed on an external AC charger.
+ Yeah.
+ Like the dongle strategy here.
+ Is there anything in the report of the contract or anything about dongles being?
+ No.
+ I didn't see.
+ Conversations with Captain Shaw.
+ He wants to be able to charge from XYZ.
+ We can dongle him.
+ Yeah, to oblivion.
+ To oblivion.
+ Yeah.
+ To oblivion.
+ To oblivion.
+ Yeah.
+ Yeah.
+ Some of these still like, if we're using the mil-spec connector, like may still need
+ to be weed designed and built.
+ Yeah.
+ But this is easy.
+ Like that's like so low risk and like not exotic engineering and we can-
+ It's easy.
+ Yeah.
+ You don't even need a phone machine shop.
+ Yeah.
+ You don't even need a phone machine shop.
+ Yeah.
+ Yeah.
+ We got electrical tape.
+ Oh, oh, oh, oh.
+ Capcom tape, please.
+ Okay.
+ So, okay.
+ Another question.
+ Power button on the case.
+ There's a power button on the case.
+ Yes.
+ We agree at least.
+ Yes.
+ Okay.
+ If there's no packs and I hit the power button, what do I get?
+ Nothing.
+ Nothing.
+ If the case is plugged into the wall with the brick and I hit the power button, what
+ do I get?
+ It would be electrified, right?
+ What's that?
+ The 48-fold bus would be electrified.
+ Yeah.
+ The break into the wall, yes.
+ And that's where the MCU would get power from and then the case would then be powered.
+ Okay.
+ It would just show no batteries.
+ How much computing power do we have in the case?
+ STM microcontroller.
+ It's a controller display.
+ Yeah.
+ We're talking like 400 megahertz little tiny computer.
+ Do you see that we need more or are you wondering just out of curiosity?
+ I'm not too worried about the capability.
+ If we need to get a microcontroller that costs, you know, a dollar more, big whoop, we can
+ make this thing have embedded Linux and cost like $50.
+ Yeah.
+ What's only accessible?
+ This version of the case has a bunch of weird toggles and there's other physical buttons and stuff.
+ Yeah.
+ What are those staying?
+ Are they going?
+ What were they there for?
+ Anything useful?
+ What are they doing?
+ It's safe.
+ Yeah.
+ So like it's either buttons to do this.
+ Yeah.
+ I kind of think the switches are better.
+ Or switches.
+ I think the switches are better too.
+ It gives you like visual feedback if they're on or off and then they lock out.
+ Yeah.
+ You can't bump into them.
+ Yeah.
+ Because of the problem that they said in one of the test reports is that they inadvertently
+ bumped the switches and it looked up.
+ So they lost like AC power.
+ So it gives you the blackout mode, the turning the AC outlet on and off turning the DC outlets
+ on and off the power.
+ Okay.
+ So these are physical buttons on the inside of the case?
+ No, I think they're both.
+ No, outside.
+ They're probably in outside.
+ Like right now, so are those associated with ports?
+ Like, I mean, that doesn't do anything right now.
+ But they would be associated with ports.
+ Okay.
+ So the port switch, switch it or vice versa.
+ Well, probably the switch it up.
+ Not a single port, but like you have four AC plugs.
+ Yeah.
+ You have one switch to turn all four on and off.
+ Okay.
+ Tell me about this one.
+ That's good.
+ Why would I do that?
+ Because there's a powerful thing off.
+ There's a power button on the case.
+ Yeah.
+ What's there between powering the case off versus powering power.
+ I think it's for power savings.
+ Yeah.
+ So inverters inherently draw parasitic power.
+ The higher you go when it comes to like how much power you can draw.
+ So you got a 3,000 on inverter.
+ That inverter draws like anywhere between 10 and 50 watts.
+ So there's no point in having DC on/off then, right?
+ DC on/off is fine.
+ To its point.
+ Like, DC on/off is fine.
+ Yeah, DC on/off is fine.
+ Just the power button.
+ Depending on how we do it.
+ Like if it's a solid state relay, yeah sure.
+ But then if we do, you know, contact it in a coil, then that coils are across power.
+ But how much is it?
+ Probably nominal.
+ Who knows?
+ Nothing crazy from just coiled on something.
+ Okay.
+ Um, the, I mean the last thing that's kind of on here on the case.
+ Uh, the, the alligator clip, you know, like the car charging user story scenario.
+ Dongles.
+ Dongles for days.
+ Dongles.
+ So a DC, DC same, DC plug, another brick.
+ No brick.
+ On the inside though, there has to be a boost.
+ Uh, yeah.
+ So there'll be a, like maybe an MPPT that can take wide range input.
+ Yeah.
+ And then that's how you charge the car battery.
+ Yeah.
+ Bigger car batteries.
+ Well, as far as the user plug side.
+ That is on the inside.
+ Right.
+ Uh, there's a DC in port.
+ That is different from the, uh, from the DC out port.
+ That way they can't get them confused for another.
+ And we give them a dongle that can only plug into that DC in.
+ That's dedicated towards the solar or.
+ Yeah.
+ For example, this XP 60.
+ That you could have got solar panels up to probably like 60 volts.
+ Open circuit voltage.
+ But it also has an adapter.
+ You can plug it into your car.
+ Cigarette adapter.
+ You can charge about like 100, 120 volts.
+ Like with an MPPT controller, it doesn't really matter if it's solar or a car.
+ Yeah.
+ I don't think so.
+ I don't think it matters.
+ Yeah.
+ Okay.
+ Um.
+ Well, we'd have to test it.
+ Night in blackout mode.
+ We're deferring.
+ We're deferring.
+ Well, we don't even have the OE.
+ We have no.
+ You know what?
+ By default, it's got blackout.
+ Nice.
+ Well, we thought the screen was lit up.
+ No?
+ Oh, yeah.
+ Yeah.
+ There might be illumination on the screen to see it in like, low light conditions.
+ Oh.
+ As far as blacking out the screen goes, I just tie it to a pin when that pin goes.
+ Yeah.
+ It's really easy.
+ Which is fine.
+ Okay.
+ And waterproof.
+ Yes?
+ Yes.
+ Okay.
+ Ports only accessible.
+ Okay.
+ Right now the case, as far as I can tell, right now the case has nothing inside.
+ Yeah.
+ All the ports, everything's on the outside.
+ It's like this.
+ Yeah.
+ We were thinking about keeping the power shut off switch on the inside.
+ Yeah.
+ Maybe the master power switch.
+ Yeah.
+ It like physically just connects the.
+ Yeah.
+ Okay.
+ But that's it.
+ Yeah.
+ That's it.
+ So it's slots.
+ Batteries.
+ Laptop.
+ Yep.
+ Instructions.
+ Safety warnings.
+ Yep.
+ FCC certified.
+ Any certification you want.
+ We got it.
+ Maybe like a silicone mat and put your stuff in there.
+ If you want to do your task, you can do that.
+ And it's still only going to take two packs.
+ Yeah.
+ Definitely for the contract.
+ Yes.
+ Next version takes more.
+ Look at that moment.
+ Yes.
+ I like that idea.
+ Okay.
+ I mean.
+ Yeah.
+ Couldn't the pack be much smaller?
+ Half size?
+ Would they make half size cases?
+ Like that.
+ Is there.
+ Yeah.
+ Yeah.
+ I mean.
+ Yeah.
+ Couldn't the pack be much smaller?
+ Half size?
+ Would they make half size cases?
+ Like that.
+ Is there some smaller than that?
+ Wait.
+ It's a pack of the case.
+ The case.
+ Okay.
+ Oh.
+ Yeah.
+ They have a bunch of different model lineups.
+ I think this is their biggest size that's offered in their air family.
+ Okay.
+ Or Pelican.
+ Oh yeah.
+ Because like the non-airs are heavy.
+ But there are smaller sizes.
+ Right.
+ So there's at least a theoretical thing where you get this whole design.
+ You know.
+ Justin has like a tiny version of it.
+ We have a lot of dead space in there.
+ And we decide to shrink the case.
+ Yeah.
+ Yeah.
+ We can do that.
+ Okay.
+ Alright.
+ So.
+ That makes sense.
+ Four AC ports.
+ Two USB ports.
+ Okay.
+ All on the outside.
+ Yep.
+ We cannot charge.
+ It's a USB out only.
+ Yeah.
+ It's only source.
+ Yeah.
+ Yeah.
+ The USB standard.
+ We need to create a custom board to jump from the output of a sink.
+ Plus the other problem is like.
+ If it's 100 watt USB in.
+ That's like 30 hours.
+ It's a long time.
+ Yeah.
+ It's forever.
+ Might as well.
+ Not even waste your time.
+ Okay.
+ Where do I end up on the case?
+ Uh.
+ I think we kind of ended up.
+ Well.
+ We.
+ What's in green plus.
+ Uh.
+ But it does have AC.
+ DC and charging.
+ And we do have dongles that come with it.
+ Right?
+ Okay.
+ So.
+ Sorry.
+ I meant switching back to the pack.
+ Oh.
+ Okay.
+ Okay.
+ So.
+ Sorry.
+ I meant switching back to the pack.
+ Oh.
+ Okay.
+ Okay.
+ So.
+ I'm sorry.
+ I meant switching back to the pack.
+ Oh.
+ Okay.
+ Okay.
+ Oh.
+ Okay.
+ Oh.
+ Okay.
+ The pack has.
+ One USB port.
+ One 100 watt USB port.
+ It had.
+ One 100 watt.
+ Yep.
+ Okay.
+ Now ideal.
+ We feel strongly about this.
+ I would like.
+ I would like to.
+ We could put two.
+ It just adds another.
+ Yeah.
+ Electronic which.
+ The pack is pretty size constrained.
+ Like.
+ More so than the case.
+ Cause.
+ That's the whole idea.
+ It's like the mobile.
+ It's like the mobile.
+ Thing you take along with you.
+ But there isn't a size requirement.
+ Yeah.
+ There isn't a size requirement.
+ So like.
+ Maybe we.
+ Put every.
+ Like.
+ We haven't picked out all the COTS components right now.
+ Right.
+ So maybe we pick out all the COTS components.
+ And realize.
+ Oh.
+ We're good.
+ Everything's really tiny.
+ We can throw another one in there.
+ That can happen.
+ Yeah.
+ How many.
+ Does this have.
+ One.
+ Which is not enough.
+ That's trash.
+ One USB-C.
+ It does have.
+ Two A's.
+ But then who cares.
+ Yeah.
+ No one does A.
+ Yeah.
+ No one does A.
+ Unless you're like.
+ Or an airplane.
+ Or an airplane.
+ Yeah.
+ Yeah.
+ But I will say.
+ From actual usage.
+ Yeah.
+ Two USB-Cs are fantastic.
+ To.
+ Charge my laptop.
+ And charge my phone.
+ Yeah.
+ That's.
+ That's what.
+ I would like.
+ Yeah.
+ Yeah.
+ Cause like.
+ You gotta think.
+ The relative amount of energy.
+ That this thing has.
+ It's like.
+ Yeah.
+ It has a lot more.
+ 15 hours.
+ At a hundred watt load.
+ You know.
+ Like.
+ That's.
+ It's a ton of energy.
+ What.
+ What voltage do.
+ Military vehicles use.
+ Run off of the batteries.
+ 28.
+ Technically.
+ It's a 24 volt battery.
+ That's why they call it.
+ 28.
+ It's just.
+ Cause it.
+ You know.
+ It actually gets.
+ Like.
+ When the alternator is charging.
+ It charges.
+ Exactly.
+ Thought so.
+ Okay.
+ I just wanted to make sure.
+ Just looking at the.
+ Maybe T2 controllers.
+ And the amperges.
+ See how much.
+ Water we can get.
+ Is there a.
+ USB-C hub.
+ Like a.
+ A splitter.
+ Like that exists.
+ Or.
+ Oh yeah.
+ We need a.
+ Are we sharing it.
+ On the same.
+ 100 watt.
+ Right.
+ I guess that's like.
+ An option.
+ And I don't know.
+ How the splitters.
+ Handle.
+ The PD.
+ Yeah.
+ The power side of things.
+ Like.
+ Is it only one port.
+ That has PD functionality.
+ It.
+ Yeah.
+ I know there's.
+ USP.
+ Hubs.
+ For like.
+ Mice.
+ And whatever.
+ Yeah.
+ So.
+ I am talking about.
+ Power.
+ Domain here.
+ Yeah.
+ I would assume.
+ That it would just.
+ Like.
+ Like.
+ You said.
+ Like.
+ The leak analogy.
+ Split the power.
+ Both can communicate.
+ With.
+ And they share.
+ max per port. And then once you use multi-port, then one of them is going to run in 100, the
+ other one is going to run in 65. And it states what the sequencing is going to look like.
+ It feels to me like the user story with the pack is I've got the pack, I can plug in my
+ laptop and my radio. Or my buddy is like two of us can plug one thing in and we can charge
+ our phones. Two seems like a move. Now, how, again, can we get there with a dongle or like
+ dongle, hub, splitter, whatever it would be called? Or do we have two on device? A little
+ bit. I mean, I don't think two on device is too much of a stretch, but it's like probably
+ doable. Okay. So you guys had 160 or, well, you had, MediaRare was two 100s. I love two
+ 100s. I love two 100s. Yes. I guess. Here we go. One. Okay. This is 260s, two 100s?
+ I would like at least one 100 and 160. The two 100s would be great. I will say as a consumer,
+ I hate the notion that one of my ports is like, that they're very, I think that bugs the hell
+ that has to do with how the handshaper PD works itself. Essentially, it's cheaper for
+ the manufacturers to make one dedicated PD port that can do the full capability and then
+ they put the cheaper ones for the rest of them. Yeah. I will say my, that anchor battery,
+ every port is capable of 100 watts. It's just once you plug in two devices that could use
+ that much, one of them will do 100 and then another one drops 60. It's also just that they
+ build up their own like logic circuit and we want to avoid. Yeah. But it's like all the
+ latest consumer electronics devices operate in this van. But they take a long time and they
+ develop their own custom boards and do that. Yeah. Sure. Which we'll do on version 3. Sure. Okay.
+ The other reason I would argue for two ports is like just redundancy. Right? One port just got jammed up and cracked up and
+ yeah dirt got in it which I think is just way easier to sell again you guys come back in a couple weeks and say we are totally dead-ended on this and there's no way for us to put a two-port in but let's aim for two-forts let's aim for two one-hundreds or two two where one's one-hundred and the other one's sixty is that kind of where we're I said one one-hundred one-hundred one-hundred but we'll have a lot more clarity on if we can make the second one-hundred
+ once we identify components and see how much space we have right cuz the sixty one just it's it's a smaller um power delivery thing right yes okay um net warrior on the packs why is packs in cases so hard to like it's just like linguistically okay it's impossible no one can do it
+ I should kind of mean the same thing
+ case of beer or a case of beer or a pack of beer
+ case of beer
+ I was gonna say okay well you know the point is that there's a beer
+ you don't drink beer so
+ I mean I buy stuff that's in packs
+ well there's like a six pack but I'd rather have a case
+ but the point is that
+ pack has less beers than case
+ yeah yeah yeah yeah yeah yeah yeah yeah okay uh okay so two two uh sorry so so well up to two two two two x usb ports wattage tbd
+ yes
+ uh power conversion network network okay yeah no no worry where are we where are we enough for this
+ no because especially for can like we don't even know if we're gonna put it in the case
+ the pack but is there a net warrior to usbc dongle
+ we are not 100%
+ oh I've looked into this the other way around
+ the other way around oh wait yeah no no no we're talking about the same thing
+ the the pack has a usbc port I want to plug something with the usb or with a net warrior plug in
+ you're talking about two different protocols but is there a converter so
+ is there a converter I haven't found one I found out that most consumers don't use that word
+ great but as far as like one that exists out there I couldn't find one just like in the market okay
+ let's spec that out I think we could do a deeper dive let's just let's say okay no I'm down with no net warrior and let's just spec out a net warrior and a usb.com
+ you made one and you just sell a shitload of them oh you know that might be it okay but for now I'll look into it more yes but 100% this yeah yeah that's a great idea that goes into bucket B
+ yeah so like that we're definitely not doing that warrior but we're going to go
+ ahead and get somebody to find a personal company to make a net warrior to usbc
+ that's after and that's how we solve that's how that's how I like it yeah sick
+ okay yeah so are we promising delivering that or like is that in our now okay no
+ because like well what did we put on the case we put a network we put a net warrior
+ port but we have a net warrior dongle with the case that plugs into the AC port or whatever
+ you can charge a net warrior device by plugging in the dongle which takes one of the AC ports
+ right we know those dongles exist
+ yep do we what I thought that hub had was powered from that AC oh yeah yeah yeah that technically does
+ exist yeah AC powered
+ no warrior
+ definitely don't forget Apple made a lot of margin on cables over the last 15 years
+ yeah so you know taking a network AC adapter
+ I'm on a sapphire logo and mark it up 300%
+ it's not
+ terrible idea
+ I am a big fan of marking stuff up hundreds of percent more
+ yeah they they sell these little hubs that you plug in
+ this AC plug right here and you plug in that warrior shit to it and you can buy all these adapters
+ great yeah solve the problem and and so you really and we haven't found a USB C then no worry
+ they have the opposite but it's the it's the opposite right yeah the opposite like like if I have this hub here that's powered I could get to a
+ you could get to a power USB C twice yeah yeah that's what I'm seeing too
+ all right okay okay but we're in the right ballpark somebody's this is probably out there
+ it's probably okay let's keep going high current power output 300 watt
+ up to 2,400 watts yeah so the pack's not really going to be power limited because of all the cells we have in it
+ yeah they're capable of actually current yeah what's what's limiting it is like how big of an AC inverter we put in the case
+ well okay so for this perspective of the pack why there's a power limitation it's uh it's based on whatever the switching method is for like
+ you know turning on the outputs you're turning off the outputs the high current outputs so some BMS's come with VETS
+ mm-hmm and in those cases we're limited to how much power you can push out um other cases or other
+ other situations there could be on our I think you said a solid-state relay board or whatever
+ external solid-state relay board that those solid-state relays you can do hundreds and hundreds of amps
+ yeah so there's that that angle uh another one is like contactors those are just like you know coil driven
+ switches that allow for basically whatever the cells can do in terms of pushing current out now
+ how we define how much power we should push out is I think being able to do all the power inversion or power
+ conversion capabilities on the case and make sure that the one pack by itself can do all of it so
+ for instance if there's 2 000 watts of ac inversion plus two 100 watt usbc pd ports we should at least
+ have 2200 watts of um capability through the high current connectors and then the cell stack should also be
+ able to support that amount I think that's a good figure and the reason why that good figure comes from there is
+ uh from a report they used about 1795 watts of power out of time so we want to give them some question
+ yeah okay so are you guys are proposing for the mvp that this is 2400 uh sure yeah i'm still a little
+ confused on that mvp term but what we're what we want to deliver for the contract is 2400 that's not
+ embarrassing yeah 2400 okay okay so let's see we're gonna save uh and and what where does this number
+ but this breaks down so in theory so you're saying one one pack in the case i've got four devices plugged
+ into ac and i've got two usb things and like everything's they haven't blown a fuse yep okay
+ it won't last that long i have another one yeah in terms of runtime but yeah uh percent remaining i can
+ see on the e-paper display so i know what i can approximate my rate and maybe you could click
+ through the buttons and say like relative to this this is your what happens when i overload the ac ports
+ uh when you overload the ac ports um a circuit breaker is going to trigger inside the ac inverter
+ and then it auto reset you know auto reset if you take the loads off or maybe there's um switch gear
+ where you flip it and the screen probably says oh no too much ac yeah yeah don't do that again
+ just like your house you know except you don't walk out physical physical reset or automatic reset ideally
+ automatic reset as long as they take the load off and they have some sort of indication that it is
+ triggered so you guys you guys will figure that out i'm not really concerned and then does the does the
+ pack itself need a similar right it does it doesn't because the only outputs are usbc yeah we're not
+ going to we're not going to ever hold too much yeah it kind of updates that yeah in the pack there
+ there will be a fuse for the high current connection just for a safety measure and then that's not
+ resettable so it blows up it blows up what would blow up the fuse uh short circuit yeah short circuit
+ okay um okay um okay data ports separate data in out port what's happening uh here we go this yeah
+ we're going to debate so your options are hold on i'm back in what's going on your options are oh
+ no that is wrong on the pack we don't want to oh oh okay that is the pack to case interface
+ there's when you put the pack in the little slot you take the power cable you connect it and you take
+ the data cable and you connect it could that live in one cable probably maybe maybe you're gonna have
+ to get custom cables it's custom cables it's a it's like a definitely an interference risk yeah uh like
+ you'd have to do a lot of shielding and like maybe you have to do a couple iterations i'm not too
+ as far as communication goes that's why you know differential pair communication exists
+ it's very very resilient electronic yeah but the thing is like the signal lines are going right
+ next to the power lines and that's a really tough thing whereas like i think if they're going orthogonal
+ then it wouldn't be as much and i understand the whole like differential pairs shifting together but
+ i think just in good practice it you always run from separate from power in general unless you build a
+ custom cable that has them individually yeah okay i i can't say so yeah we could we could build a custom
+ cable but let's work yeah and it's finding a connector that offers both power and signal at the power
+ levels and in the spirit of fulfilling the contract and being able to give something that is still there
+ but i would be comfortable giving them yeah two like do you plug in two cables not ideal but it's well
+ what are the plugs what are the cables what are the cables like high current or uh yeah heads cable and
+ signal signal cables
+ there are no spec connectors that are standard waterproof little standard waterproof connectors yeah i can
+ look up okay okay so can i charge the pack by itself yeah yes with the dongle dongle that goes into these same connectors
+ yeah and i think it's the same exact dongle that the case uses it yeah it would need to yeah it would need to be the that ac dc
+ charger dongle yeah the same the same one and it could be the same exact one
+ this is what your connector looks like something like this
+ this is your power one and then this is your
+ is that called a 38 triple nine mill tac detail pack three nine nine nine
+ no
+ i mean i don't know i mean it might be an option for us
+ like but they're really pretty similar yeah it'd just be like two power poles
+ and and then just tell me one more time why versus usbc
+ you can't usbc can't do the current it just can't move that much power at the the highest spec in
+ yeah five amps on the highest spec is 48 volts so that's 240 watts it's just way too slow
+ now do we want to you also make our own custom power delivery uh protocol yeah sure no but just the
+ pins aren't aren't big enough yeah the wire gauge is too tiny on usbc
+ okay okay okay so i think we don't have to call this mvp anymore we can call this max
+ dongle actually max dongle p the max dongle which is fine well it's this it's the same dongle
+ which is good yeah but we're talking adapters right like how we charge the case by itself
+ um okay uh displays no blackout mode no eating where did we end up on the displays on the back
+ so we have the same problem which is do leds get you enough information and well i thought we were
+ talking about the this is strictly the pack oh just the pack the pack the pack pack have a screen
+ or no screen we can drive a screen it's got a microcontroller it might have two
+ microcontrollers i would love a screen okay i would love a screen a screen is a a reasonable
+ like it adds some complexity yeah from like a waterproofing and space perspective but for
+ mine not terrible it's doable no for it makes it makes my job a little bit harder yeah and that's
+ that's the thing i'm not putting it in the case he is so like i could program on that just fine i mean
+ and again like the microcontroller screen combo is like yeah it's been done before that's easy but
+ and again screen doesn't have to have a lot of functionality because we can do software
+ updates exactly yeah i mean i can make it so there's no one that just continues to cycle through the
+ through the stats i don't yeah i don't think we show enough stats that you have to cycle through it okay
+ even better it makes my job easier personally but maybe it depends depends on how much real estate
+ yeah i mean the the does the butter stick have uh toggle or yeah just one toggle how many screens can
+ you go through i think it's four four screens four screens yeah well it's like soc port specific
+ power outputs or inputs all right but that also state of health and it also it doesn't have a case that
+ you can plug it into to get those more in detail stats on it's well that would be really annoying to
+ have to plug it into something just to look at the basic information
+ yeah well that so that that's a that's a good point that's a good point so is i think the question
+ here is how optional is the case right like we're very much thinking about i'm thinking about it as like
+ really really integrated right without the case no ac
+ but that's probably fine i mean i come back coming back to the seal scenario he was driving
+ dc out would have been fine you're always from the power generally driving dc it's just like if you're
+ charging cable i mean yeah i mean the whole the only reason i mean we're really kind of just working with
+ legacy systems in terms of ac but at the day it's still going to be dc yeah but most charging things
+ yeah those devices can take dc but we live in a relic ac world yeah well for power transmission
+ wouldn't it be sweet wouldn't it be sweet if there was like a usbc analog for higher power i mean dope
+ cc analog that you just dial up no no no an analog has an equivalency to usb the usbc being everywhere
+ like i love that i don't have to carry a dumb brick with me to charge my dumb laptop i love i love it
+ but if there was a port on these power stations so they don't have to go through ac conversion
+ just to go back through dc conversion extra losses that offers big power that'd be fantastic that would be
+ great right that would be pretty freaking sweet it is funny that and every time you convert it you
+ just lose it yeah it's like one thing's switching to make it wiggly and then the other one's unwiggling it
+ and it's the easiest and least efficient thing i hope you know i will only refer to rectification as
+ unwiggling yeah it is unwiggling okay so it's actually wiggling on one side only we are going to e-paper
+ display yes uh yeah yeah for for our product i'm fine with that yeah yes black with blackout mode with
+ buttons many buttons yes yes uh with blackout mode i don't know about many buttons so we do we think
+ there's a button to cycle through it really depends on the real estate so maybe one button there
+ i really so all the the bunch of the screens are pointless on the little anchor thing i really care
+ about just where power is going to and uh soc and that's all i really give a shit about yeah you fit that
+ i don't care about the temperature i don't care about the craft like yeah that would be yeah so if you
+ can fit all of that stuff on one screen like i don't know just to bar like your phone up here
+ i would love it if it had numbers on the inside though we need to do that i think we need to spike next
+ sprint on the user like the real touch screen user stories like like what do they actually need to
+ get yeah what important do i need yeah to do my mission to answer this question about like yeah
+ i mean we were talking about that earlier percentage it was state of health and how much time you got left
+ state of health and i think the other one would be maybe um like uh like a malfunction indicator lamp or
+ something like that yeah you know like yeah diagnostics simple diet yeah just as it says like this is
+ okay um okay so but e-paper display like i said that gives us a lot to build into figure out how many
+ buttons we need like maybe we need um led leds slash one on and off led five
+ uh yeah i think it's probably something you want on there i don't think it means i think it can be
+ software yeah i was gonna say software that way the case can turn the power on
+ yeah that's important yeah i don't have a really strong opinion about it okay well i mean
+ this is more there's no power button well and then it's always on and the contacts are always live
+ yeah you can like probably short it easier the contacts the the high current contacts turning on
+ there needs to be an interlock that happens you know like that's what i'm saying so they won't ever
+ turn on unless interlock is oh oh i like that even better so these uh so as far as like the interlock
+ goes okay that's always on unless it's in the case electrical interlock but the pd or we we said pd
+ pd on the um on the path yeah that can always lie yeah i think that's fine
+ don't need it no no no no yeah i can imagine somebody thinks about something in the next 40 hours or
+ maybe i mean that just comes up with a reason why i'm gonna do need one but for now uh waterproofing
+ enclosure definitely ip67 yeah we just did a research thing on it uh yeah probably like p67
+ our kind of approach is designed to it but in our operating manual don't recommend
+ operating in the rain because we're not going to get a formal certification okay uh just also with
+ the different iq ratings we found out uh they are all mutually exclusive of each other
+ we thought like as you went higher numbers like more and more water moving not the case
+ no that's great uh okay capacity so there's like a range here what's the yeah so like 1.5 kilowatt hours
+ i think 1.5 is good we put a range because it's like well you if you mandate that two packs are required
+ then you can get away with a thousand each to be able to power the ac and murder sufficiently but
+ i would like to be 1500 each and then that puts us above it's like 1500
+ number yeah because anything below is like just worse yeah because it comes up to 3000 watt hours and uh
+ uh the yeti the yeti the yeti is 3000 so okay so 1500 yep yeah that doesn't have too much and if we want more capacity or energy
+ instead of running the crappy samsung cells run the molly cells because it pushes you to two
+ uh kilowatt hour each yeah just from a cell swap so it's 15 it's not 1500 it's 1500 to 2000.
+ technically yeah but we're just banking on the easiest cells to get because i think cell supply is going
+ to be hard yeah heaters no heaters no heaters discharge charges the same time
+ yeah so that was easy yeah i think that's easy okay like you can charge with uh for instance you can
+ charge with the ac um dongle from the wall while discharging through usb-c okay so what is there
+ some inherent limitation in some scenario you can't actually run um microcontroller none that's wrong
+ yeah it's not supposed to be microcontroller none it's supposed to be like firmware update ability
+ it's definitely gonna need to so yeah the the answer there is we want to use the same
+ data port that it is connecting to the case with you can also update the firmware over oh yeah
+ so it just has three extra pins on that data port oh the extra pins on our front yeah yeah yeah
+ yeah so you got yeah you have to connect to the case you got power
+ port you got a data port that data port you can also plug his laptop into and update the firmware
+ and if you want to read all this okay sorry explain the cabling again how do i update
+ so there's there's a power port and the data port those are the same ports that
+ connect the battery pack to the case username or rn well both like we're gonna have to do it like a
+ a thousand yeah it's really this is for us we just have we just have a cable that that we plug into
+ the data port it's not an extra we're not adding any extra ports all we're adding is three extra pins
+ in that port which like doesn't really make a difference to anyone and uh yeah plug into that
+ for all firmware updates ever there's a some proprietary software that they have to get
+ like sem they do it that that way you have to get their own special programmer uh firmware tool
+ um esp i mean you do all these things you can run through the terminal but they always have a ui that
+ an average show can use nice like select image upload upload complete tracks image exactly but
+ uh the stm microcontroller does it have bluetooth i am not aware of any blue or i mean oh yeah the chip
+ uh yeah it's got bluetooth but now we're going on over the air updates right which i think is what you're
+ getting at uh i gotta look at that i mean it's that's just so much more practical oh yeah not
+ not having to touch with me i mean i mean we can't there's other there's flip sides of this way which
+ is well first it's like a battery pack like i don't know it's kind of connect to eos we have like
+ again think think big picture to like prepare for the future wait wait our microcontroller chip we're
+ talking about five dollar chip right and it's going to drive a screen it can have bluetooth built-in wi-fi
+ like you can like those things are free it's it's basically free to have those capabilities there
+ what capabilities we have i in a bench stop build yes when you package it in a battery case
+ not as free because now you have to think about yeah the extra parity cage that you put it in
+ yeah like like yeah like this thing can you update the bms and in the field you also have to
+ oh yes i can update this guy with my phone but can you update the bms in there like you
+ both likely it does both functions together or it's abstracted in some way i'm sure you can
+ anyway so your point yes we can design for that um i think it's in our best interest for this contract
+ to not have it be a block for us and it's not field it's not the field operator it's the air force
+ bought 25 000 batteries and they've only employed 300 of them and we each found something a security
+ vulnerability or something else oh yeah i mean so they have to upgrade 20 000 that are in the warehouse
+ that's that's in here in the when they place the order for 20 000 part of that is nre to make it a mass
+ manufacturable device and movement that supports ota yeah and that's about do ota wi-fi bluetooth mass
+ mass over the air update simply perfectly management that's gonna be the whole right so in the near
+ term it's saving ourselves time the the argument for routine now is saving ourselves time and being able to
+ it doesn't save much time i don't think that this would take away for this purpose right now um i could
+ develop ota in parallel i don't need any bad reason to develop ota uh it's also i mean it's also included
+ in a lot of this that says microcontrollers right yeah hence why the way that you upload the firmware is
+ turn on the bluetooth and go into pairing mode they're like for example at st they have a bluetooth
+ library that is ota where you just drop the library in and then it's now a companion board to whatever
+ be on update yeah that exists i hence why i'm not thinking it's going to be much of a issue implementing
+ this yeah all right certainly don't want to make a thing of this um all right where are we at again
+ we are on microcontroller right so yeah so why why are those yeah well i guess this is also so the data
+ logging data logging and whereas okay michael had designed with two microcontrollers do we still
+ need two microcontrollers no one was for the bms one was for the logic thing no we don't we don't need
+ that what's definitely for the bms what the hell was the other one well one one like was acting as
+ the bms the other one was for like the general pack you know control so the bms you may have a microcontroller
+ but that's it probably does yeah yeah like my microcontroller interfaces with the uh yeah i mean
+ this doesn't matter i think for this land this is like maybe too too much in the weeds for this
+ analysis actually yeah yeah i think for us it's going to be like cots bms hopefully yeah it has its own
+ and then um whatever you do to wrap over that layer yeah we have display you have my majority we have
+ something needs to display balancing well the the the cots bms will do its own balancing yeah all we're
+ doing this we need to hold on it does cell stack balancing i'm saying case pack balance oh yes we have
+ that's for case pack balancing that's physics yeah i mean that's like we put on 100 battery and 50 we
+ because the different voltages that they're going to be at we just drain them until they're at the same
+ level then connect them yeah and then they'll auto equalize themselves yeah they'll discharge at
+ the same rates yeah okay all right uh and if there's four same thing same okay make them whatever the
+ lowest one's at make them all make all of them to get to that level then you can connect them all
+ how do you feel about moving to uh mini and shrike which are quick very quick conversations to which
+ mini and shrike the other two we have to deliver no yeah uh okay yeah are we done with are we doing
+ with that uh yeah i think after we did go to mini and shrike we should maybe move back i mean i think
+ the agreements we came to is exactly what we came up with plus just the case does dc charging we're now
+ including more dongles and we have a second usb port right everything else is what we came up with
+ so mini we don't have any actual documentation on it but it's somewhat well you actually like
+ are somewhat aware it's just a less capacity version of the aries pack yep it's a butter stick so
+ i mean it's like half the weight oh half okay a big butter stick so so like why not stub like what
+ are we doing stuff is just a uh stuff just means battery pack with a usb port yeah sapphire tactical
+ universal stuff's a no i thought it said sapphire tactical universal battery no no small tactical
+ but i found that it is just it just means battery with the usb port yeah so we've got a logo on an
+ anchor and call that a date well no what our proposal is is well maybe that's a better proposal than our
+ proposal but we we want to have the exact same form factor as the aries pack and just put half the
+ capacity in it and that is the lighter and cheaper version of the aries pack
+ okay i uh okay yeah i what what is the need here for a mini or well strike part of our contract
+ what what's what's the language say because because is this ultra well this is this is
+ ultra and mini form factor so yeah aries mini is in fantasy land in contract modification land
+ same thing uh it used to be the bb 2590 uh pouch variation okay but it's getting remapped over to
+ whatever aries mini is so it means like elijah and the previous team agreed that instead of the bb 2
+ 290 and the stub we would deliver them the mini and the shrike it's nowhere in our drive it is uh
+ nowhere in the contract so the mini we have some like you worked on it a little bit on the cdr yeah
+ just from uh energy side yeah so it's just a less capacity battery yep
+ so instead of lugging around a you know 25 pound thing you're lugging around a
+ 13 14 pound thing same all the same components less cell stack that's what we want to give them
+ maybe the same components ideally the same components from from an easy perspective yeah we want to give
+ them the same exact form factor just with less it's going to be less weight less cost because it has
+ less batteries in it
+ um click over to the main tab real quick it doesn't say much
+ you added this picture for a stub yeah this is like what i see when i see stub too but uh when i look
+ up stub but i think maybe this is just like the current stub like the definition of stub just seems to be
+ yeah a us a battery with a usb port and also nowhere like nowhere does it say aries mini is a stub
+ aries mini is just aries mini
+ it's just a smaller battery that the government paid us to give them also what does it need to do
+ because like because like stuff those form factors are smaller batteries like yeah you should fit into
+ a standard spec if there is from from somebody that generated it says it's a military standard small
+ pack that charges via off-the-shelf usb usb chargers that's the only thing chargeable with us usb oh does it
+ output usb as well um did not but nowhere does it say that there is many i understand but just just
+ talking about the stuff thing does it charge too oh claude saying that you put something in the slack
+ on april 6th uh uh saying that's uh oh just uh getting some preliminary stats on what this thing
+ might be able to do but it didn't come from a contract statement so we just have no idea about this we
+ know we kind of know what aries we kind of know from the cdr i did a cell stack analysis of a 50
+ energy capacity version 15 50 50 50 so instead of what 1500 watt hours 750 watt hours 42 cells yes
+ and a smaller form factor just smaller form factor whoa but that's the thing is the thing about is this
+ kind of cost us twice as much like not quite but no unless if we shove the same if we shove it in the
+ same exact four factor with just less cells it is a very easy thing to check off to make one of them
+ yeah yeah yeah that's imagine that we had to get machine shop to set up factory line set up
+ we're not we're delivering them i know but but but it costs us twice as much like the shell twice as
+ much to get all the machining set up the electronics maybe are reusable but uh but then the cell stack
+ definitely not so different production line for that twice as much yeah i mean i don't think i don't
+ think the areas meaning is going to be a product that we're like actually manufacturing other than
+ deliver the contract but but yeah that is do we get mini and strike 383 certified yeah that's what we
+ talked about having four lines in the contract yes okay so strike we have no idea what that is and we
+ need john to talk to me during which he offered to do however how those factor in is these are two other
+ things that we need to develop at the same time in four months uh but really it's like
+ three we're assuming no certifications it's really like two months three months because we have some
+ like deliveries of the documentation package we've got 30 or 60 days before and you know we go do
+ testing and all that too so that's like why we consider to deliver the contract giving them something that
+ is worse than uh you know an optimal product yeah okay but so case impact we're betting on minion strike
+ presumably not like we're in cutting corners with those two potentially i mean the way john said is like
+ what i read from john's conversation yesterday is he'd rather have us give a really shitty case and pack
+ and also give them a mini and a strike to deliver on the contract then cut mini and strike and maybe we
+ can we like we can push back on that but like he wants us to just deliver what the contract says how
+ many does it have requirements of the number of units or yeah uh just a prototype of each i guess
+ a prototype but we have to test all of our prototypes so okay so the area space five down there is multiple
+ areas cases and packs but mini and strike are just prototypes great okay onesie twosie yeah we still
+ got to design it and build it but yeah yeah okay but that's yeah and they got why why do we get rid of
+ stuff and why do we get rid of the pouches or stuff oh it's probably because the uh
+ uh no sapphire material just doesn't work oh the whole the whole point yeah those are like
+ i was making a bb2 590 with cot cells is just buying a product and re-handing it back to them rather than
+ then yeah it's really to put in the all these things are to put in the sapphire electrolyte yeah it's like oh
+ my radio battery just got shot and it's not thermal runaway in my backpack or uh that's the stub is it
+ gets shot and it's not thermal running away again my backpack or the 6t my vehicle gets shot so yeah
+ so these are prototype these are form factor prototypes yep and we assume after the contract we'll have ultra
+ so it's cold weather deployment it's now a cold weather deployment scenario potentially with some
+ different form factors more stuff for them to buy theoretically yeah okay so i mean arguably straight
+ prototypes what does that mean it might even just be a bench stuff though too yeah it might just be weight
+ like they want to know again form factor that prototype i would argue that those two are
+ really just they want they want a realistic weight and i think i think we could you know i think what
+ we could do for not strike but for aries mini it could just be like hey here's the scaled down weighting
+ version of this thing and this is a smaller form factor what do you think but it's a non-functional
+ unit function wise we could tell them hey it'll do everything that this other guy can do yeah yeah
+ but we just want you to feel it yeah like is the size even cool or not right yeah
+ i mean i think that's a solid idea unless strike just isn't a battery right there's a possibility
+ that straight isn't a battery someone did talk about like having a dongle that attaches to
+ an aries pack i'm like could that be strike yes yeah like an ac inverter thing boom and it's like i can
+ i don't know i don't have a usbc power laptop or i'm powering the picogrid helios but i don't have a
+ case with me and i don't want to bring the case i just plug it into my aries uh pack and then i'm good
+ to go yeah yeah so are we good to zoom out and talk about what our outcomes are in terms of i think our
+ outcomes are we can't do the un38 or napc certification for anything other than the ultra cells
+ and we have we need to ask john to ask nader what strike is and then other than that if we like
+ work hard we could maybe get the things we talked about out in four months with a non-functional mini or
+ just a smaller cell stack mini so the times i agree with you the time side though like the four months
+ is that a non-negotiable or they said they said it is negotiable but
+ i think we should we should if it's a negotiable thing then like that transforms un38.3
+ into something that's possible the napc i don't think that's possible no it's not
+ um the way i saw john his opinion yesterday was he'd rather have a sugar battery than extend the timeline
+ time yeah that's what's going on because probably to him it's like cuts into your runway yeah yeah so
+ that's what that's what i think he would prefer but we could present so i mean i i i don't i would
+ propose that you just break this down like tell me what the long pole of the tent is from from the
+ development cycle rather than talk about the four the four months is like i understand it's a data point
+ ability we can't really talk about it in isolation yeah i gotta find out exactly how
+ much before um our design package is due but let's say our design package is 60 days i mean i could i
+ could find it pretty quickly it's 8 8 10. uh developmental design packages the draft delivered 60 days prior so we have
+ two months to find like come up with pretty formal bombs do our design test our design and come up with pretty
+ formal bombs to deliver with them um meanwhile if i order that case there it'll probably take two months
+ to come in like with custom cuts like is that reasonable i think maybe maybe a model with some expediting
+ i was thinking we just cut it ourselves yeah so that's an alternative i think there's some components
+ that alone are going to be four week lead time for like custom bat like laser press break just in
+ general like i guess all of it so on the mechanical side uh i could probably get things like rush made
+ like to make this work one time they're going to be pretty expensive in like three weeks right so that's
+ like one month of that so we have one month to lock in the design and then from like an electrical
+ perspective say we need a bi-directional somewhat specialized ac inverter that we don't have like
+ that's probably three weeks to buy too right so so i just kind of like
+ yeah our iteration cycles are pretty short we got a lot of uh yeah i mean i i think the good news is like
+ we can map something out in asana that like links up dependencies plugs in
+ i agree we can be super efficient with our lead times and stuff like that but just like do we need
+ to buy like let's say we like oh the case is definitely this case do we need to order
+ five cases or six cases whatever it is for the contract now like well the problem is it's really
+ hard to order the case now without knowing what's going inside it's the customization of the case and
+ stuff but like if it's that shape case you know you can just order from pelican like uline might stock that
+ yeah they will you could get that in three days um it's really the customizations i think but we make
+ our own cutouts in it um you just run into like might look shitty and it's probably not going to be
+ more proof oh you haven't done the router technique how many units have i guess what our unit counts again
+ uh one case four packs that's what we for delivery to captain shop
+ so okay so there's another analysis we have to do here how many cases do we really need
+ to get them oh like a demo case the case itself uh one's fine like the case is only for final packaging
+ i'm more worried about the components on the inside right like we buy an inverter it doesn't work we need
+ to buy a different one but i'm saying we need three cases okay i'm saying we're sending one to him
+ we need one unit here that we can recreate a scenario it's like a tree fell in the side cracked and like we
+ can we need a digital twin a real twin uh and then we need one more case because just to take on the road
+ a demo to all captain shop drinking buddies that he said this would go awesome so that's three that's
+ minimum that's minimum yeah yeah well why i mean i watch i don't and not even necessarily that they're
+ all fully functional right like the show the show mode well hold on there's a there's an implicit or
+ if we if we give one to captain shaw to show all his buddies that's what the idea like they want
+ no no no we're showing drop at trading all these events yeah oh wait wait i'm just like not super
+ confident that the one we delivered for the contract is one that we're going to want to be selling wait so
+ again getting back this is a the so the contract this is to sell them this is to sell them like like
+ like the the contract also true like this is still not optimized for for mass manufacturers but i'm
+ just saying we need we're he takes one we need three yeah sure because we have to have one here like
+ a lot of these questions were like well what does case one look like is like we don't want to be dealing
+ with this problem yes a year from now and being like well the one case we built it's in the field
+ and then we made modifications the night before we shipped it and now nobody knows what it is so
+ like we need we need to be building at least two and i would argue one has to stay here and then one
+ is for our bd team to be taking on the road and you just says hey this is i mean again for follow-on
+ contracts also the spec for manufacturing partners to be like hey we need to make this production ready and
+ you have to make 100 000 of them uh we need the samples yeah i also think uh maybe just to highlight
+ how strict our timeline is is like that example of like modifying something today before we ship it
+ we can't do that we have to build exactly what we gave them a design package for 60 days before
+ i feel like there's probably negotiation not not in an actual government contract maybe in this like
+ yeah it depends on the relationship that's built
+ well when you see my kid what what do you what's your scenario in actual government contracting if i
+ um i give them the tdp right so we have to write an acceptance test that they have to
+ accept to say that yes this unit is is what it's supposed to be and like if one of those screws is
+ a different part number than the one we put in our design package they can fail the acceptance test and
+ say like no this doesn't do that why would they do that because it's not it doesn't match the design
+ package that's only if they hate you yeah yeah i mean that didn't act like that's like they're just
+ scrutinizing stuff that this is it's just one of these yeah i that's just how they're in contracting
+ i understand but this is a year the aerospace domain is demanding in different ways than this
+ this these boxes sure i mean i don't want to say this directly but like no one's life is in risk when
+ these boxes have the wrong screw right like if the airframe falls apart because the screw doesn't have
+ structural stability that's a different story
+ yeah it does so just depends on like what the contract i i i understand i think um and again like
+ we wouldn't you know uh well yeah how much time do we have up until the ship date to be making mods and
+ like are they external mods or internal mods like the acceptance tests are not going to be like hey
+ this is how pretty it's going to be inside right um no the acceptance test is generally functional
+ although like part of it is also any part of it doesn't match your font that can go but who defines the
+ acceptance test we do and then they approve it but that's just like generally yeah so we go
+ well right and then okay fair enough so the acceptance test constraint is like is that an mvp acceptance
+ has kind of like a minimal like make sure it can do x y z versus x y z and three other things like
+ yeah we can get to us maybe
+ there's friends opinion let let me ask i have one more question before
+ okay okay i think the the the guideline here which is like any one of us could have to present this to
+ some very senior official and not get laughed out of the room right like this thing's gotta we have to
+ make we have to choose some reasonable defaults make this something that we would if we could afford this
+ and put one in the garage like you might want to play in the garage to have for home power or whatever
+ snow camping right like uh like i think that's totally fair and reasonable um the last thing i will add
+ is i would say in terms of the possible range of things that we add here it would be fantastic if we collectively
+ had in our heads what we think it would be for the end user
+ so captain shaw is like hey dude there's a crate go unpack that crate there's four packs
+ and a case in there uh it does some kind of battery thing go plug it in see what it does see how it
+ works for you also like with no instruction can't first use it respectively yeah i mean so i think
+ like my mental model and justin's are different right justin's like they're going to go like read
+ our instructions and i'm also they're not going to read i'm kind of like yeah they're just going to
+ throw it out there and see what happens now it's the reality somewhere in the middle ultimately i think
+ but but that guy whose job it is he's got a responsibility to do a report back to shaw back to us like
+ ultimately right is there a moment with this product experience where he's going to be like oh that's
+ i think it's a hot salt ability no i think it's they go through whatever environmental conditions
+ that they're in that the goal zero can't do and they're like damn this just works that's it
+ versus like the goal zero it's out in the rain you can't do that it's pointless okay but this thing
+ it's getting dumped on and he's like well yeah like i guess we could keep operating yeah i i can
+ imagine that they're like oh shit we let you down in the snow and stormed over they go get it like
+ oh it's still working yeah it's really just through reliability and uh ease of use i think that's
+ really where it is it's okay it just freaking works okay yeah i think that's what are the other thoughts
+ i mean i i think yes yes like the feature gaps for sure right like if there's a battery that actually
+ survives a negative 60 cold spell oh yeah it's like holy crap like literally so we can't do it with
+ this we can do it with that that's that's an easy one so that's a good one about feature-wise though in
+ terms of uh the hot swap is the only thing i can think i think yeah i think the hot swap is a really
+ like just the the like the hot swapping but in terms of like kind of like infinite power or whatever
+ but also just the ability to have a you know power station and then a battery you can take with you
+ like all in one is i i think another moment is gonna be oh man this thing's running low on power oh joe
+ just showed up or whatever the air force probably uses first name joe just showed up joey give me
+ your battery pull one out slap it in uninterrupted still going they're going to be like well that was
+ easy you're telling me like joe normally drags in another yeti so we have to swap this thing out and
+ we have to like turn stuff off to swap over to the other one we have to replug all this in that we just
+ you know we had set up before like unplugging a bunch of outlets really kind of blows i know it's
+ kind of seems a lazy but yeah but still it's time the on a farther zoom out like let's say in the
+ it's like a vision product that we all want it to be it's connected to eos got bluetooth over there
+ update like you know say like oh crap all of our batteries depleted but because of eos it's already
+ for that like who's ever trying to trust the logistics already knew and they have a set of batteries
+ already on the way they wake up in the morning and they say oh crap that's exactly what we needed
+ that would be huge for them another like i don't know if us is slated to do this but something that
+ ate me in mission planning like oh hey historically i use this much energy in my missions these are the
+ peak loads that i see just telling me like hey man you need to make sure 10 batteries are with you on
+ your first go and then you if you want to keep operating keep sending three batteries every day or
+ you know every week or whatever they were doing power planning yeah down to the down to the
+ highly detailed yeah exactly because it's like i have to carry this weight i want to make sure
+ that i have enough power or energy to to do the mission so we we kind of lost over it but data
+ logging on the microcontroller like that's fine i can do that we talked we talked about only logging
+ yeah only logging balls uh you know the other options of things is like power throughput and other things
+ things are more granular soh but uh not in the product and if we really want to collect more data we could
+ just piggyback a can based data logger and what happened all the can stuff it would still live there
+ so that where is the where what can bms yeah bms and my my controller okay yep well other case yeah
+ so no can connectors though now yes yes it's through the the data cable the data custom cabling okay can
+ over whatever that data whatever it is yeah okay so logging on um yeah like mission profile of battery
+ which could be interesting so i use i take a case out of mission a pack i take a pack out of the mission
+ i bring it back i plug it in it walk it's logged all of this you know once a minute power consumption
+ or something once every second they log like again like there's a model here where you bring it back
+ and plug it in the case is going to upload it into the network yeah basically and then like clear it
+ reset it actually it should be a circular buffer yes yes but it wouldn't be very helpful for like
+ predictive mission planning yeah on the af one more thing the butter stick what's the coolest feature
+ of the butter stick the retractable usc cable usbc cables that they're on board i want to i want to
+ throw that out there into the into the the cops retractable usbc cables it's a six dollar cart
+ retractable i've been buying a shield load they all break eventually that's that's fine it doesn't
+ matter to the guy who's doing the report for captain john he's like i don't think this thing's going to
+ last very long but i gotta tell you i i hate to be the bad guy here another downside is uh can't
+ can't really make that waterproof yeah that's true so that takes gets rid of that unless it lived inside
+ the case it could live inside the case yeah that's fine but it can't be on the back yeah unless you
+ don't care about it yeah okay can we put a can we put a little actually inside the case i take it back
+ you could drop your phone into the tub i've done it and there's a water protection sensor that's part of
+ usbc so it's like you actually could do that no i'm talking about the hole where the cable comes out
+ that that's not a waterproof hole yeah oh yeah i see what you mean but you could we could put it
+ in regard to me the shit out we could put it inside the case we develop our own water we might have a
+ lot we might have a lot of room like the notion that you tap the case open and like four cables are just
+ like there and like i can't it's like a stupid thing it would like it's one of these little things that like
+ like it could cost us like 30 bucks to put this into the pack and it's just like you know creates a
+ moment of joy for somebody once we get this pack made by all means i'm going to be opening it with
+ that pack just like a retractable cable set that has like max safety like stuff and it just like
+ sticks onto the side i was thinking about the max cables are always here right yeah anyway so just think
+ about it there could be my point being there could be some dumb little thing that we can add
+ late in the game or before the 60 day window yeah so what what do we do next we tell john to ask
+ nadir about minion strike strike and then not many no i mean we do yeah we're going to cut the pack in
+ half okay we tell we tell brent slash john we can't do either of those certifications on the uh the case pack
+ mini strike because of this you know can we take that out uh and then we try our best to come up to
+ then we start development asap of case pack mini and try to do iterative approach so at all times we have
+ a product and then like we're adding in features as we go to hopefully get to the product we described
+ yeah and i gotta map out some things in terms of when things are due and yeah so i see and i i
+ would say i think the iterative i don't know how much iterative hardware design was
+ being conducted before or a few of references to previous companies that kind of took that approach
+ version didn't take that approach but i like i feel like this should be super iterative like oh yeah
+ we should have a fugly case and a fugly functional pack as soon as humanly possible and uh yeah so
+ usually it's through like a hill or hittle hardware in the loop setup and it's it's a bent top
+ bench but like it was i don't think the case needs to be like part of a bench too that iterative
+ it's like oh yeah i think i think we're iterating on the bench yeah yeah yeah i feel like uh between
+ uh me and danny we could get like a bunch of wires with cells and a microcontroller speaking cam
+ next few weeks like a few weeks yeah like yeah next couple weeks yeah 100 in fact i can make it so
+ it's extra ugly if you really want to get in rails yeah you don't think we need a bench top of the
+ case i mean you don't need to iterate on the case i think the case is the case the case
+ this purpose is to enclose everything that we decide goes on the inside so we figure out the case is
+ four weeks lead time and then like four weeks before the end i think the iteration of the case is probably just
+ like it's got it's got a microcontroller it has software it's got a screen it's got a user interface
+ i'm not saying i'm not saying the internals of the case i'm seeing saying the enclosure the case itself
+ okay like i don't think that needs to be part of the iteration oh i see okay i think the case like
+ we're not going to electronics on the inside definitely oh yeah like like we're not going to be like
+ like oh this port's right here we're going to move to the other side we're not going to like do that kind
+ of iteration i think i can do that virtually yeah yeah but i think having like printing out of um
+ that virtual hmi layout and having it and playing with it i think that'll yeah for sure inform us a
+ lot on like how the user interaction is like for sure but all that kicks off as soon as we
+ yeah i'm just talking about now well i think i think we do kick it off now but we also need like to
+ contract stuff to be bucket just assume it's going to happen yeah okay i mean this is another good
+ question i mean i don't think you guys are blocked by anything at this point no we got cells we got
+ bms's over there i mean and i would i would say you know whatever portion of this we can get crossed
+ off the list because it's done like if it's the external the external form factor of the case and like
+ we've made all the final decisions about where the cutouts are going to go and like which like let's get
+ that if that's easy and like but great let's get that done and then we can order three of them right
+ because we need three of them so yep that lead time risk then goes away at that point so um okay all
+ right well this is good um are you talking to john tomorrow or should i talk to john what's the next
+ step and i think i was thinking you know like all this cc but we can i was gonna say i mean i feel like
+ now that we got this great picture we can all the three of us convene if you could relate to john
+ what we know now that would take a load off justin and then we can actually continue moving forward
+ okay okay so i'll i can just send email so we need do we need anything on mini really
+ we just need info we're we're making a half size we're making a we're making a we're making we're not
+ making a half size we're taking the same pack and we're putting half the size is going to stay the
+ same and that cuts a lot of design work off of us it does it does the same exact back there's just less
+ cells and and it's it's cheaper and it's lighter is the cell to them but i mean we could we could make
+ get half as big i mean i think the implementation is we just cut the back in half and duct tape and
+ duct tape the bottom oh hot glue oh that's classy
+ hey some of the hot glues are really good i was just gonna yeah we could do that uh i i mean i'm i'm
+ just assuming because it's called them it's called the mini yeah but um
+ can it go along with non-functional just be like this is representing the weight yeah yeah oh yeah
+ yeah yeah yeah sure that's yeah yeah crazy but yeah just put like lead in there
+ there won't be any cells in it so yeah so we need but those part of that's you know again a prototype
+ we need three we need three so there is that uh design firm that designed and made us this and
+ designed just made us the pack yeah yeah they can do a half scene if we wanted to we could tell them
+ right now to make us two more of those and then make us a pack that's happens i think they might have
+ like some sort of aries pack design i swear they no they made the aries pack yeah i thought they
+ well wait what do you mean the aries pack that goes in that case they designed it and they but you're
+ talking the hall empty thing yeah someone put a contactor in one of the designs someone was working
+ on it maybe it's keck i don't know but it'd be cool if like they could design the pack
+ from like actually based on our requirements yeah do the actual engineering maybe we just make a case
+ i'm all for it i think uh yeah do you think like typically when you work with actual design firms like
+ do you think they would listen to a one month turnaround on battery pack design or a two month
+ turnaround on battery pack design uh if i was them i would be like i don't know guys yeah but if they
+ already had work that they did maybe like what if their work was almost there
+ what would you think that's not enough time you think to do everything i don't think or for for an
+ external firm yeah like usually yeah design or design and deliver uh i would do both but uh like i think
+ maybe in two months they could they would sign up to design a pack for us maybe right i two months
+ sounds really tight yeah it sounds really really tight to just for design or design and design and
+ deliver that's what i would want them to do yeah that's what i would want them to do too but we only need
+ the design locked up in two months but no because we need to do testing and so we need to design and
+ test all right so we got to do this gantt charts great it's going to be what we have to do we got
+ to do the big project plan with all the dependencies and start starts back now we're a lot closer now
+ okay yeah all right uh you guys are pretty for the sleep over here yeah right yeah
+ We can do it, I believe.
+ Danny said he's cooking dogs.
+ All right, I got to leave.
+ It's good for you now.

@@ -1,0 +1,774 @@
+ oh she's down okay requirements structure uh there's going to be a meeting about the aries
+ case v2 requirements what it's actually going to look like what we need what we don't need
+ uh purpose anchor all requirements and design decisions to customer validated user stories
+ structures user story will drive requirements requirements will drive design design decisions
+ this you shared with us this notion uh this is obsidian is there a shared obsidian no i just have it
+ myself i can actually just put this straight into like some more share yeah you won't put it in a
+ google doc you disgust me how about a notion i think david says everything should be in google docs now
+ disgust me yeah we're a google docs family
+ like this docs you know what i'm going to do drive because then i can actually make it where i want it
+ to be why maybe you can put it you know what we can put it in dot drive and then link that to linear
+ no way
+ sapphire products wait where's the eos defense and then areas is in there no no it's in
+ engineering sapphire technology group engineering
+ wait why can't i see this is the sapphire technology group oh got it engineering
+ i found a really enlightening i'm excited to share with you guys
+ three programs every ecosystem sorry i could go off did you have something justin
+ um yeah i can bring it up now we don't have to dive through it so i was looking through the last
+ contract we delivered to the government or the last test report okay so part of this is a monthly
+ test report and it talks about what they did and what's next and a lot of it died
+ into case requirements like it says key design updates implemented in this appear period include
+ externally accessible control architecture and all it's like everything on the case you can use
+ from the outside with the liz code or with the lid closed i was like the what i was talking about
+ uh it's the last report we delivered january 2026 it also has
+ stuff on where they're at like what we've delivered what we still have to
+ oh that's amazing damn today's fun i'm gonna read through everything uh but yeah i will just
+ put inputs in this requirement meeting from this when when we get to there i know that google drive
+ has a lot of good stuff but man i like get somewhere and i can never find things ever again
+ yeah it's not like organized and uh it's like it is but i just i don't know yeah yeah it's kind of
+ organized it's just uh i just don't i still can't find things even though it's organized yeah
+ too organized i'm not sure like what order was is the thing that you have it's so buried it's in uh
+ ready if you want to go on this journey go in sapphire technology group go government okay and then go
+ awarding contracts uh that one and then go in contract documents and then go in deliverable
+ documents okay phase two monthly status because i did everything that you just said but then i just
+ forget yeah yeah yeah okay so i think you're on oh you are in january okay perfect um yeah it's a it's an
+ interesting read and it says exactly what they did last and what their plans are next and we could just
+ go off of that or we can say we've pivoted some of our decisions but why don't we go over that and
+ see is that easy to do or not easy to do tell me that file that one more time i'll send it to you
+ no no no i want justin to tell me government government awarded contracts
+ uh aries one uh third one government documents up first one no this is contract documents well that's
+ what i meant oh sorry uh deliverable documents holy shit phase two how did you find this and then
+ january 2026 and this is the latest dated one are you still on that video call no uh we should
+ somebody probably still be on it in case someone's yeah i can i can redo it okay i don't want you know
+ someone to join and be like i'm like where were you like you were on the call so one of these battery
+ packs works that's another funny thing is i think it's all fun i think it's um this is what they
+ implemented and they implemented the requirements concept of it when did you read that it works oh
+ it doesn't because i see battery data oh i think that oh that's the cell testing yeah that's cell
+ testing that's ego stuff oh gotcha gotcha this is all season stuff
+ all those graphs yeah
+ got it got it okay this is yeah super good find i think that's relevant to us is 23c
+ yeah
+ i think it's pretty much yeah two two three uh and on this relevant but mostly yeah the two three right
+ there so it just says yeah i mean you want to just quick hit this stuff talk about whether or not we
+ want to do it sure so externally accessible control architecture it all reflects exactly what the case
+ looks up looks like out there so they want all the switches and they want a screen okay on the outside
+ okay um i feel like that is reasonable yes very reasonable i feel like that's a mechanically it makes
+ the waterproofing a little bit harder i think that's a mechanical kind of like question that what she's
+ saying is that sounds like a u problem yeah yeah yeah it sounds like a u problem so if you think it's
+ good then yeah i think it's good i'm fine with doing that and i think on the rn it'll be like just like
+ electrical pass-throughs yeah no we can do that yeah so battery what is this third book dedicated hard
+ battery disconnect capability incorporated what page are you on does that mean page seven maybe oh okay
+ maybe it's like yeah if we're gonna go like we can take the battery out
+ like if we open the back panel and disconnect something we could take the battery out
+ from the outside oh that was just my guess okay what do you think dedicated hard battery disconnect
+ capability incorporate i mean there's definitely a typo
+ um i think maybe it means there's a switch that just cuts power from the battery
+ but oh like cutting oh we only use ac power no no like like it just like like i i saw a battery
+ disconnect switches over there like it's just literally a turn and the batteries internally get
+ disconnected yeah so okay yeah this is what it looks like right wait oh come on that's ridiculous
+ i'm ready toss me the old one oh that was this is synergy
+ backpack case aggregator right so there's just a switch here that cuts that right you flip this switch and
+ and it and it and it yeah okay that's a circuit right there so it's probably a contact
+ it's a good question i read it as
+ but i think there's just um like this goes to
+ the rest of the ship and this is just a switch that is open to close okay yeah yeah i think we're saying
+ a big thing yeah got it um i think it's a very easy thing to do yeah yeah i think they've already done
+ it is it valuable well i don't think there's any wires in there no no i mean like they've already
+ specced it out like they have components already there for them well they have the switches probably a
+ safety same from a safety standpoint yes even testing i would say like you know if it turns
+ yeah yeah i guess it cuts off the load but like we want to make sure that we're the load is
+ complete we're never going to turn on for real that's why you would do that switch
+ although can't we just like turn it off i mean like is that separate than a power than a power
+ button for the case separate yes that's more of a power enable because of power like it's like when
+ you have your pc and then it has that rocker's leg and then it also has like yep exactly the one
+ that everyone else usually uses yes like you use you know people usually use the button because they
+ want to like because the button's gonna be software exactly it's software but then the rocker switch is
+ like we know for sure it's cut okay all right cool so i think it it kind of acts with the rocker switch
+ of the system works for me does someone want to have the google docs open while i read through this
+ just so like quickly just note that in there like what i guess give that one to mario google docs
+ can you just edit edit this no i'll give i i feel like we should or give me the sheet yeah the
+ requirement sheet okay i'll do the sheet okay cool so the things the three things we just talked about
+ is uh like case much must have uh accessible control architecture on the outside so everything can be
+ controlled when the case is closed sorry oh this is the this is the google sheet the de-scoping areas
+ yeah yeah the you know yeah the requirements excel sheet the the oh yeah aries case v2 requirements
+ which which is what we'll probably go through after yeah yeah well we still haven't done the user story
+ actually so the other thing is both of them at the same time switches must be locking and ruggedized
+ locking locking uh it prevents inadvertent actuation and transportation or field handling
+ so there's gonna be a lot if you see the switches out there you'll see but basically you have to
+ pull it and then switch it rather than like so just like vibration can't switches switches have
+ a locking mechanism love it uh and then dedicated hard battery disconnect switch okay
+ uh hi there sorry i've had my audio um this is a pretty technical discussion if you if you'd like to be
+ part of it you're welcome to but if you have other things you certainly don't have to be
+ also upstairs okay yeah i got a few minutes i got another call at 3 45 so i've got a few minutes if
+ there's anything that you can grab me for uh okay feel free to yeah whatever you want um
+ okay so that was three bullets you can do now that
+ uh wait did he left right i don't know aren't you going to call yeah i gotta pop it out i just gotta
+ see if i need to share my screen
+ i feel like that third bullet you talked about dedicated hard battery disconnect capability incorporate
+ the next major bullet point talks more about that what the switches should do there's a main system
+ well that's the software controlled one right that we talked like we talked about on a computer has a
+ software right i think you're right so the first one is like that software one that's it
+ although when they say switch you know physical switch but then i thought the
+ i see so they want to like tap the screen or anything uh to turn on yeah i think there should be
+ i guess they could yeah i guess it doesn't make sense to do physically
+ right oh that was actually one thing that was in your
+ case v1 feedback is they don't want to have to do screen controls they want everything to be
+ buttons and switches yeah so let me yeah i can share it
+ i think the requirement we take from this first bullet here too is like there should also just
+ be like a power on power off switch okay like that's like software that enables software
+ um i guess yeah it's just a different function like it's turning on the case electronics rather than
+ cutting off battery yeah the way you described it was was perfect okay cool analogy okay then the second
+ one is what we kind of talked about which is like the rocker the computer rocker i think that i think
+ that's the same right actually is that different because this is ac output yeah the way that'd be like
+ that nema the way it's written here is different right like that's a switch that's just on the ac output
+ yeah so like but is there any is there any use for that like if i just cut the switch here
+ oh this is a video individual yeah yeah individual per port they won't for every demo port they might
+ even argue every year even the usb i think it should be i think we should consider a
+ i mean this is a debate but i think there's a ac port module and i think there's one switch to turn
+ yes for the entire i think so too that's usually how it's done can you explain the difference between
+ what they wrote and what you just said it's the same thing just defining further like if it's per port so
+ like oh we might have like four oh oh okay okay i think it's i think it should be all ac one switch
+ for all ac okay what do we think yes one switch for all ac i think is the way to go i feel like we can
+ do that and if they have problems we'll address that in v3 give us a phase three exactly well
+ yeah right because i think we want to decrease and as long as we don't say dilly squad about this
+ during the meetings we can say it wasn't in the contract well it's not in the contract none of it's
+ in the contract but part of these uh we'll have monthly meetings where there are like working
+ meetings where we can ask like right we're gonna we're gonna do xyz if you're okay with that
+ yeah we can we can strategize for that yeah okay cool uh all right communication kill switch
+ all radio that was because of that's like for eo yeah yeah that's like sudden people don't
+ jam their yeah i mean this doesn't have we haven't yeah we have not defined any
+ i would i would say this should not be one yet yeah i i think it should not be one because we don't
+ have radio outputs the history i think was they wanted to put in bluetooth so if there was bluetooth
+ capabilities to be able to get that off yeah to get data off to like somebody's phone but since
+ if we kill bluetooth capabilities in the entire project then we don't need communications kill switch
+ yes yeah i have i've mixed feelings on this one tell me cheers say my loud so i don't know about bluetooth
+ but in theory if we're still as a company trying to develop the product of like eos for like e3 fleet
+ management it's a great and it's not hard to put in then it is a great uh selling point of why they
+ should buy eos also yeah i definitely agree i think that we can design for it in terms of like you know
+ put the capabilities in our internal docs saying that yeah we'll shoot for it but at the after we
+ have everything else fulfilled okay i'm good with that that too so it's it's not going to be where we're
+ going to our plan is no radio frequency and if we finish our all of our work yeah yeah three weeks early
+ yeah yeah like that yeah let's just build like a wooden shack right now and then we can paint it
+ after take that throw it in the back of our mind i like it blackout mode switch to suppress all visual
+ indicators uh that's i think that feeds into the third major bullet point with talking about rgb indicators
+ five position led gauge okay okay so so yes i think there should be a blackout mode for the case
+ yes absolutely absolutely absolutely it probably shouldn't be that hard no yeah
+ that'll be a firmware part for me that i just probably not it'll be fun no i will say
+ exactly i i think as long as there's like a switch they could be like also all leds off then i can just
+ make a global variable that it reads from yeah yeah it should be easy so do you want to add that to me
+ yeah yeah so just switch for blackout mode uh external indicators and displays uh e-ink external
+ display selected to eliminate active light and that would the display would there be a dis
+ there would have to be a display on the outside and the inside
+ okay okay wait i have a question that's their vision right now i'm finding yeah it's fine i have a
+ question yeah so we're talking about putting these switches on the outside of the case so we can use
+ it when it's closed but if somebody wants to use it when it's open do they have to like go to the back
+ of the case and be like there's also going to be duplicate set of switches and screens on the bottom
+ you know over here and then the firmware will like or that like and them yeah i think all right we can
+ go around i think we should just do the one hmi panel on the outside of the case i think so too like
+ there there shouldn't be more than one person that needs to know what this case is doing at all times
+ i think that it we don't need to broadcast how much battery there is it's just someone can go to it
+ so so let's say this is the case it's open you're like sure right bring that case up here would that
+ be helpful for this meeting this is a good case okay and then i want to see how much battery is left in
+ this case like this well no it's gonna be it's gonna be on the front it's on the front just that's what
+ i mean should i bring the case up because it has like i think we should use what they have as a
+ starting point should we go over there i'm gonna grab it you got it all right all right or maybe you
+ guys are talking about here and i was gonna know like okay if if this is the case now yeah it's gonna be
+ be someone right here oh yeah that's what he means okay i understand oh i guess this only yeah i see
+ you see over here oh yeah i guess it's not very human not very great for humans they'd be like
+ yeah like we could make it so that it's like it pops out just a little bit and then the faces
+ upwards a little bit yeah because like yeah it'll be and now i'm worried about ingress when do we talk
+ about popping things out oh it'll be like a front facing sealable yeah yeah also we don't worry about
+ ingress yeah okay sure maybe we should draw like on the whiteboard what we think everything's gonna
+ look like no we're good we're like after after we do all of this all right don't worry i was able to
+ get to understand the uh get to understand the uh the first part i understand oh well i'm glad we have
+ it in this so this one actually has two displays right yeah so this one has two yep you know i never
+ actually did this yeah so they don't have switches up here but they have a screen and
+ maybe that is a good thing is to have so this is a touchscreen thing that they have like
+ we're not doing touchscreen there's no need for no need we'll be how are people gonna we'll put some
+ buttons like i think this is all i think this panel is all the control they need and then i think
+ we should put a second eating display yes here spec it offered to be way smaller because that's
+ just output right it's easy to double the output of the mm-hmm display i think in terms of the scoping
+ not having this it will decrease a lot of like there's no one ui it's a big software work but then like
+ yeah i guess i'm asking i'm like what do you what are we gonna lose if we don't have this i the complexity
+ does not increase that much with uh either if it's like an rgb screen or if it's eating it's all
+ libraries where you send commands to display things and so typically it's pretty agnostic in terms of what you
+ want to display but having having a touch screen does change things a little bit i guess it makes it
+ easier for us in terms of buttons but how you know it changed like having just a display screen versus
+ having a touch screen is a somewhat somewhat significant difference yes is it yes because one is only
+ outputting lights the other is now like uh an input too where i can control okay what i'm worried about
+ is like okay let's say we don't put enough rocket switches now it's like all right now i want to
+ change uh they have something that they want to change a little bit now we can't just say we have
+ a software fix it's all hardware well that's the other part is that how much like functionality is
+ there going to be like we don't need like 100 switches also we can have menus where you can
+ switch switches yeah i mean in the same way that you're going to need menus menus can solve it with
+ or without a touch screen like yeah but oh yeah how are we going to put like a button like if you like a vpad here like up down and up right
+ how many different like states are there like that's something that has to be thought about too yeah yeah
+ no but i just mean like for everything we've gone through so far for
+ like i don't think it's something that you should really have to configure that yeah exactly i just
+ feel like it's a battery pack and you plug your shit in and you have a couple different operating
+ modes and like which is like you know i would argue we don't need a screen in there yeah great your
+ your point was good about like what if they have something else that they want to add
+ i think the answer to that is throw in like an extra switch that an extra one or two of those physical
+ switches for future development or whatever like for example um let's what okay maybe a relevant
+ question would be what kind of information do we want to display to the user hmm is it only percent
+ only percent okay then the e display is good yeah all i have to do is like like two or three numbers in
+ here yep okay let's say we want to display like 10 pieces of information oh how are we going to
+ what what we're we're putting the chairs before the course here what's up
+ bye guys um i'll see yeah i'll see you next month okay sounds good have a good trip home thank
+ you um if you need anything moving out please we'll start working on what you sent me a little bit
+ more okay okay we just met this job interesting all over i'll send you this handoff that i have
+ prior to tomorrow oh that's the compliance thing yeah and i'll send you this stuff i find too
+ i'm gonna write that down sounds good
+ okay thank you guys for everything thank you anyways we'll do uh there's like well we can say what if
+ 10 pieces of information can we even think of 10 pieces uh i get your point of yes there might be a lot
+ of different things you need to like maybe you just want to see one pack power output versus the other
+ pack power output are they going to be concerned with that is i don't think they would be
+ because i i'm using this as an opportunity to cut out scope as well yeah i like i want to cut scope
+ but i also don't want like like i do want to cut scope but i'm also saying like
+ if you said it wasn't that much harder perhaps we give ourselves the option yeah i don't think the
+ screen needs to do anything with the actual control of the pack but for display states
+ it doesn't necessarily need to be a touch screen but i do think giving it the functionality to
+ at least scroll through and click right right someone that's what i think at most i can see
+ the argument for displaying stats about it where in which we would need one button and you just go
+ through predefined stat window exactly like i don't think it doesn't have to be a touch screen but it
+ can't be like a d-pad and then a button you know a quick d-pad and then you're like yay i can interact
+ with it it doesn't have to be touched so i think i think interactive something would be good i think that's
+ our requirement is it has an ea display on the outside right and then it has
+ a display on the inside and it has a way to scroll through and select like interactive to navigate with
+ the screen on the inside okay what do you guys think about and then the design decision is too
+ limited you know i i think we need not worry about the design decision on for the purposes of this
+ meeting yeah yeah we don't have to say how i'm just saying is that only is too little yeah unless we're
+ gonna put like 50 e-inks well it could be even that like just logistically on any ink on the inside too
+ i don't really know the difference yeah it could be like i don't know what the disadvantages of any
+ ink are it seems it's just slow refresh rates and that's it and yeah uh you can even get color now
+ yeah we don't need color though like they but it's also 2025 2026 so like well i like the eating on
+ the outside no power regardless of uh of what we're displaying i would advocate for eating solely
+ because it takes no power sure sure sure yeah i mean yeah i'm just worried about yeah yeah navigating
+ okay so i don't i don't care what technology is using i think i don't i think i don't care
+ requirements spreadsheet do you want to put uh like case has e-ink display on the outside
+ so okay so let's talk about the screen i think we might i don't know if we skipped a few things
+ okay um e-ink display on the exterior we don't have to say if it's on the like where on exterior
+ we get to say there is a e-ink display on the exterior yeah and then i think another requirement
+ is case must have screen on the inside well where does this where does it say that it doesn't that's
+ that's okay just make it just make it sure nice to use oh that's okay i would i would say yes it is
+ nice but it because they didn't say it's on here yeah yeah i see wait it's on here like on the it's
+ not on here yeah yeah it's not on this one thing it might be in a uh i see yeah it might be on because
+ because it's an update yeah this is oh this is what it was implemented this is going from v1 to v2
+ oh it's where this is yeah their v1 had a touch screen display got it okay so we can we can we can
+ make the argument for this is why this is why we cut it out yeah but well to me it seems like it is
+ actually it also says right here internal interfaces include main oled display with capacitive multi-touch
+ input okay that's why that's why we're de-scoping which is like interior display interactive display
+ yep i don't care if you do touch screen do interactive display i like it yeah yeah whether
+ it's oled or even gloves you know the whole yeah exactly my main thing is just like someone with
+ a big sausage finger has got to be able to factor into this thing yeah yeah yeah yeah that's a good idea
+ um okay or even if it is text capacitive whatever we'll talk about it here so we're we're okay good
+ there right how about the leds i think we're good there oh wait is that all the displays we want one
+ outside one i think there's no need to get any more okay cool what do you mean you don't want to make
+ the whole thing you know what for the pet it's going to be one giant led like the whole thing the best
+ the best thing you've ever seen nonsense there's no i mean i've got mirrors all over it yeah right
+ five position led fuel gauge for state of charge indication i i don't i think that's unnecessary
+ first five position i guess it's so you know how much battery it's like a fast way of knowing you
+ know 20 20 20 how much percent charged the cases it's for state of charge i thought that was just for the
+ the individual packs well this is the case this is like right here you can see it right here oh right
+ here yeah this it's for a quick readout but is it is it is it any quicker than putting that like
+ the display is not only for text right like you could put like shapes on there you can put whatever
+ yeah i think it's uh i think it's i'm okay with the leds on there i'm okay i mean i think it's fine
+ that's easy very easy i think it's easy but i'm very easy let's put it on yeah uh battery disconnect
+ switch rgb led rgb indicators for power so that's this is me saying i think it's easy
+ like i'm gonna be like it is it is no no no no i have to put i know i just put extra components on my
+ board okay communication rgb indicators uh first off where subsystem rgb indicators i think it means
+ oh indicators for the subsystem is what i'm uh take so like communications is a subsystem i don't think
+ they have that they don't have it as far as i could tell it just means for like subsystem operating
+ right yeah like if can is transmitting data there's an led that's flashing to me
+ blackout so is it like wait what did that mean actually it's just saying like if if each one's
+ working right so like ac output would light up when you plug in what do you like if you switch this on
+ then a led would turn on somewhere yes uh this is kind of crazy there's an
+ led indicator for blackout mode which turns off all external leds
+ i mean i can see that being like a really really dim rgd i mean really dim red uh red led i think
+ this those things are things that live on the screen those like that's those types of indicate like i
+ detailed system debugging indicators to me those live live on the screen yeah they could i i don't think
+ we need separate rgb indicators someone needs to explain to me subsystem rgb indicator for blackout mode i
+ still don't get it yeah there shouldn't be i agree with you justin there shouldn't be maybe it would
+ be on the inside of the case and you'd be like do i come out of the name and they close the case and
+ now it's covered maybe they didn't fully think through this meaning also i wonder how much of
+ this was jai i mean there's some typos it's also the fact that they wrote all this without actually
+ like i don't think they did any of the engineering for this i think they just came up with the okay so
+ i think for the external indicator displays uh we'll we'll ask the blackout mode rgb i don't think i don't
+ think we have anything no i mean like we're not going to implement it it's not going to be part of
+ the road yeah but i i also don't think personally i don't think there's a requirement for subsystem
+ led indicators i don't think that's necessary i don't see the point so no subsystem unless someone
+ sees the point because i don't see the point and if i don't see the point i don't know the argument is like
+ it's kind of helpful for quick debugging but if they're debugging they can have the case open and
+ they can use the screen yeah i think so too all right it's like quick debugging because it's like
+ hey i turned this physical switch on why are my outlets still not working the led sends it on
+ and then like it's like an intermediate between here and the screen yeah uh so the idea with it is that
+ you have an led that shows power so once i press the power on uh there's an led here that lights
+ up that shows power right and then have probably a little text that says power over it and then
+ there's a separate led that says it has communication so as soon as this thing establishes communication
+ with the pack that led comes up there's their status lights right i don't i don't think you need
+ subsystem satellites outside of your screen that is i agree would these indicators be on the outside of
+ the case it's not specified here so it's up to us but i think i see i might see where they're going
+ i guess it says external so yeah okay i think i see where they're going with it i'm not saying we
+ should like this is what i think they're doing okay so pretend the case is closed yes and then we
+ turned it on and it's like oh i know the case is good because i see light one like two like three
+ like four i don't have to check by doing this yes here yes that's the point we can do it i don't care
+ so i guess the way that people would know the case is you know power calm ac blackout mode they would
+ just have to know by opening the case they can't know by keeping the case closed okay internal internally
+ the aries case supports advanced monitoring and configuration when the lid is open without
+ impacting closed lid operational capability the internal interface provides higher resolution
+ telemetry and protected access for setup and maintenance activities yeah uh internal interfaces
+ include main oled display which yeah we realize we're not going to do that well we agreed that
+ there's a display tbd yeah we're not going to do in specifically an oled touch display doesn't need
+ to be like that internal display yes battery disconnect switch and that's what you were describing up there
+ yeah but we have that on the outside of the case right uh or i guess we we have we haven't
+ probably because the case can be used open and closed yeah but i just think like you should just use the
+ switch on the outside like i don't think that means an inside switch for that yeah i don't know why
+ well maybe it's a ui thing or like a ux thing yeah just like um yeah i'm okay on the outside yeah i
+ think that's great so i guess basically just one right yeah net warrior connector yes absolutely yeah usbc
+ power delivery ports i guess it just says ports 240 watts um yeah we're aligned there and we'll let me go
+ yeah and there's four ports on this case i know because i can't be see the usbc yeah okay there are
+ four um yeah and you like having i think four is solid honestly okay let's count the four so net warrior on
+ inside so they have two external net warrior one internal oh there's two wait hold on those are all
+ net warrior ports okay i'm gonna get a okay so the solar like this case is really big right yep is
+ is it this big because the solar how big is the solar inverter the solar inverter is about
+ so it's not that big it's not that big so the part of the from the uh eg4 or whatever that that whole
+ things they have was um it's not not that big most of the power electronics did not then go towards
+ the pure sine wave inverter and be able to have high output i think it outputs like five kilowatts so
+ to me this case that we're looking at right now is way bigger than it needs to be yes yeah so
+ i have no idea what i'll take from this vehicle here
+ what do you what do you think there's nothing in there as far as i know no no what what's supposed
+ to take up oh oh yeah we like what was supposed to take up all that well it's just the ac inverter
+ right yeah the ac inverter and obviously the charge electronics controlling oh the start oh like all
+ the like power step down and is that what the charge electronics is yeah so being able to get from 120
+ well ac to be able to charge the batteries
+ and that's going to be what it's just like step down on converters and the ac and also the there
+ needs to be a contactor in there to cut power from the batteries uh or from the ac
+ inverter so that when you plug in shore power you can't have shore power and ac inverter on at the same time
+ so just like some safety yeah but like would you still agree that this case is way bigger than
+ it needs to be or do you think it's about right it's just about right i kind of feel like it's about
+ right oh cool actually you know what i i can there's more specific here or nuance answer here
+ it is as big as i would want it to be for for a prototype so i could work on it easier so that i can
+ be super safe yeah i also feel like you need to account for the cabling that's going to go on here
+ too like it's not just like you gotta like those cables and you go somewhere yes yeah the uh could this
+ be optimized absolutely but it's not worth optimizing yet yeah i think this is a fine case to keep
+ thinking about like just think we're going to have this though what is crazy to me is god imagine having
+ to take out all of these screws every single time i want another thing i mean crazy well that's for
+ waterproof is it oh i hate all of it probably yeah if if if it was waterproof with the lid open which
+ then you need that many screws uh equally compress the gasket i hate compressing baskets
+ we're talking about the amount of ports oh okay let's talk about them this is what i just copied
+ what was written on here although i didn't yeah i didn't i didn't separate it from in and out i just
+ wanted to talk about i mean i when i think and i think it's like from inside yeah that means like
+ input means like that's what we charge yeah i but i was like i don't i don't want to get confused
+ so i want to question i want to ask is what are we going to do which ones do we want and how many of
+ the use yeah i want to answer that question i agree good questions to answer um okay
+ i think um also this 28 volt nato circular connector is that an input or output you know because that's
+ when they talk about adding right uh i don't know i guess where where do you just scroll down a little bit
+ a little bit more yeah i will say this case is kind of nice it is nice but they also might make
+ the same case smaller but that is more like because they already nice case and it costs a lot of money
+ so i heard oh yeah the aluminum machine that they got on that thing is probably a good chunk i think we
+ paid that design firm a shit ton of money yeah okay it's so cool that i mean that design firm takes away
+ all my work basically that's awesome sick do you do you know about that nato uh i'm trying to look it
+ out uh oh mppt is part of the input and part of this input but like we can define whatever we want
+ although we should also i'm gonna write down what one time oh ah okay so it's
+ i've used this connector before actually okay um it is
+ a connector that is often used for land vehicles for the military it's a power connector this is what it
+ looks like it looks like it's just oh those are like humvees um so the vision for that between prime
+ movies technical and toad trailers the vision of that i like we're never going to be powering
+ the beautiful yeah well the tramp so this is what comes off of
+ to me this is what comes off of the vehicle and goes to a trailer
+ that it's powering right comes off the vehicle yes yes i guess that the vision for that port is
+ probably a two-way port right two-way in the sense how it comes in and it can go out yeah like
+ do you think the vision of why they wanted to put that port on here is to be charged oh yeah yeah yeah
+ or do you think it's too oh no it's too hard to power the trailer i think oh i think probably more
+ important i think yes being able to power it because the alternators for on like diesel vehicles like
+ whether it be a humvee or otherwise a truck uh yeah typically those are about 120 amps at 14 volts so
+ you're looking at about a little over a kilowatt charging capability so that's which is useful
+ exactly you could charge this at a meaningful rate at a kilowatt wait we're saying to charge the case
+ yeah charge the case yeah i'm reading the three ASL's notes aries case adapters for a single car
+ battery charging slash series car battery charging jumper cable series car battery like putting multiple
+ car batteries together i don't even know what's going on there but basically but they're saying jumper
+ cable adapter that's fine yes but like 12 volt chargers that's doable um wide range input provide
+ adapters for foreign connection ac standards so do we think this is to it's what a vehicle to charge that
+ it's i've read it as they want to be able to yeah have the vehicle charge our battery pack through that
+ connector whether that is a connector directly on the case or be an adapter i think is up to us
+ nato connection towards charging so actually the input right yes okay good what is mpd yeah solar input
+ yeah which is the solar is uh dc yes dc dc so yeah to me no sorry i'm getting ahead of ourselves
+ no no no this is good these are good questions good good good good okay
+ yeah that's that's in like the adapter and something that
+ it also says nema here nema is an outfit right yeah that's a regular 120 volt outlet the oh there's
+ different standards but they're honestly let's just let's just talk about this list for now was there
+ was there another i just wrote i'm just gonna write everything yeah i would write everything
+ all right everything and then we can discuss i think that's like literally it's uh yeah you
+ mentioned one other weird one the warrior i don't know i think you i think you got it okay i put
+ everything on the table yeah now which one do we keep and which one do we yeah so can we start with
+ input because i think it's going to be easier i'm excited about it yeah let's go with input are you
+ excited about it okay okay i think i think they're you need to be able to charge this with one more
+ oh that's fine yeah wait input yeah so you can charge it with a uvc all right yeah it's possible it's
+ possible possible right it's possible i think there's one dc input and there's one ac input for charging and then to get to these different connectors
+ is adapters i like it say it again there's one dc in one ac in and to get to the the group of four
+ here it's via adapter okay so so there's an ac in and there's a dc in and let's say we pick the dc in to be a usb c4
+ okay sure then there is also c that is not close to being like that usb c actually then we have an adapter
+ that's usb c and or a lawyer
+ oh i see you're saying like dongles yeah like i think hold on hold on hold on is that what you're
+ saying yeah you know to usb sorry our dc in port is a usb c that's good okay okay okay sure and then
+ we have two adapters one is this nano connector to usb c and then the other adapter is whatever solar
+ connector is to usb c does that not work that's wild that doesn't work that doesn't work because
+ there's a lot more control electronics that happen yeah voltage wise all right okay like so mpbt actually
+ let me tell you he's like i don't know those cables mpbt controllers are typically that uh supposed to
+ handle anywhere from like 20 volts to 100 volts okay which is not compatible at all with usb c
+ well okay you can you can down you can do an auto negotiation oh there has to be negotiation between
+ the mpbt controller at that point yeah we should get that integration is what i don't want to do yeah
+ that involves me going off the board of mining where that is yeah yeah so what's what's the what's the
+ getting uh getting the pd uh usbc controller to negotiate with the fpt controller for solar
+ on what voltages it needs to expect uh getting that communication down involves us finding out where
+ that is on this circuit on the already made mpbt controller which we're putting in our case or lives
+ on the solar panel we are we are putting in our case because to all you got to give it is a positive
+ and negative from the solar panel and it handles the voltages on the fly and is that different than just
+ a regular like usb pd dc this is maybe not possible i'm imagining a dc port that i can plug any voltage in
+ from from from 100 to 100 volts and it'll just do whatever it needs on the inside wait are we still
+ talking about this this uh this is more theoretical it's related yeah like in the same way that we
+ have those like buck boost converters yeah yeah so like so for example one of the things that we did
+ was on the little tiny rover car uh what was it like it's we have we have a i i can plug anywhere
+ from zero to 30 volts into one side of a buck converter and the other side it's just five volts
+ that come out yeah yeah yeah yeah okay does that exist but bigger that we can put in so we just have
+ one dc port yes but the complexity gets higher as you go to more current capability okay and that
+ we're we're talking like millionaires from those things okay also when you put it into that like
+ you're saying why don't we just do this and then the buck boost and then now we have mpbt that's
+ that's crazy that's what you're saying that's why that goes to my food internally and then
+ and then now we can do mpbt stuff i'm i'm saying that
+ i shouldn't even know what's happening i mean it's completely not possible but but but
+ there's a dc port this can be any shape connected okay positive negative right yeah positive and
+ negative cable and then i'll plug whatever the hell i want into this that that gives a positive and
+ negative yeah all the way up let's say 100 volts and it charges my battery that is not electrically
+ i don't know if it's feasible i don't know why it's making input to input i think it's what i'm
+ confused on yeah maybe i don't know if mpbt was so no like i i didn't understand why we're making
+ input to input like well i guess it hold on maybe my diagram was bad the usb uh pieces type c pd that's the
+ part that we're realizing okay whatever i did we just have a port here i called it the shape of a usb
+ port oh oh there's this shape the connector itself this is the physical connector it's a dc connector
+ yeah i think we have one dc connector and then to get to the different shapes that connect to say
+ either a solar panel or a humvee or usb cable we do a convert adapter adapter as an adapter we
+ yes we partially have you see the dc port right here right no there's a dc port right here wait but
+ the solar panel was supposed to be an input this is like what we have for tank
+ yeah yeah that's what that function out or at least that input connector that's a very standard one that
+ you can get a lot of adapts for okay or we can make it adaptive yes back to the original question
+ yeah okay so we still want to throw out inputs so what inputs do we want usb cpd for sure okay how
+ many okay look at the right later what okay it'll happen it'll happen it'll happen 28 volt nato dc
+ that's the humvee one right although that's the one that's on military vehicles and stuff yeah
+ we should we should we should have that they want to be able to charge us many different ways so what's
+ it it's a data thing but do we need that so is it input data or how it's it it's bi-directional
+ so that's data communication this is power right now oh it is an input though you're right yeah
+ technically it's an input okay let's talk about power right now case power yes okay 28 volt nato dc one
+ port i think we should we should have that they want to be able to charge us many different ways so
+ what does it do what does the 28 volt nato dc do it uh it's a plug standard that they have in the military
+ that can provide power for the cars the car it's it's what's used for any like trailer so imagine you
+ have a trailer that has like computing equipment on it or a trailer that has a laser on it or whatever it's the
+ like standard port that is used to connect your car battery to your trailer to power that trailer
+ so we want to use it to connect the car battery to our battery it has more pins for other signals but
+ you the main thing is oh wait is this how like have you ever seen it on the on the road when somebody
+ pressed their brakes and then like the trailer also has brakes okay yeah there's more signals
+ in there it's not limited to just brakes it's like when people have like their car and they have
+ a trailer connected they speak in a trailer and the trailers still have power uh different but
+ okay but your mind's in the right spot ac input short power yes absolutely one
+ oh whatever we get we can do a voltage dual voltage there's auto sensing already cots
+ i don't know what the range is it's 120 to 140. i think i thought the range is more
+ it said those are the two standards in the world the world that does the both of those technically it's
+ one it's only 240 but we center tap ours okay it saves some complexity on our end in terms of or
+ in on your end in terms of seeing how you're going to fit another piece of like components in here
+ i'm not them i don't know how important i'm just a consumer i'm confused what mppt is to be honest hold
+ on like like let me see the like a solar panel like we're just imagining a solar panel i get two lines
+ where i get power up so this is what it is so this is what some people think
+ yeah that's what i think you think this
+ well obviously there's conversion that that that happens right but like it happens upstream like i want
+ the box here that maybe makes it from this to this does that live here or does that need to live
+ in our case i think it would be like a connector so um whatever solar like this is what we don't
+ know about the user story right now okay okay i think again if they have solar panels are they
+ only gonna have solar panels how to connect these and my assumption is that they can have the whole
+ system just the system goes like this exactly and uh m p p t so that looks like this this is in yeah in
+ out plus minus it looks uh this will now be
+ so now let's say 12 and that's configurable but is all this doing is converting like a
+ i'm going to do it like converting random pc voltage to a standard pc voltage i wouldn't i would
+ say it's not noisy but it's uh volatile it changes from if depending on how much sun it can be anywhere
+ from zero volts to say like 90 volts yeah really like this and in case uh yes case and now it's so but
+ they don't they own the mpbt they typically own mpbt yeah but the mpbt is going to be input to arcades
+ no no the output of their mpbt will be the input so it's just a 12 volt input yeah i would say
+ it's easier than hard it's not hard it's just that we can't find out what connector yeah um oh the
+ connector is going to be the easiest part the connectors are standardized for solar yeah um i'm not too
+ worried about the connector part so why is that oh just because if they have solar panels and
+ they have a solar system to set up they're going to have an mpbt controller yeah yeah we're not putting
+ our own mp yeah mpbt controller we're not doing that but we can give them a 12. i think it's a
+ mario call i i i say we don't do it we just keep the dc yeah the dc port that is a 12 volt dc input that's
+ it but but yeah so we can cross whatever that is but you can still charge this thing with solar
+ yes if they have a dongle like this and then a yeah dongle wait what is this dc yeah it's dc is there
+ is there like a dongle yes there's a dongle usb dongle uh okay i don't know about us yeah a usb
+ wouldn't be the way to do it but yes whatever their standardized connectors and i don't think it's
+ unreasonable that that that just that connector that's right there is already one of the most
+ universal dc connectors you can get like that's like the de facto one but it's so not recognized
+ it's definitely not recognized yeah but it's common this one we can't use that connector because it's
+ okay what is this connector i can't remember the name of it it's maybe right here no because it's a dc
+ oh that's what we're talking about we wanted to find it we're not using this this is this is what we
+ were referring to right here if we're going to support mbt with with that connector yeah we're not we're
+ not using that so don't worry about it but okay so let's say someone has an mbt note and i want
+ to connect it to a case is it possible to do with these three or it's not possible sorry say that
+ the first one again if someone had that setup and they said i want to yeah it's not possible it's not
+ possible okay well that's that that's my question if we supply a so there's a standard connector for
+ that if we supply an adapter for a standard connector to one of these is it possible to not the ac one
+ but well yeah yeah yeah as long as the voltage is not getting these yeah yes so there's technically a
+ world where we can make some special dongle and be like yeah you can use your mtvt so i think that's
+ okay i think i'm going to be reasonable to ask but what i would ask is
+ like the same thing i was asking is like is it better to have so this usb
+ pd port right to make that port bi-directional meaning it can go in and out like you have to add some like
+ extra like circuitry electronics in there right yeah yes we can make that happen but but it would
+ have to be on the other side of that rpd input that's fine we would have to guarantee that the other
+ side is going to be also a usb standard because let's say it's 100 volts usb pd cannot do 100 volts
+ yeah it can only do 48 yeah 48 is the max
+ you can do 48 times 5 amps yep
+ so to go power in to go power right and like if they connect it to a computer with like that's just
+ dumb usb doesn't have pd it defaults to five volts five amps 25 watts not the best but yeah you get
+ something also after this discussion i wanted to find out we actually want people wanting watts for pd
+ because it can be a slower like i feel like that's been brought up a lot that i feel like for some
+ reason someone's asked about it at some point well support the p is the usb pd chips are highly
+ configurable it's as it's just me turning on an extra pin so that i'm not worried about implementing
+ that so maybe it was brought up in the kit in the matter of like if you only have one kit one pack in
+ here if we support 240 max out of here but there's only one pack it's going to be like dang you know
+ yeah that's still like four hours five hours wait hold on four
+ it depends on how much other stuff you have like to do yeah i mean that's true i guess i guess maybe
+ that's a firmware question that's probably like a firmware design like should we throttle them
+ yes we will we have a little power but i guess that's not a question we have to ask here
+ that's a firmware design yes okay we'll support it we'll support it and what we choose
+ um i know we want to be done but what is less work on electronics dc connector x with a buck converter
+ here and then an adapter to go to those two connectors or having two connectors that have bi-directional
+ capability so right right now i have a case okay and i have the nato port and i have a usb port
+ and then here's my battery oh that's your battery what about you do you want to carry this people
+ no need to shoot sure we can okay so we have both of these that go here right and both of these have
+ some electronics here that like somehow make both ports bi-directional right yeah is it more efficient
+ to just have one port that has a dc i'm going to call it a buck converter because that's what i'm
+ familiar with something that takes any dc voltage translates it to the same and puts it there and
+ then to get to your usb you just have an adapter i think is what's more efficient from a wait i think
+ the first one this one's more efficient like if you wanted to get usb output from this is this connection
+ the same connection i guess it's not it gives you data it's just power it's just power yeah but wait uh
+ this is the same one yeah he he forgot to draw the usb again but this is the buck this why are you
+ going to school yourself all the time okay okay this is a usb okay i can i can label everything
+ this is a nato connector right nato so we have in this scenario we have two bi-directional dc
+ ports with their own connector both go to the batteries so they need some like other electronics
+ well actually it would be like probably like mcu oh is that right but anyway so i'm thinking like
+ well we're simplifying a lot but it would go like this and then mcu what this decide decide which one
+ to send to the battery yes okay i drew it really bad i i see what you're saying instead of like
+ now the alternative yes is i have a cable here we have a cable that has nato and we're not going
+ to define this connector here really call it connector we can pretend that it's the connector on there
+ yeah right there's a dongle adapter we'll call it connector y it's the same connectors on there
+ and then here is a usb cable to connector y and then on my thing we just have connector y oh that's what
+ you're saying and this is bi-directional going to the battery right like when i say this be less
+ electronics and less design work or is it not i think you need to know what the i see why
+ this boost buck converter yeah doesn't exist doesn't exist to be able to do usd yeah that's what i
+ would just say okay that's all i think like there we go like let's just say you're not even if for
+ example the power could do it they have different like data lines too well we're not we're not
+ doing no but like when you have this usb there's data lines instead of there too it's not like the
+ thing that's charging usb is telling it how charged it is no it's not telling how charged it is it's
+ telling you what voltage is to send yeah yeah it does it dynamically on the fly yeah because like
+ imagine if it's just two point the entire time you're gonna like fry your phone yeah exactly like
+ our phones our phones can handle yeah well you're a guy's phone cam but mine can't because i have
+ an old phone yeah you have a lightning cable yeah exactly okay all right the older you're going to use
+ so like to answer your question because you you know the why you know the bad like as many
+ it doesn't it's about the same i didn't know there was data in there yeah i don't know like that's like
+ one one two yeah i think they're really connected i think we're using while we're on the usd pd train
+ um usb pd if it doesn't sense data it will default to the old usb standard so it doesn't fry whatever
+ it's connected to yeah so like what 5s 5s 5s i don't even know um okay cool oh wait no 2s
+ 3s 3s like 2 to 2.1 okay no there's also usb 3.1 okay whatever whatever okay we're done okay
+ is ac do we need to define if it's like uh one phase or three phase one phase only yeah i don't know
+ we're not going to do three phase three phase is also three phase low voltage is almost unheard of
+ the lowest three phase usually goes to 208 yeah 208 okay i think we're good there uh so
+ okay because danny wrote here 50 60 hertz 90 to 240. so has ac input
+ do we is this okay mario or is this i don't know why danny wrote 90. oh uh so just to count for like
+ politics link or like so the whole reason the we've lost as far as the generation that we're in
+ where the grade even came from the standard used to be 100 but it could dip uh as low as 90 in some
+ places like the power drop but we now live in a world where 120 and 240 are the standards across
+ the world i guess i'll just put it in case someone's in a dilapidated shack yeah like there are places in
+ the world very remote okay that we don't uh that we don't really need to worry about so it's 90 90 to 240.
+ i don't think it's it's not a deal right well 50 to 60 hertz or yeah 50 slash 60. yeah 50 slash yeah
+ it's one of the other 60. there's as far as i know there's nowhere in the world that does anything but
+ those two uh frequencies yeah yeah i'm gonna go start new country and do 75. nope ready to talk output
+ okay output power 120 volt yes 120 110 out volt that uh that's just gonna be dictated by whatever
+ converter which is going to be is that different than nema 5. nema's just the connector so nema is
+ just the connector yeah um complete pass through pd 240 yes yeah and we start to discuss how many after
+ yeah so we're not putting numbers on yeah yeah like i'll say what the case has now because that's
+ what they've seen okay probably but yes also not to keep you guys late but we also do pack okay
+ net warrior yes warrior yes poe i did not know that have to me too i saw it on the document uh
+ it's not i don't care too much about poe we can keep it like it's it's a module that we can buy yeah i
+ know but like no that sounded really sarcastic sorry it's fine whatever uh i just don't know why i wonder
+ why do they have radios that uh the only thing i can think of is if they had
+ yeah i don't know everything if you have a poe enabled device out in the field you are inherently
+ putting a device that it relies on grid power because almost all poe is also using signal right we're not
+ fucking translating any signal yeah so i would say we should drop it yeah me too there's nothing there's
+ nothing in the design documents that dictates that we should have poe right i saw it on the
+ upgrade document yeah just upgrades on what they're like planning for but nowhere in the contract
+ says poe requirement oh the contract doesn't say anything um yeah i think that's silly i think the
+ the only thing that's gonna need a poe which is is gonna also want to send signal and we're not doing
+ anything with said signals so unless you want to start making it a networking device too should we make
+ it a wifi router no i'm okay who puts storm in there um i also make sure this is our contract expert
+ um i wanted to draw some attention to an email i found from an eval i'm scared i just want to talk
+ about the challenges and weaknesses even though they are strength but let me talk about it first so they
+ said the power source was larger and heavier than the ecoflow which impacted transportability
+ accessibility and a mobile c2 setup the power source lasted 2.7 hours in a full config oh this is what i was
+ showing you yeah oh is that the email oh yeah keep reading the email he and then yeah i found that for
+ you yeah yeah yeah so then basically because ecoflow is smaller and probably lasted longer then
+ they've got to have an ecoflow yeah and then the face control switch is easily accessible and prone to
+ accidental activation cognitive system to shut down unexpectedly wait say that last part again the face
+ control switch was easily accessible and prone to accidental activation causing the system to shut down
+ unexpectedly multiple times wait face face face oh face okay uh but i don't i'm gonna i mean we could
+ look into this more and do more investigative work but i feel like they probably didn't have these
+ locking switches i think so too okay cool sounds good um so i guess what i'm hearing is battery life and size
+ so they recommended reducing the weight and size for better portability and extended run time better
+ switch control design and introducing usb or type c power options cool so yeah okay that's all i want to
+ say so do we know do we know on the one web country they fight mc right yeah i think so also to to to address the
+ power concern decrease the ports fully loaded when there's only one port i'm just kidding you're talking about the usb ports no no no i'm not i'm not like like yeah i'm just no like that's a that's a hack but then they'll say something like we want more ports
+ that's a that's a hack but then they'll say something like we want more ports and we're like well you
+ want more ports or you want more runtime to me this case can be smaller than oh yeah absolutely but just
+ because the case is still the runtime issue yeah yeah okay so back to this nema
+ nema p wait uh that's what i do 515 or 520. what's so i don't know the difference between any of these
+ and i don't know what the difference is between me i have to just what we have up there 120. i think it's
+ like literally the port the connector yeah so then we have kind of a mismatch
+ um the 15 means amps 20 you know 20 means amps yeah uh i say we go 520. did you hear me about the runtime
+ um
+ yeah i don't know what were they planning on it and it's an a c so like
+ i'm gonna ask the name of i20
+ uh what what what the 110 to 120 vat looks like just like the wall outlet
+ yeah it's a nema plug
+ i think they are the same
+ the nema is like a super beat out normal wall outlet
+ oh uh nema it's like a one factor yeah so it's literally that wall outlet but uh there's two
+ different there's two different numbers or that they're actually on here yeah so that one is a dual
+ uh purpose plug uh the one the uh when the left prong is 90 degrees that means it can handle 20 amps
+ okay do you want to do 20 again yeah i mean maybe i guess 20 would be easier right
+ size wise no no i think the gauge the wire the wire gauges would changes
+ the wire gauge would change a little bit and the internals of that change like 13 versus 12 gauge
+ uh yeah i say 520. i'd say 522. because on our side it just means we use the plug
+ okay okay okay so this is what we got
+ okay thoughts um it looks good now we need to do quantity and i also think we should classify
+ if these things are on the inside of the case or on the outside yeah yeah so we want to go the opposite
+ we'll start with usb pd-t40 how many assets do we want i say four okay but like ftg split or what i
+ i think it's two because two well is is we need everything to be able to run off of one battery because
+ of the hot swappable thing yeah so
+ oh um how about okay okay four usbs off of one battery yes i mean i have slower i highly
+ doubt well what do you got okay what if we put one but then we give them an anchor hub
+ no i'm like so serious yeah like like i don't know i'm out yeah for for waterproofing reasons i think
+ that's true and and like ruggedized and also there's a rule that we would always use about uh
+ uh no it's an optional add-on the military military and we charge them a thousand dollars for it
+ everything that's not physically connected the military loses oh okay fair enough okay
+ is like a designer we used to use um but i like the creativity um so but wait wait wait but if we do four
+ i guess this goes back to the firmware electrical stuff are you going to throttle them yeah so like
+ let's say there's four
+ and then there's one kick one pack what are you going to do to it
+ do you need to like downregulate them too yeah like if there's one pack left to say like oh
+ uh divide the 240 watts between the the yeah but then also we have
+ the five the 520 nema plugs yeah yeah those don't there's no power delivery logic there it just is
+ like i mean maybe because like also with the plug there's nothing that's going to stop them from
+ plugging in a bunch of wall heaters yeah so like there's a bigger issue here that we can't account
+ for yeah yeah um so four uh you were saying wait justin you're saying that there's uh uh i'm fine with
+ four four yeah four is a reasonable amount um two in two out or what like three and one out
+ we only need one to be an input right no no we're talking about the outputs also yeah i'm
+ not sure why do we have plugs on the inside is is that just for space
+ no clue why we have two ports on the top
+ 18 pounds like like what is the reasoning to put plugs on the inside the only reason you could think to do
+ it is for like physical space that's it that's all i can think of i would say we remove it like plug
+ something in and put your like portable battery here and be like yeah it's charging
+ i can't think of anything else i say we remove those two points
+ maybe you plug it in and then you put your battery back in here like yep it's charging while the case is
+ closed like that because that doesn't make sense either yeah i don't know so having it on the inside
+ helps with additional like we take those two and we put them on the outside technically now we need
+ like a bigger panel on the outside yeah i see you think it's a space saving machine well but not much
+ give me just space here oh i guess it well i don't i don't want a bigger panel space because then it's more
+ like waterproofing right so i think it's a function maybe a little bit of
+ why why do we have uh i guess there's only there's four or three there's right now there's six ac
+ outlets two usb pd is that is that enough on the outside i think that's plenty like or is that enough
+ in general actually maybe maybe like what do we want to what do we want to i say we keep the six ac
+ outlets yep and i think we go to get this poe thing out of here like this is minimal redesign too
+ and instead we go three of each of these three usb cpd this is an odd number make things no it doesn't make anything
+ yeah like this is minimal redesign like any electrical work isn't done yeah well i mean i still i still
+ think it's not that hard also let's work i have to do more than hope you get this um not that i know
+ that much but you know plenty basically design the whole thing you guys have to tell keck delete delete
+ delete so no no no internal ports right no reason for it give me a journal like yeah yeah
+ does anyone see a reason not really about it okay i don't know what the reason would be maybe it'd be
+ like my laptop is here i don't have no idea i don't know i don't know i think we have we keep it at
+ six new ones okay wait i'm gonna put one one x input for the ac one x but input is just one of each
+ why would we have two uh yeah yeah just one of each right oh i guess the only reason we have
+ multiple is for like ultra ultra fast charging but i don't think we would be able to charge it that fast
+ right no like yeah i guess never mind scratch that one of each yeah okay okay okay okay how about usb uh
+ did you say two i think three usbcs three net warriors and then six nemos how many numbers on here four
+ oh no three there's three right now three three six
+ there's no there's six well i'm including one of these as two yeah yeah so to be keeping the same
+ room yeah because i i would i would count it as how many devices can i plug in with an ac thing so in
+ each one yeah so i'm gonna agree with you um okay um um mario if there was one that connected could
+ you power all those yeah i just wouldn't laugh that long i mean and it wouldn't put out
+ on the report that they gave us they said it lasted 2.7 hours and that was just with the uh
+ it was a three kilowatt battery three kilowatt battery was it i thought it was a 1.5 kilowatt battery
+ it says it was three kilowatt hours it was a three kilowatt hours so that's what ours was going to be
+ it's going to be that but like probably would like efficiency hit yeah probably like worse than
+ 2.7 hours i think it's going to be worse do we have to put three three packs in our case
+ can you say three packs in there yeah i think so we got space but i guess
+ technically i mean it'll increase the weight and technically our power density is still going to be the
+ same well not the same we increase the power density yeah but uh we increase the weight and we also make
+ it so we have to build don't don't worry about the bill number of bills worry about getting to work
+ well i don't know actually maybe we should worry like at the same way do we have to worry about the
+ capacity if we just get it to worry so this um and also on mario's end he'll have to work with the
+ complexity of three packs instead of just two packs with the logic that we were talking about earlier
+ in terms of making sure that only one is connected at a time that doesn't increase the complexity all that
+ much uh okay i have another thing i have another thing too so with our battery disconnects is it
+ going to disconnect both batteries are we going to have one disconnect for each battery one disconnect
+ for each battery in terms of what the fc you can can control and i mean the rocker
+ no the rocker switch is just it's just hard shut off for electronics for the battery that's what i see
+ yes okay so for like the whole battery system yeah okay so not like i can individually turn off slot one
+ yeah you you cannot turn off any individual slot
+ what was your question justin uh you talked about having only one connected at a time right yes that's
+ for power output and to make sure that um like hot softball is a thing right yes yes and also like
+ if someone only has one battery they still might want to use the case so one of the requirements that
+ is in our spreadsheet right now is for charging this that you can choose between like a cascade charge
+ yeah yeah and a all charge at once yeah can that functionality exist at the same time as what
+ you talked about yeah probably wait what did he talk about yeah okay because it's just each thing
+ individually has it's um oh yeah yeah yeah that would be configured through the interactive display
+ right yeah they were just like oh well you can make it a rocker switch but like
+ no i think that would be like interactive display thing you know charge both at the same time
+ discharge both at the same time yeah just charge one at a time yeah exactly that's that's why i was like
+ um okay so one three three six yeah i'm good that's just we'll we'll figure out the how later
+ no i think that did you guys write that down should i don't write it uh i did not write that down
+ i'll write it i'll write it thank you what else do we have so i can i can
+ wait until you remember to go through the rest of our case stuff
+ shall have the charging mode of the battery packs be determined by the user cascade or simultaneous
+ yeah we're we're on the same page that that's a useful thing or is that crazy complexity
+ sorry i'm not listening to you because i'm writing yeah it's okay i should wait
+ also um i was doing research and there's like multiple network protocols and power capabilities
+ so i think we also have to choose which one say that again there's like kind of like how there's like
+ there's a lot of different kind of usb's there's also different net warrior
+ capabilities and protocols yeah we'll need to get a network like the power
+ depends and different problems too so depending on which one we support that's also going to
+ dictate what power comes out of it like there's nothing like just like one thing
+ just just putting on you guys where you don't know that is good
+ okay i'm done putting the inputs and outputs in probably should we go through the top of the list
+ top of those you mean the top of the spreadsheet requirements all right is there anything we want
+ to talk about before we do that oh oh based on the 30 27 meeting notes and notion the v1 case had a uh
+ oh wait then let's power out but never mind uh however the contract mod discussion page had a spec for
+ table what appears to be a uh a reference unit the yeti 1500 x class at 1.5 kilowatt hours
+ so it's 1.5 yeah so that was it was a 1.5 uh kilowatt hour the most reliable number i saw
+ i see this one that's what i thought yeah what you said so two points in our run time at a full load of
+ a 1.6 uh watt of 1.6 kilowatt hour draw oh 1.6 kilowatt draw um v1 uh was somewhere in the four to five
+ kilowatt hour range it is actually i did the math because what they said was it drew 16 50 not 1695
+ let's just do 17 watts but 2.7 hours so 1700 times 2.7 is like 4.5 yep i don't know if you just copied
+ the math i did yes it's exactly the math oh okay so that was the math i did yeah we're arriving the same
+ conclusion so then it's actually 4.5 so if we put in three packs we get 4.5 so then we can do exactly
+ it was 1.5 it was 4.5 it was 4.5 actually it delivered 4.5 which means it might have been even
+ more you know because there's like efficiency hit yeah so we're delivering a significantly shittier bet
+ like from a capacity standpoint that's correct unless you fit in three but even then the efficiency
+ that will be just 10 percent and then it'll still be worse wait a second
+ but it's modular yeah it is modular modular it's not worse it's different
+ um hold on hold on i think i need to dive deeper into the notes that the
+ that uh captain shaw gave and come back to this with the with the best of the knowledge i can get
+ from the documents on google google drive to see what they tested because they had a b1 case right
+ and they had a yeti 1500x class battery that they were also using
+ and i think they also had an eco flow wait is eco flow yeti no no eco flow is its own thing
+ oh
+ because i see them also comparing eco flow
+ um okay maybe you need more if you need help on researching that
+ what were we talking about i wanted i wanted to bring up data lines but i also know this meeting's gone
+ up right now i have maybe we should pick up tomorrow i think that's a good idea because i want to get
+ this going before we it's not exactly efficient because like keep meeting with dead brains yeah yeah not
+ - That's a good call.
+ - Because people just might be tiring.

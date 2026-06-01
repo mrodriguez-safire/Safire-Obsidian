@@ -1,0 +1,940 @@
+ three days for a conference i would not have made that choice
+ are we sharing i guess yeah probably um i mean yeah so the exact form of this powwow i'm not 100 sure of
+ but i mean i can um sorry we've been doing well with ad hoc powwows for a while
+ so if you want a better view of the issues that i put up i recommend going to us ai stack under the
+ us foundations maybe towards the bottom and pretty much all the others about the osi
+ mostly those are sub-issues okay and then all of those have their own sub-issues i think i
+ go down just two levels yeah so you can kind of see something okay
+ the meeting on now okay
+ yeah no no problem so this is just my first run at how i was organizing our club and i messed up
+ if you just want to sort of uh above area okay this is i mean this is uh well well structured looks
+ good um
+ okay let me let's just take a step back
+ um
+ we i think we are missing i'm going to kind of state a perspective and then you guys can beat me up
+ i think we are missing foundation layer artifacts for eos
+ a requirements document personas
+ user stories a basic basic system architecture diagram
+ fair there the council are going to have with that that we're such a small team we all have those like
+ y'all know the architecture
+ architecture
+ you're going to send for a swipe or you know
+ we understand what everyone else is talking about
+ the thing that i would argue don't need is a strict requirements documents because at that point
+ it's under the requirement document we built it we don't have any requirements to go to it would be
+ just a description of what we are building and that's just more over everything something like
+ that but again i don't know what everyone else is building i understand there's a shared
+ vocabulary around what some of these components are but i i think i don't think it's out of
+ go to like i think we do know i think we do know what we're building like i i think like eos as a
+ platform and some of the use cases it needs to support like i i think a lot of it is is well understood
+ at a very high level like the the first phase of requirements document that sort of described this
+ it can't live in people's heads so we have to have artifacts because whether it's customers
+ partners contractors new developers that are joining the team
+ you can't put a new developer and say okay i need you to spend your first three days meeting with
+ everybody and getting what's in their heads out of their heads and you're going to imbibe all of
+ their context it's more like read this document you'll understand the gist of what's happening
+ and then we're going to circle part of the diagram and be like this is the part you're going to start
+ working on next right like that makes sense so the artifacts are necessary even if there's
+ consensus and there's a well understood thing so again basic level there's some core level of
+ documentation um you know it's funny because we definitely did have some very detailed documentation
+ that just mentioned but put together for a long time just we kind of shifted years after
+ adjustment and so i think a lot of that's still true but there's enough changes where maybe we should
+ revisit well no but even after they're left like we we have the i think it was on motion
+ you got the diagram oh uh it's uh it's on github yeah i mean there is documentation okay let's take a look
+ let's take a look at where start sure i mean i'm screen sharing right now should i just i don't know
+ should we do a zoom meeting so anybody can share sure okay
+ how do we know how do we know how do we know how do we know how do we know how do we know how do we
+ Now in another range of 50% of 0.0% of this time,
+ we'll call it a light bulb.
+ It needs to be a light bulb.
+ Let's see there again.
+ There's a device that can be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to use used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used to be used
+ Thanks. Join in.
+ Is this just the AI stack or is this the Bolt?
+ Yeah, it's just the AI stack.
+ Now for Bolt Storm,
+ they are extra components that are not labeled in this specific diagram.
+ The, correct me if I'm wrong,
+ I don't recall seeing a diagram that,
+ besides like our one-pager really,
+ that shows like the flow of information between Boltz to Stormz to EOS.
+ Is that right?
+ Or is there one that's written in the past three weeks?
+ Okay, yeah.
+ Because there's a little bit older here.
+ And there are other versions.
+ So yeah, as it sits, the most comprehensive one that I can think of is this one that I've made for the AI stack that is going to underpin the, that underpins EOS.
+ Okay, so like this is like two levels down.
+ Like where's the big diagram?
+ Where's the top level?
+ The EOS, the EOS box and then a couple of sub-components.
+ Things like chat and display and stuff like that?
+ Yeah, I would think there's like a front end, like a front end layer, a data layer, middleware maybe in two different sections.
+ I mean there's a whole bunch of really boring stuff that we're going to have to spend time on.
+ And then we have like bot, feature management, accounts, account management, like just really foundation, like help desk, like integrated help.
+ Like we're not turning on a software product for end users without having some help content that's available to them somehow.
+ Help desk related to that, like we have to solve like the big picture challenges and then figure out what we prioritize in terms of building feature capabilities into a big framework.
+ But like it, you know, EOS is contemplated as, there's presumably there's like a SaaS cloud version you can access, maybe you can also deploy it on-prem and if you have security requirements for that.
+ But in both cases, all of these kind of boring core services on the periphery are necessary.
+ So like I'm thinking just top down and like where do we need to fill those gaps so that we can start building up things we can do with the platform that we can put AI features into, that we can put GIS features into, that we can start fulfilling some of the use cases in the demo.
+ I mean, what I want to get to, I was on three demos last week where there were like EOS demos for either investors or potential partners or whatever.
+ And the demos are like sexy and they're, you know, they demo interesting compelling use cases.
+ But they're 100% demo ware.
+ Like I'm not super comfortable doing demo ware demos.
+ I want to do, oh, this is actually a real system.
+ Like maybe just the data is fake, but like the UI is real, right?
+ Like, and we're demoing a real UI.
+ We're not demoing the real UI.
+ And there's differences in that too, right?
+ Like for example, there's mil spec requirements around accessibility and we haven't even looked at that.
+ So like we need UI standards so that we're building UI components that are compliant with that if we have defense as a persona that we defined in the requirements document that everybody has read and understands as one of the personas we care about.
+ I guess my question for you is just that if we want to turn from demo ware into basically an alpha software product demo instead, but it is a real product that's up early, it seems like things like often help.
+ I mean, that's more when it's mature.
+ Like if we're demoing, if we want some basic functionality of a product in-house that we're trying to show them, and that's what I want.
+ I feel like what I've been working on with this dockerization seems to me the fastest way to get there than, you know, figuring out what their help support tickets are going to look like.
+ Also, I feel like the help support, I feel like you would, to Corey's point, I feel like you would do that after you develop the features or not before.
+ Like, oh, we have a chatbot, let's make sure we can build a chatbot before you build a help to understand how a chatbot works.
+ Because I feel like it's a chicken and the egg can't hurt you, man.
+ You might want to develop the capabilities and then explain how these capabilities work rather than the egg.
+ Because even if you were to write, okay, here are all the health features, there might be more features that come out later, so.
+ Why not build the features first and then, I don't mind adding a health function to everything I just wrote, but I don't see the point in writing a health first and then a picture.
+ I guess, oh, sorry, go ahead.
+ Well, we can't roll out a feature in a production system without helping corresponding health, like corresponding documentation.
+ So, a feature, content area, functionality, whatever, it wouldn't be done unless it integrates with the framework and it has documentation and there's probably a couple of other requirements.
+ So, 100%.
+ One thing is about the need for all the health systems, it's just an order thing.
+ Yeah, yeah.
+ Do you stand up your features first or do you stand up your off your health desk, your technique system first?
+ And those things all add the overhead.
+ And those things all add the overhead.
+ I'm kind of a failure here.
+ I'm actually probably going to get specific to you, but they all add overhead.
+ And even though we don't actually have a product, we're not pushing anything into fraud yet.
+ We don't even have to sign a statement of work.
+ The idea of adding overhead for systems that don't really fit right now does happen.
+ Okay.
+ A statement of work cannot dictate our core product requirements.
+ We have to build a product that we can support and we want to support and that can support multiple statements of work.
+ Right?
+ Like, if we wait until there's a statement of work and say, okay, we're going to build that, we're building one-off.
+ We're kind of building one-off software at that point.
+ I'm not saying build to the statement of work, but I'm saying, like, why are we actually worried about an off?
+ Like, the customer has not accepted demos, it doesn't have an off system.
+ Usually, my perspective is kind of the opposite, but they know it seems great to solve the problem off.
+ So, they're kind of like, yeah, you can add them on afterwards.
+ No one else.
+ I think, I think off systems and integration is non-trivial in many cases.
+ You know, so, like, A, you've got off, right?
+ You then have federated off via SSO, level one complexity.
+ You then have organizational requirements.
+ Hey, somebody ought to get our org, but they're a member of division A, B, or C.
+ So, there's, like, the work structure.
+ How much of that do we need to map?
+ Within that, there's role-based access.
+ So, okay, are we, like, are we building a system to inherit role assignment or group assignment from the SSO system?
+ Or is that data modeling that is inside of our system and we have to create role, add permissions for role, assign and remove people from role?
+ Like, is that stuff we have to build?
+ We have to build a UI port?
+ We have to build an API port?
+ Is that, if we use a third party off tool, does it give us some data structure for that?
+ We have to figure out, like, this is weeks.
+ This is weeks of us working through this minutiae to end up with something that will support a variety of the use cases that we think are coming down the pipe.
+ Is it weeks that we should put it at the front or at the back, though?
+ Because, like, we'll do it either way.
+ I think there's a -- okay, so from a diagram standpoint, like, we should have the general approach in a high-level system diagram today.
+ Like, we should be able to nail down the direction where we're going and then we kind of, you know, implement the deepness of that over time.
+ There's an MVP versus, like, fully realized, right?
+ And so the MVP version might just be, like, you know, it could be really simple.
+ Like, an account can have an SSO URL and we will delegate to that and, like, we just work out the entry point.
+ I mean, a real simple user story right now is we're putting up -- we're putting up product demos on Vercel and we don't know who's looking at those, who's sharing those.
+ We have no analytics.
+ We have no user access control on it right now.
+ So capability, like, if we had EOS that did nothing but act as a front end for us to, like, jam some static demos in it, we would at least be able to, like, invite people and see who was logging in and know what they had accessed.
+ That would be a huge capability gain in the very near term.
+ But I guess, like, where I'm a little confused there is, like, you just said, okay, we piped the data for, like, analytics.
+ What analytics?
+ Great.
+ Great point.
+ You have analytics on the button right as they're seeing which users --
+ No, but I guess my point is, like, the analytics, like, that needs to be developed.
+ No, we're not -- well, integrated with, right?
+ Like, again, we need -- this is a vendor selection problem.
+ What analytics platform are we using to track the analytics?
+ Like, we're not -- I would not even contemplate building an analytics system, right?
+ Like, they're really robust enterprise analytics systems that have this.
+ We would integrate to them, and now we have to answer the question about, are we doing button-level instrumentation?
+ Or are we -- like, again, analytics systems and web frontends, you basically can install some JavaScript code,
+ and you can let it sort of auto instrument everything, and you get address URL changes, and you might get button clicks or form submits.
+ Okay, well, do we need more -- do we need to instrument more activity inside the application?
+ Like, what's our -- what's the -- what's the naming structure of how we track events and the taxonomy of all that stuff?
+ Like, you do have to work through all that.
+ But, yes, we need an analytics system as well, so that's a good -- that's a good --
+ I think this is where the MVP versus the production looks.
+ Like, I can do everything you just described in a way that's, like, so simple.
+ You don't actually need to be a hard pick all that out.
+ It just happens on the app.
+ We, like, by using Clark for our auth, so that would be to org-level controls.
+ So different orgs, instead of user controls within the org, in my function with an app,
+ and then for self-integrated analytics to track every event on the page.
+ So, yeah, like, I'd have to name all the analytics, and I think it's a list of what I named all the way now,
+ but it's going to take 30 seconds when I look at what it's doing.
+ That's not production-ready for a couple reasons, because if we want to use this third-party service,
+ like third for, you know, Sam, we're off, probably.
+ I would look for enterprise-ready ones, and I'm sure there are solutions like that.
+ But if, you know, that works as MVP, I mean, for instance,
+ it makes that look like full systems instead of just sounding like it is --
+ I mean, I guess what I was going to just say is that, you know, you're talking about a situation
+ where we basically have a mature enough demo that we give it out to people we're not controlling it,
+ and they can just mess with it.
+ I feel like we're not there, right?
+ Because there's a lot of features that we talked about in the OS that just are not functional.
+ We're doing that. We did that.
+ We've been doing -- we've been sending out links for the last couple of weeks.
+ Well, I know there's the -- what is it called?
+ Sid Wrapper?
+ Is that what we're handing out?
+ I know that that's one of the log-in, but --
+ and I know that the data center one that Jasmine made was getting shared,
+ but, I mean, if I recall, she was not happy about that because it was quite incomplete, right?
+ Yeah.
+ And it still is, as far as I know.
+ Yeah.
+ So I guess in my mind, it's just, you know, shouldn't we be having something
+ where all the tabs actually do something that makes sense before we're handing it out to people?
+ Yeah. I mean, I get -- my position, we should be lighting up real functionality,
+ like, real menus as best we could and working through build issues, project structure issues.
+ What components do we need to somehow have -- like, again, are we using an open source version
+ of an analytics engine that we're going to host ourselves versus a third-party cloud system
+ that we can plug into via API?
+ Like, there's a lot of blocking and tackling to figure out some of these core things.
+ So talk me through, like, one of the efforts last week.
+ So looking at Snowflake and looking at a data platform layer.
+ So take me through that.
+ Where has that gone?
+ So I looked into it.
+ And for our position, like, I do not see the point.
+ Like, as we are right now, why we would want to do this.
+ It's expensive.
+ It's a lot of overhead.
+ And I don't really see where for a startup with 16 people, why this should be a priority right now.
+ I think it is a useful tool, but it's a useful tool 12 months from now.
+ I don't see it as a tool useful right now.
+ Okay, so coming back to, again, like, arguably my only dimensions of care are capabilities and speed.
+ So, like, what are the capabilities that Snowflake would address in the future?
+ How are we facilitating those capabilities now without it?
+ Well, I'm not even sure if you don't understand the capabilities that it would offer in the future.
+ Because there's a lot of, maybe we need this.
+ But, like, just based on maybe, it goes back to the priorities.
+ Like, why spend time now on something that we do not necessarily need?
+ I don't want to give an example of the capability that it can do.
+ It serves as a managed database for data sets.
+ So if you want to have a cloud purchase in the U.S., it will provide capability.
+ Right now, we just don't need that capability.
+ We have our own server that we can all access.
+ So we can provide data for ourselves.
+ And we aren't deploying, you know, a cloud version with, like, full months of historical data.
+ From what?
+ Our demos.
+ Our demos can use, like, cached data.
+ Like, for cell deployments and stuff.
+ We don't need the, you know, tens of hundreds of data types of terabytes that we'll be talking about.
+ True.
+ But, like, we can't.
+ That is so far, like, the fact that we can do stuff, like, in the lab is very far from having a production serviceable product.
+ Sure.
+ That's where my head is.
+ That's where my head is.
+ Like, we can build it.
+ Yeah, because, like, we're still, like, we don't even have something in the lab that's working.
+ We haven't developed anything.
+ Like, you keep on mentioning capabilities.
+ There are capabilities right now that we have not built at the demo level.
+ Like, the chatbot that isn't demo doesn't work.
+ That needs to be developed.
+ So, that core functionality needs to be developed before we even think about putting in a production.
+ Like, putting in strange production, you're taking in a pretty major hit on finances.
+ Like, you were talking this morning, like, yeah, down the line it's going to be useful, but I don't see why we need to spend, I forget how much it was per month.
+ Like, and the cheapest it was per month, it wasn't cheap, and that was, like, a very bare minimum.
+ Why take the hit now when we're not going to necessarily use it?
+ Okay, so, like, quantify that for me.
+ What's the minimum?
+ So, like, four to five figures per month per, like, real restful act.
+ And, yeah, and that's also assuming that, like, you are being very, very careful on how you're using your compute.
+ So, if one of us left our computers on, and it's continuously pulling, those four to five figures explode real fast.
+ So, you have to be very intentional about how you use your computer.
+ So, I don't think this.
+ Okay.
+ I think we're also operating at different ends of spectrum.
+ I care only about production.
+ But what are we putting in production?
+ We're putting EOS, the platform, in production.
+ And it will have all the functionality that's been demoed.
+ There will be GIS views.
+ You'll be able to explore the planet.
+ You'll be able to plug in an address.
+ You'll zoom in.
+ You'll be able to see a campus.
+ You'll be able to see electrified assets.
+ If you happen to own those assets, you might see more private, you'll see private data related to your account for those assets.
+ If you have a data center, you'll be able to click on a building, you'll be inside the data center.
+ You'll be able to navigate between the floors and see a 3D view.
+ But do you want any capabilities on threat detection or be able to have users query the data that they have access to?
+ Yes.
+ But that's what we're proposing.
+ Which is why the data layer piece matters is so important.
+ So, I can characterize public data, data that we've developed, data the customer brings, data that we integrate with external data sources.
+ And we need a data layer that allows us to build front end experiences that can tap into any of those types of data in a very generic way.
+ Okay.
+ Then, knowing that that is what, personally, that's what I've been working on, right?
+ Like, I have, like, I could tap into our personal data.
+ I could tap into some public data.
+ Right now it is pulling from Mario's, his local server for the case.
+ So, so that, those capabilities are being built.
+ Like, that pipeline, if that's what you're worried about, it is being built.
+ It is, we are able to tap into different types of data.
+ And I'm trying to architect it in such a way that it is as flexible as possible.
+ The production, the production environment, how it operates in production is, is critical path.
+ Prior to production, we have a state, presumably there's a staging environment that we're deploying to.
+ We're also deploying multiple CI instances, right?
+ So, like, from a code perspective, within, like, a mono repo, okay?
+ We've got, like, EOS, and we're developing some new feature.
+ We push code to a feature branch in EOS.
+ Our CI picks that up, builds the entire system, and is running our test suite against that branch, that feature branch.
+ If the test suite passes, it's then deploying EOS to a custom endpoint called,
+ getbranchnumber.test.ci.sapphire.co, and you can click on that, and you can log into a brand new EOS instance
+ that is the full stack of the application to validate this new feature and validate it, didn't break any related stuff.
+ So, at any given time, we might have ten different feature branches building in CI, up to ten different feature branches being validated.
+ Once that's been through full validation, you would merge those PRs.
+ Those PRs would then go into the staging and production pipeline for deployment into the VIVE system.
+ So, all that needs to be completely automated, and any one of those systems need to be able to access KSO data or whatever
+ to validate test suite or validate end user functionality.
+ I would agree on that last part, as far as having a dev staging prod common practice that we definitely don't have the capability for right now.
+ Right now, I mean, the latest and hottest thing that we integrated was PRs, which is one little tiny piece of the bigger puzzle that we got put together.
+ Yeah, I mean, you mentioned, I mean, maybe I misunderstood what you said.
+ You only care about production, which I agree. I mean, that's kind of our end goal.
+ But, obviously, to get to a nice production product, I mean, we need alpha versions. It's not like our first iteration is production ready.
+ That we're running on a local Linux server, it does not satisfy any requirements past the lab.
+ You're right.
+ So, like, you know, that's sort of one. Depending on how complex our infrastructure is, Docker has a limited life as a infrastructural toolset, right?
+ Docker is, like, nice for development. It's, like, DX kind of centric. It doesn't necessarily scale well for cluster, large cluster deployments and things like that.
+ So, we could be looking at different infrastructural tools, i.e. Kubernetes, Terraform, et cetera, for production employees.
+ And, in fact, we know we have those requirements for clear already, but I would suggest they probably exist for EOS as well.
+ So, understanding how, when I say I don't care about anything by production, the production target is more important to me than the dev target.
+ But all these things have to work, right? Like, how you are able to deploy a full stack locally for development is important to me as well.
+ Like, ideally, that's one command, right? So, making new dev, git clone, project run, does everything it needs to do, and they've got a full stack running locally that is as close to the production environment as practical on their local machine or by remoting into, you know, a cluster of some kind if they need that much infrastructure.
+ I mean, it just seems to me that, you know, obviously before we can have a production product, we need a development product, you know, because it's easier, simpler, has less requirements.
+ So, presumably, that's a step on the way to a production level product, right? Right?
+ So, you know, it just seems to me that things like Snowflake or other services that aren't necessary for development product, but are necessary for production, maybe can be foregone until we're ready to get to production.
+ I mean, while, of course, always being mindful that, yes, in the future, we're probably going to have to use these things, we should probably be thinking about how much pain it's causing us to switch from whatever we're using in development to what we're going to need to use in production.
+ Presumably, right? But, you know, I guess that's, I'm just thinking out loud. But, to me, that's why, I don't, Snowflake is fine. You know, I don't have a strong opposition to it. It's just that, like, right now, it's like, I don't feel like I need it when I'm developing this product.
+ And there's obviously an overhead to learning how it works. And so, in my mind, I'm just like, let's just deal with Snowflake, you know, maybe not right when we have to deal with it, but maybe a few months before we have to deal with it.
+ And I think we're still a few months away from that, I think.
+ So, Phil, it feels like there's a need for both. Now, the timelines on which those converge seems like to be the main point of consistency here.
+ I would argue that the developer experience that you touched on is, well, I think we all feel it should share the same sentiment, necessary. We need to be able to spin up locally and test.
+ But the pipeline to go from test to production doesn't exist, regardless of how much we can do locally. And now, I don't think that it's necessarily an issue of whether, when we should do it or not, but how much in parallel we can do it.
+ Yeah, maybe that's a good way to put it. I think we can do something in parallel. Definitely. And to start satisfying these needs. Now, how much in parallel and how much in not, that's up for us to decide, I think.
+ And it sounds like you're on the side of we should get most of these capabilities done as soon as possible. Right?
+ We have to prioritize. But a top-level view of what this system will look like practically when it's done is important.
+ So, I mean, I think there's going to be two or three other, just foundational help desk and documentation. Right? Like, we can do these as black box diagrams right now, but they're all needed for this to be a legitimate product. Right? For this to be--
+ I mean, the features are also needed, right? Like, the functionality of the product, which I feel like is what we've been working on. Those are as needed for a production of a product. Yeah, that might be true as well. I mean, right?
+ Um, yeah, yes. I mean, obviously. Of course. Obviously. Yes, yeah. Yes. Yeah.
+ Um, it just seems like you want us to prioritize things, like, off I kind of see, but, like, support help desk. It seems strange to me to prioritize that for the actual functionality of the software.
+ But, to be honest, I don't have a lot of experience in production, so I will defer to your expertise if that makes sense.
+ As soon as we have a feature that we release to a user, right? Like, if we release it and we don't have support help, like, if there's no cross-reference, like, it either is a feature that's so easy to use and it doesn't have any hidden capabilities that it doesn't need help, which is ideal, actually.
+ Yeah, yeah.
+ But, in any sufficiently, yeah, sufficiently complex product, that's...
+ Is it a customer or a demo?
+ Customer.
+ Oh, what?
+ We're going to know before we release it to a customer, so you can follow what we're saying before...
+ Oh, what's the...
+ But, updating documentation is harder than writing it after that. It's like writing documentation now, which you think up-to-date, takes more time than just literally waiting until...
+ Well, and I'm not proposing writing all the content right now. I'm proposing knowing the frameworks that we have available for, like, what is the form...
+ What is the form and the structure of the help content that will be required to be deployed and where will that show up for the user, right?
+ You know, on the UI side of things, we have to address, like, just, like, what the nav structure is to make this kind of consistent.
+ And, again, in people's heads, there's probably some ideas. We have references to other tools that are enterprise-grade and whatnot.
+ But, like, we have to answer that. Top nav, side nav. Icons, no icons. Like, collapsible, full screen. I don't know. Dark mode, light mode.
+ These are all decisions. These are all requirements that either... If light mode, dark mode shows up for somebody, someone has hours of work around that, right?
+ Like, if we're writing custom, we're either using off-the-shelf themes and palettes, or somebody is, like, doing the work to tweak all our palettes so that we support late mode and dark mode.
+ So, all those little decisions end up having big implications. If we're piggybacking on, like, big frameworks where that's, like, built in and it's, like, a freebie, great.
+ But if we're committing to frameworks, we're picking dependencies which are going to have other implications for stuff we can do or can't do or the gaps we have to fill.
+ So, I would say, what are the triggers for priority here, then? Like, do we implement help desk when we get a customer or do we keep it in the back burner or, like, do we just scale it down back?
+ Based off what we have right now and the needs that we fulfill, plus the foresight of what we will need.
+ We're very lucky we don't have any signed contracts right now. Because as soon as we have a signed contract and somebody writes, like, a check or signs a legal agreement and has just burned $4,000 on lawyers, great.
+ Can you create our account today and let our team log in and start poking around? No. No. We have nothing to log into. There's no documentation to share.
+ We are going to figure out the requirements now that the contract was signed.
+ Oh. So, with our free time now, we set that up. Like, so that we can have that capability, right?
+ So, they might ask us, okay, we have off. Do some anomaly detection. We don't have that feature developed, which is something we told them we would.
+ But we can't give them anomaly detection until we have off.
+ But we can give them the pipeline to be developed. All you need to do is give us...
+ So, let's all just agree. We'll build both anomaly detection and off before we have a customer.
+ I think that's nuts. I think everyone's going to get up next.
+ Do we actually disagree with that? No.
+ That's what we're going to get up next, yes.
+ So, if we build off first and anomaly detection or anomaly detection, and then not talk about those two particular things, I agree that off is probably useful.
+ But, like, as a whole, just what's the approach to this?
+ Yeah.
+ Do you do system stuff first? Do you, you know, when we're creating a new project, do you set up your CI/CD first, or do you just start with...
+ I would argue...
+ Do you just hear talking with yourselves?
+ I would argue the CI/CD, while it's very important, can be developed in tandem or parallel with auth, which we don't have.
+ I think it will take, like, an hour or so.
+ It's not...
+ At an MVP level.
+ I don't think that, uh, yeah, it's not as much overhead to get the auth working.
+ If we were to just, uh, get that going, get a CI/CD pipeline going, stage prod, and then start developing.
+ Yeah.
+ One thing I will say that is relevant is all of this stuff assumes a pretty rigid project structure.
+ Uh, which we kind of still have to talk about, that's one of the main goals of this.
+ So, obviously, in any sort of CI/CD, um, we're going to want to know how things are deployed, and how that...
+ Yeah.
+ ...it's fine with auto-repo sessions.
+ I think we just, we said on the auto-repo, we don't have to go through this again.
+ Yeah, that's fine.
+ Yeah.
+ It's great.
+ It's great.
+ Cool.
+ The AI stack, yeah.
+ We can add on to it.
+ So, what is the stat, what is the status of the AI stack?
+ Like, can there, is there something that can be demoed right now?
+ I can demo stuff on synthetic data.
+ So, like, a chat interface, or what was...
+ No, not an LLM, but, like, other predictive maintenance models, fleet management, that sort
+ of thing.
+ We have...
+ Yeah, I have an LLM, a low-quality LLM, and he's run it.
+ Jasmine can run it.
+ It's connected to our net data.
+ You're able to query to net data.
+ So, create it and...
+ It's incomplete for right now.
+ My part is attached to his part.
+ We're working on our connection.
+ It is not yet complete.
+ So, what's the demo going to be when it's complete?
+ Question.
+ I think, maybe by Friday, I think the target at the end of the sprint is they're all connected.
+ Yes.
+ And then, presumably...
+ Chat in the base.
+ I guess your chat in the base LLM can then call the various tools.
+ Jasmine's front end will connect to my LLM.
+ They will be able to...
+ I don't want...
+ She's gone for three days.
+ Like, let's just do chat.
+ Let's just do chat.
+ The ontology wheel is...
+ I want the component version of the ontology wheel.
+ I don't want her doing integration.
+ Yeah, that's fine.
+ So, you can chat with an LLM.
+ The LLM is connected via NCP to the net data, but it can connect to something else if you want.
+ Okay.
+ It is also connected...
+ It will be connected to his tools.
+ And right now, I'm working on just bounding it.
+ So, it knows that it works for Sapphire.
+ You can ask it and stuff outside its domain.
+ And I would like to add a knowledge wheel.
+ And his tools will be connected to net data.
+ So, the UX there, from the front end, you can type chat how to do a tool call and do NL analysis on the real data that we have.
+ Exactly.
+ I could ask you right now.
+ And I tried it.
+ It's like, how many nodes are connected to net data?
+ It says, like, six are currently connected, three are not.
+ Which machine has, is usually most CPU, it's going to tell you.
+ Okay.
+ So, that's...
+ Okay.
+ And the chat UI, is that using the open web chat UI?
+ It's using the backend that is based on, or that open web UI uses.
+ Olama provides a backend that you can hit.
+ It's an agnostic web UI.
+ Okay.
+ So, what is the UI for the chat?
+ Right now, it's the terminal.
+ Yeah, right now, it's just...
+ But we can hook it into a web UI.
+ Yeah.
+ That'll be one of the finishing touches because it's just hooking it up.
+ Because we're not just like an API column.
+ So, everyone...
+ Yeah.
+ Okay.
+ All right.
+ Yeah.
+ So, that's...
+ And I tried three different models.
+ It even works.
+ It's not.
+ It's not.
+ Well, for the greater picture as far as OTS, CI/CD, and staging prod, there's no infrastructure.
+ We have no...
+ We have not decided where we're going to run these services yet.
+ Are we going to be, you know, purely get family?
+ Are we going to have containers running on AWS for staging prod?
+ Are we going to continue to host them on Purcell?
+ Or host anything on Purcell?
+ On Purcell.
+ No.
+ So, there's some organizational decisions that definitely need to be excited.
+ Okay.
+ Does getting to demoable version of this AI stack...
+ So, this has some custom models.
+ It's got how many MCP servers?
+ Right now, I have...
+ I've developed two, but then it's going to connect to this, so...
+ I can play that third one now.
+ Okay.
+ So, three MCP servers and connections.
+ Yeah.
+ Three tools.
+ Three custom tools.
+ Yeah.
+ Okay.
+ And then a web UI or it'll still be terminal...
+ We can make a web UI.
+ I can make a web UI.
+ Yeah, sure.
+ I'll give it.
+ Yeah.
+ But Jasmine push it up and was able to interact with it.
+ Like, has the web development.
+ Yeah.
+ But in the spirit of not bogging her down, we can use open web UI to be the chat interface
+ for this.
+ Yeah.
+ It's agnostic of what the UI interface is.
+ Yeah.
+ The backend interface is the same.
+ Let me get that point.
+ You and Jasmine already talked about, like, the data contact there.
+ So, she's using the same .
+ Yeah.
+ Okay.
+ I will say the thing that I kind of believe to be true on the edge here is that the--and
+ one of the reasons that Claude is just, I think, well ahead of ChatGPT is that code mode
+ is, like, the standard for coworker.
+ So, ChatGPT prompt LLM response.
+ That was phase one.
+ Then there was, like, prompt tool calls--well, prompt LLM tool calls response.
+ Mm-hmm.
+ We now have graduated to prompt code generation tool calls, code generation response.
+ Mm-hmm.
+ So, that last version is broadly, as I'm seeing it, referred to as code mode.
+ Mm-hmm.
+ And all that code generation is transparent to the user, right?
+ So, sometimes, if it takes a really long time, you can see more of the thinking prompts
+ and whatever.
+ But especially when you've got, like, multiple tools where data sets might need to be merged.
+ You can imagine there's a lot of data munging that's happening.
+ And rather than overload the context window with, like, bring all the data and then analyze it,
+ it's being very selective about which data it's bringing back, which data it's analyzing,
+ and how it's doing it.
+ We definitely want to support that in both the UI and our execution engine.
+ So, I want to just make sure everybody's kind of thinking about that.
+ Do we, but do we want to, because then at that point, like, the only question I have for that,
+ do we want to have the model of LLM be an API call to, or do we want it locally, like,
+ is that an issue?
+ Um, I, we, we should be supporting, I, I don't think the model we use right now matters.
+ It should be configurable on a per-account basis.
+ Okay.
+ Um, I think we can assume, we should use all the SOTA models that we have access to,
+ uh, because that is the furthest forward.
+ Like, we should not tie one hand behind our back with older limited open source models,
+ with the assumption that by the time, whenever we roll out, they will either have security requirements
+ that require us to plug their account into their LLM of choice, or we'll be able to deploy LLM,
+ open source LLMs that they can tie into our cluster, or they're going to be able to use the third party LLMs.
+ Like, right now, of the government systems we talked about, they are using anthropic and open AI enterprise,
+ basically, in government right now.
+ They don't, they don't love that, but, you know, Grok hasn't solved the problem.
+ And, uh, the open source ones are not quite, quite as good.
+ And, frankly, almost all the open source ones are Chinese companies right now, which bothers them.
+ Like, again, I think the data, the data, data provenance, sovereignty of it, I don't think is so much of an issue.
+ But, they just don't like that these LLMs are influenced by China.
+ Okay. So, by Friday, I show you one where it's configurable, where it's a local, and then another one where I could just give it my cloud.
+ Would that be?
+ Yeah.
+ It's configurable?
+ Yeah, I, I mean, I, I'm just, you should use whatever is most advanced and easiest.
+ So, like, I, like, I would, there's not, I don't, the value in us, we need to have.
+ We need to have open source LLMs running on the Sparks.
+ And, there are internal things that we need to do from a R&D and development perspective that we should probably keep isolated to that from a data security standpoint.
+ But, as far as product we're developing, like, we should be on the frontier with the LLMs.
+ So, as, as a general rule, the, the feature requirement, the requirements doc should say, the customer can specify that we use an LLM and we will have compatibility with the open AI chat interface for code mode or whatever.
+ And we have validated against X, Y, and Z. So, the paragraph of LLM requirements will start with the default.
+ They don't have to change anything.
+ And it's using source.
+ But if they need to bring their own, then we support that scenario.
+ So, we're, we're running on a, on a few different tracks right now.
+ So, I, I would say, for the purpose of the sprint, continue on, think, aim for the demo.
+ Like, we want to demo as much functionality as we can there.
+ I think the capabilities of having developed some custom MCBs and knowing, we're starting to learn what works, what doesn't, what are the efficient ways of doing that, I think is great.
+ And we, we can, we should have some debrief on that, ultimately, because there are probably some best practices that come out of, after having built a couple of them.
+ So, yeah.
+ So, we'll, we'll talk about that more.
+ Yeah.
+ And then, you know, like I said, demos, demos that are showing off new capabilities, it sounds like there's enough integrated in this that we've got something that is at least telegraphing requirements moving forward.
+ Yeah.
+ How do we, these artifacts are, uh, important.
+ They're really important.
+ And, and again, if, if the, if the acid test is, like, a new dev shows up, I don't want them taking days of everyone's time picking everyone's brain.
+ They need to read, they need to read the 10 page document to get started so that they have smart questions and can, you know, we can say, okay, here, now start working on this module or that capability or fix these bugs, and they get the big picture.
+ How, how do we, how do we, how do we move the ball forward on that?
+ Um.
+ Yeah, so, I mean, I, I think we're waiting on, on any one of a handful of different triggers to sort of occur.
+ How many triggers do we got in the, of the work right now?
+ Several.
+ Yeah.
+ There's several.
+ So.
+ Can I count them on my hands?
+ Some of those are contractual.
+ Um, some of those are, um, some of those are, you know, like, Trump is supposed, I, tomorrow is the last day for Trump to sign the, the cyber reauthorization.
+ Trump still hasn't signed that.
+ Oh.
+ Okay.
+ Oh.
+ No.
+ Many triggers.
+ He still has to sign.
+ He still has to sign.
+ So that unlocks $2 million for ultra development, which primarily that $2 million gets used to accelerate ultra development.
+ But in practice, like, it also acts as a trigger because like, you know, John, John can go raise a little bit more venture money against that $2 million cyber.
+ Right.
+ That's non diluted.
+ Um, so anyway, uh, yeah, now Trump may not sign it.
+ Uh, I don't know why he's waited this long.
+ Like, good God, the guys needed a win in the last week.
+ This was an easy one.
+ This was an easy one.
+ So, so why he's waiting?
+ I have, I have no idea.
+ He won't, he's not open.
+ Um.
+ But are all of those triggers that get signed with that one, presumably, if your contract can be signed on another one?
+ Yeah, it's like a free place, you know, a mental.
+ We actually don't have to do this without saying it's not going to sign something exactly to deliver it.
+ Uh, triggers to actually hire.
+ Let's see, are they all, are they all that?
+ Um.
+ Uh.
+ What are you, if you hire someone at DevOps?
+ That would be my favorite.
+ 80% of the conversation is just because none of us want to do this.
+ Well, yeah, I mean, there's, there's the DevOps, there's, uh, yeah.
+ Yeah.
+ I mean, there's a couple of, there's definitely a couple of gaps.
+ Uh, dev, pure DevOps is a little premature here too, right?
+ Like I think we can pick direct, DevOps is really like maintaining, maintaining systems in production.
+ Uh, we need a consultant on DevOps maybe now to help address, once we've hit a hard problem.
+ We also haven't hit a hard problem necessarily, right?
+ Like, like we have a web front end and we have some services on the back end.
+ Like we can map all this to EC2, you know, EC2 or whatever, Kubernetes.
+ Um, so like, again, the diagram level I don't think is overly complicated.
+ Maybe there's optimizations there.
+ And again, we just need to know directionally where we're going now.
+ The front end, we can build this full pipeline without any issue.
+ Uh, how it's connect, how, how systems are able to connect easily to data services.
+ Um, is an issue I think we need to iron out.
+ Um, and then how the back end runs in these various environments is a little more challenging and platform specific.
+ Like, by example, like Cloudflare is great for like, we can, we can push all of our front end stuff with Cloudflare.
+ What Cloudflare doesn't have is like, they don't have like EC2 equipment, right?
+ Do they have ECS?
+ Which is ECS?
+ Uh, your favorite one, Elastic Cloud Compute?
+ Or Elastic Cloud Service?
+ Yes.
+ Okay, like where you can just give it a container and it figures out how to run it?
+ No.
+ Well, so they have containers in beta.
+ Okay.
+ But their containers are like, Lambda containers.
+ Oh, so you--
+ They're not long running.
+ They're not, they're not like long running, running anything you want.
+ They only have like, they execute based on triggers?
+ Yeah.
+ Oh.
+ Um, basically, yeah.
+ So they have--
+ Just in terms of Cloudflare, I'm not married to one or the other.
+ Um, for getting just like, uh, I'm not saying we flesh this out entirely, but just so we know
+ which direction that we're going.
+ Uh, to be able to get this CI/CD pipeline going, my main goal would be, or a big win would be,
+ to have a staging area.
+ Uh, in which where, you know, when he pushes his code, he pushes his code.
+ Uh, and like, you know, the magic CI/CD pipeline happens and then we all agree on merging the PRs and then it gets pushed to the stage and then we can actually have like a working, viable product.
+ Right there, what was that?
+ And then everything breaks.
+ Yeah, everything breaks but we fixed it though, of course.
+ Should I be looking into AWS, Google Cloud Platform, Cloudflare?
+ For CI, the easy button right now is GitHub Actions.
+ Absolutely.
+ So, let's, like we can refactor stuff later.
+ Easily, yes.
+ Like, if we have tests, like CI right now is, I wrote some tests and we have 80% code coverage and I can run the tests locally.
+ Yeah.
+ And then we can just map those script commands into GitHub Actions and do CI in GitHub Actions.
+ Okay, I'll end the conversation there because once I get the CI working on GitHub, then we can tackle the next part.
+ So, like, less vendors, less vendors, the better.
+ Okay.
+ Um, you know, the IT stack now, we have Rippling, we have Cloudflare, and we have Google.
+ Uh, our dev stack right now is GitHub, Linear, ClearML, Codex, Cloud by end of day.
+ Um, so we don't have, we don't have cursor, uh, yep.
+ And we don't have, so we don't have dedicated CI system, but again, GitHub Actions provides that right now.
+ Yeah.
+ And then for target hosting, we have Vercel, but it seems like we're generally moving away from Vercel.
+ As we move towards, like, more product-like versions, any part of the long-running processes is fairly compatible with Vercel.
+ They're starting to also have a Cloudflare.
+ Yeah.
+ Um, it's mostly for serving.
+ Yeah, isn't Vercel a wrapper on Cloudflare, basically?
+ Aren't they?
+ Yeah.
+ Yeah.
+ Um, okay.
+ So, like, long-running services, and again, for all the long-running services, right, like, if we're running open-source stuff, it's like, okay, what's, like, who can we plug into for a cluster, a search cluster, right?
+ Or a Postgres cluster, or, you know, again, we can find vendors for almost all that stuff.
+ When we're running custom server code, that's a different story.
+ Yeah.
+ This whole business model is built on just Kubernetes itself.
+ Yeah.
+ Yeah.
+ So, like, I mean...
+ Yeah.
+ So, like, the AI stack right now, I guess, what are the custom services that are there?
+ Do you mean, like, models?
+ AI models?
+ Or tooling.
+ Or tools?
+ Well, it depends on the data center and the defense stack, or the fleet versus data center stack.
+ The defense one is the most fleshed out.
+ We have eight models that me and me are just trying to build that are, like, the AI capabilities.
+ I can list them for you if you want, but they're things like endurance prediction, platform classification,
+ and stuff like that.
+ But the data center ones are less fleshed out.
+ I think there's still more uncertainty over exactly what capabilities the AI stack will be
+ right in there.
+ Does that answer your question?
+ No, not really, but that's okay.
+ Does that answer your question?
+ Like, custom server processes that we're running right now?
+ Right now, run pot.
+ Which?
+ Run pot.
+ Run pot?
+ Which is kubernetes lite, or...?
+ I guess.
+ They do auto scaling for serverless.
+ They do auto scaling for serverless.
+ They do auto scaling for serverless.
+ They do auto scaling for serverless.
+ They also provide walk-run points.
+ So they're mostly used for, like, buck-todels.
+ I think they can scale up the demand in this way or for block-running changes.
+ Okay, so they're a vendor.
+ They're like Vercel, but for server processes.
+ Is that right?
+ Okay, I'm not familiar.
+ I'm not familiar.
+ I'll check them out.
+ Okay.
+ Okay.
+ Okay.
+ Okay.
+ Well, like I said, we've got to start on this documentation and these artifacts.
+ And I think across the fleet scenarios, the grid scale scenarios, and the data center scenarios,
+ all of them require off.
+ All of them require analytics.
+ All of these will require help desk and documentation to supplement whatever UI features we provide.
+ Okay.
+ When you say analytics, do you mean analytics about the system or analytics about the data that's getting fed in?
+ Those are two different things.
+ Okay.
+ Analytics about the system, right?
+ Like, any time a user experiences a crash, like, you know, front-end JavaScript exception,
+ we need an exception tracking service, right?
+ Like, I've used Bugsnag historically for a lot of systems, right?
+ And they've got front-end and server crash logging, which is analytics layer one.
+ Cloudflare has a thing called Xeraz, which is usage analytics.
+ I thought you were saying, like, raw data doesn't need to be fed in.
+ No.
+ Like, self-meditated.
+ On the data layer, we need a time series database that is a very general purpose service that we can ingest and query performatively.
+ So those are system level requirements.
+ And, you know, I expect we'll be running various versions of time scale databases.
+ Yeah, from everything I've been able to do, it's a lot of times.
+ Okay.
+ You mentioned at the start of this meeting, too, you wanted, what is it, like, a product, like, an EOS diagram that's basically showing the whole functionality.
+ That's the term you use when you get, just the product specification diagram.
+ Top, top, so, if you're, go to the weight board and draw a square that was EOS.
+ Yeah.
+ Like, let's do the next level inside of that.
+ Sure.
+ Like, start breaking down the subsystems so that everybody's, like, got all the subsystems that are going to be needed in their head, right?
+ So, I was just going to say, I'm happy to volunteer to get that done, maybe by the end of the day, tomorrow.
+ Okay.
+ Yeah.
+ If you draft that, and then you and I, if you want to clav on it, let's merge nodes.
+ Yeah.
+ Sounds great.
+ I can take the lead on the GitHub actions.
+ Yeah.
+ So, what do we have?
+ I mean, again, do we have tests?
+ Do we have tests?
+ I write tests for all of my code.
+ I'm sure we all do, right?
+ Mine has tests.
+ Yeah.
+ As long as everybody's writing tests in there, it'll make it a breeze.
+ So, test against model development or test against integrated, like, we have tests on the MCP servers
+ are custom.
+ Do you have tests against the MCP servers, or?
+ Oh, we're not interested.
+ So, no, not on the MCP servers yet.
+ But, no, the tests I have are just, like, model agnostic.
+ So, just, like, can I load a model?
+ Can I model anything else?
+ Okay.
+ Basic right now.
+ Okay.
+ So, if there's easy stuff to wire up, like, again, we haven't been writing a lot of, like,
+ pure application code.
+ Yeah.
+ And, like, the front end stuff, I mean, we don't have any front end stuff yet.
+ Exactly.
+ So.
+ Like, the length of my tests are making sure that the, like, you can't break the endpoints,
+ just rust built-in tests.
+ Yeah.
+ Nothing crazy, but tests nonetheless.
+ Okay.
+ If they're easy to wire up, again, we, there's lots of conversation to be had about, okay,
+ what's our, like, practices around test expectations, right?
+ That's right.
+ For right now.
+ And also, this is without having any, anybody, any clear direction of what the test should
+ be or look like or do.
+ I think it's an easy win because, one, I've been, I know how to wire my own tests.
+ Okay.
+ And then, going forward, we can say this is what it should look like.
+ Yeah.
+ Okay.
+ All right.
+ Cool.
+ You gotta get going anyways for training.
+ Yeah.
+ I was gonna kinda get tired of you anyways.
+ Oh, no.
+ Time not found.
+ Thanks for doing that joke.
+ I saw your disdain, right?
+ As you look at it.
+ Disdain has never crossed my face in my eyes.
+ I'm usually I'm cheerful now.
+ Did you say I'm hostile?
+ What?
+ Hostil.
+ Positively.
+ Oh, positively.
+ I thought you said hostily, dandy.
+ Like, that's perfect for you.
+ When did you send out that invite for Claude?
+ I feel like you did that, like, literally 10 minutes after you said it.
+ Huh?
+ The, the, the, the Claude, I, like, I didn't send anything out.
+ Oh, we didn't do it without even knowing.
+ Hell yeah.
+ What'd I do?
+ Um, the, the, the Claude, I, like, I didn't send anything out.
+ Oh, we didn't do it without even knowing.
+ Hell yeah.
+ What'd I do?
+ Um, the, the, the Claude, I, like, I didn't send anything out.
+ Oh, we didn't do it without even knowing.
+ Hell yeah.
+ What'd I do?
+ Um, the, the Claude.
+ What'd I do?
+ Um, the, the Claude invitation for the team.
+ I didn't do it.
+ I didn't send anything.
+ Damn, you did it in your sleep.
+ Wow, I think this is really neat.
+ I'm not pulling up here.
+ Oh, we didn't do it without even knowing.
+ Hell yeah.
+ What'd I do?
+ Um, the, the Claude invitation for the team.
+ I didn't do it.
+ I didn't send anything.
+ Damn, you did it in your sleep.
+ I didn't do it.
+ I didn't do it.
+ I didn't send anything.
+ Damn, you did it in your sleep.
+ Wow, I think this is really neat.
+ I'm not pulling up here.
+ Wow.
+ The grid works.
+ Wow.
+ Whoa.
+ That's beautiful.
+ Damn, why did, why did.
+ A live tracker of every power plant, every grid line, every data center in the U.S.
+ And Mexico and.
+ Yeah.
+ Canada and the Western Hemisphere.
+ It's not like you can go to like a data center here.
+ Whoa.
+ Does it show the substations too?
+ Yeah.
+ Substations.
+ Oh, it even shows the voltage lines?
+ Yeah.
+ Holy cow.
+ You're excited now.
+ Bro.
+ That's fucking crazy.
+ Lucas.
+ Are you looking at what I sent?
+ Dude.
+ Isn't that nuts?
+ Where'd you find that?
+ Tuck around.
+ Pooping and scrolling through Twitter.
+ Pooping and scrolling through Twitter.
+ Pooping and scrolling.
+ There's a protocol.
+ And there's a compliance reporter.
+ Sort of like a few logical flows.
+ All of this goes into like whatever their private network is.
+ For the actual cloud version that might not actually be their private network.
+ That might be the cloud deployment we talked about.
+ That's great.
+ Yeah.
+ That's what, well it's the target version.
+ For the services, these are some of the signal services.
+ Registration, storage, the SFUs are all just running.
+ The compliance proxy is just sort of our relay for how we're sending it to their archive system.
+ So this is sort of our architecture and then this is their piece.
+ So we should be agnostic for any of that.
+ The signal servers are sort of like the central kind of core service that everything runs on.
+ And then these are like the four pieces of architecture we need.
+ So they can provision that.
+ Or, well, yeah.
+ This is all with the private network.
+ So here's a big page for Redis Plus or for Pub/Sub, an object store in the enclave.
+ Do you like a more in-depth one or is this good, do you think, to like send them first, first overview?
+ Um, this is .
+ Um, some of these protocols are located on some of the lines.
+ So like the E2, E2, E2 messages, off tokens, like, hidden.
+ If that's all HTTPS, great.
+ If that's running some other protocol, uh, we should have some notes about what, what protocol imports.
+ Um, we're also kind of on the background.

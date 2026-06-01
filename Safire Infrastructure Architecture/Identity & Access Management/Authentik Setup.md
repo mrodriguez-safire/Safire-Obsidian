@@ -1,0 +1,5 @@
+Client ID
+2wF1mTvfWsDGHbuj4DSR7FyGbU4tIyJnu97UAoT4
+
+Client Secret
+uvrimvPZVDP9JHoq0yRvrI4RlcPFoZ2Wz2uKX1d08e0PsgetgQIhWB11vaCODT3WJexGAjiyWmUrmSm31oqmwUrAFnT15M7z1zqU2e3fkd1YftoZmWcFx6ZZNFxoYd2m

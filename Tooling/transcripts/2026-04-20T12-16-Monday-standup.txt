@@ -1,0 +1,810 @@
+ the practice list again. But in terms of some of the practices, we started using some tooling.
+ We started implementing some task planning, some backlog planning. We talked a little bit about
+ roles. I think we didn't do a perfect job on assigning customer roles, kind of CI roles, etc.
+ But I think that's an area we can improve. Any other thoughts just about moving into more of a cadence for these sprint cycles?
+ One week feels a lot better than one week. In terms of the time it takes you to wrap up on a project and then wrap down,
+ I do think the two week format helps keep that longer tail and keep people kind of in the zone for more days consecutively
+ versus thinking about demoing what's coming next. So I do really like the two week kind of Tuesday to Friday cadence.
+ I do agree. It also gives you more time to make it clean. I have to get it to work in five days, so if it works, it works.
+ Two weeks gives you a little bit more time to organize that.
+ I feel like for me, and I was one of the bigger offenders of this, but I feel like I kept adding issues mid sprint.
+ Obviously sometimes that's happening, but is the correct way to do it where 90% of the issues are on the Tuesday planning?
+ 100% of the issues.
+ So yeah, we can talk about a burn down chart. So the planning process at a high level is like, okay, create a backlog of all the stuff that needs to get done.
+ And not everything for a whole project, but enough stuff that you know is going to fill two weeks with whatever team you have.
+ Then you prioritize that list of backlog items. And what goes to the top of the list can be the most important feature.
+ You can also thematically say, okay, for this sprint, we're actually going to focus on shortest task first.
+ We're just going to do the stuff that's really easy to get done, and shortest task first is our burnization strategy.
+ In newer projects, and like earlier projects, risk first is a desirable strategy.
+ So we're going to move the highest risk, the things with the most question marks on them, we're going to move those to the top of the list.
+ Because that can yield either a lot more work, or we're going to have to rethink stuff, or whatever.
+ So I would say for each kind of product in general, the team should be thinking about what the prioritization strategy is for that sprint, and that should be shared at the team level.
+ And what the theme is for that sprint as well, right?
+ So the theme, I would say, is kind of built around whatever the deliverables for the end of the Friday show and tells are going to be.
+ Thematically, we're going for demonstrating an effective user story, or validating that we can integrate all these components together the right way, or, you know, again, it's very product dependent, but think about the theme for the sprint, think about what prioritization you're going to do.
+ So you've got this backlog list of, let's say, 40 items, you prioritize it according to what your overall strategy is, then you estimate it from the top down, and as you start filling out these estimates, you're like,
+ okay, we got halfway through the list, holy crap, there's no way we're going to finish all this, you don't even have to prioritize the rest of this stuff, you've got half a list, now you're like, okay, well, the team's going to start at the top, taking, pulling, rather than being pushed, the first couple of items, right, and you might have to break those down then further, but you know, from a planning standpoint, that's enough to consume all of the team's time for two weeks.
+ And then you basically tackle as much of that, but getting back to your question, you queue up, let's say, 100 units of work per the, per estimates, and then as you cross off a task, that goes to zero, right, so like, how much time are made, so you can do a plot, it's called a burnout chart, of 100 units of work, and then through the two weeks, as you tick stuff off, your chart does this.
+ Now, two things mess that up, number one, adding new features, ideas, whatever, so ideally, when you have that new idea, that new feature, that you really want to add it to the backlog, unless it becomes, unless it's critical to one of the main items, you should try to add it to the backlog.
+ If it has to be added to the thing, it's going to make your burndown chart go sideways, or even, worst case, your burndown chart's going to do this, right, you want your burndown chart to really, everything to be preplanned and just come down like this, but adding new features, the other thing is like, oh, we thought this was going to take an hour, and it took four hours.
+ Stuff just taking longer means your chart flattens out like that, so, yeah, you want to get to a nice, clean, linear burndown, where at the end of it, you're really close to zero.
+ Everything that doesn't go to zero at the end probably gets queued up to the top of the priority list for the next break.
+ Does that make sense?
+ So, I would say, like, last week for Aries, risk first.
+ It was a risk first prioritization sprint, because we're like, okay, we need, the risk is, we have ambiguous requirements, and if we're not, if the business team isn't on the same page with, the Air Force isn't on the same page with the internal team about what we're actually building, we have a big operational risk.
+ If we want to de-risk that, we're going to focus on the requirements and make sure everybody's on the same page there.
+ For EOS, it was a lot of, we had, like, kind of, we're in this prototyping stage and, like, validating, we can do AI connectivity, and that's a little bit of a risk first as well.
+ So, at some point, it definitely transitions into smallest tasks first, because we've got to clear a bunch of stuff off, or, like, critical functionality, because that enables a whole bunch of add-on stuff.
+ So, I think, another thing to think about heading into tomorrow is roles, and so, a little bit of a question about who the customer is, right?
+ So, in the course of the sprint, when a question comes up, it can, it can be, you can basically defer mid-sprint to, hey, we have to raise this with the customer or the product owner to answer this, do we prioritize A or B, right?
+ Because some of this, you can do as much pre-planning as you want, but on Wednesday or Thursday in the week, something, a small, little decision comes up, and you're like, oh, I don't know which way to go, and so, that gets bubbled up to whoever's wearing the product owner hat.
+ And so, tomorrow, we should try to do a better job of, like, actually assigning who the product owner is for each of the products as well, and so when those issues come up.
+ But, yes, end of day tomorrow, we should have a back, at least one backlog ticket with, like, checkboxes, and then a decent amount of those at the top broken out as sub-tasks, sub-issues, with estimates on them.
+ Let's talk about estimation for just a minute.
+ How many people have done, like, detailed estimation on projects before?
+ Maybe points.
+ Maybe points.
+ Okay, so you, you points, what style of points, do you recall?
+ Um, just using the Hibonacci sequence.
+ Hibonacci, okay.
+ I've just done, like, more, like, Gantt-style, like, mapping out everything that needs to happen and how long it's going to take.
+ Like, amen, like, time-based, like...
+ Yeah, yeah, how many hours I have versus how much support I can get, like, matching the two.
+ Yep.
+ Time-based as well.
+ Time-based?
+ Yes.
+ Okay, so, um, linear supports a variety of estimating strategies.
+ Um, so, uh, it's got, by default, it's got linear.
+ One, two, three, four, five, six, I don't know what it goes to.
+ Uh, it's also got Fibonacci.
+ I've changed it for our main, our main team right now to Fibonacci.
+ So, Fibonacci, as everyone recalls from CS101.
+ One, two, three, five, eight.
+ Thirteen.
+ Uh, okay.
+ So, so, roughly, roughly, how does that break down?
+ Um, so, I, I have a general rule, which is if a task is more than four hours, it needs to be broken down.
+ Uh, in my, in my experience, anything more than a half day of work, someone has just, sort of, done the hand-waving, it's a, it's a big chunk, right?
+ So, if, if we're doing a discipline, sort of, estimating process, I, my general rule would be if it's, if it's more than four hours of time, let's, let's break it down to sub-tasks.
+ Um, we should understand what a majority of that effort is, you know, 80-20 rule applies here, right?
+ Any task you break down, 80% of it is going to be somewhere, and you, you have this trade-off between effort and impact, and, so, detail, detail, detail.
+ Um, so, with Fibonacci estimation, I would say, roughly, uh, a five, we kind of went through this the other day.
+ Like, uh, a one is, like, an hour or less, a two is, like, two hours or less, a three is half day or less, uh, so, like, a three is, like, just under the threshold, fives are, kind of, like, a little more than a half day, and eights are probably about a day, a day plus of effort, I would say, right?
+ Um, so, kind of, kind of start with that as a guideline, so, eights need to be broken down, and, pretty much, fives need to be broken down into more detail.
+ So, our target is just only ever doing one, two, three's?
+ Uh, I mean, you can pull a 20, but, you should have some notion of how that 20 got built.
+ So, it'll be, like, a parent and then a child that has smaller sub-tasks that have smaller cost points.
+ So, linear, like, solve issues, um, well, eight's kind of the cap for any issue within linear.
+ Um, I guess you could probably fill in three form, but it's a select box, so you're selecting.
+ So, if you have something that is a torn eight, it needs to be a parent item and have, uh, smaller levels of effort.
+ So, we don't, I would say we don't want to see a lot of eights and fives.
+ Um, uh, we had a, there's a configuration option in linear so that a task without estimates either counts as zero or one.
+ Uh, and that's configurable, and it kind of has to do with how disciplined you are in actually estimating your work ahead of time.
+ Um, so, I think we, I think we said it's a one, it defaults to a one now, which gives us, if, if somebody skipped or forgot to estimate, it's going to default to a one.
+ But, we should, we should not lean on that.
+ Like, we should try to do, if we're doing estimating tomorrow for the purposes of, like, building up this correct backlog and having an accurate burn down, we should figure out if it's a one or two or three and try to assign it.
+ Uh, so the purposes of this sounding like a lot of work, I did, uh, what Mario had suggested of using Claude and connected it with linear on Friday, and I had not done anything in linear for the whole week because I was, you know, chaotic travel.
+ Literally just did voice to text and, like, just firehosed kind of what I did all week, and it organized it into tasks, subtasks, the only thing I didn't ask it to do was point it for me, but it was, like, incredible.
+ I was very impressed, so that's definitely an approach we can take, too, as long as we give it, like, the proper guidelines of timing and how to split things up.
+ Yes.
+ Was it hard to set that up, or pretty intuitive?
+ It was super intuitive.
+ Okay.
+ Cool.
+ It's like a default.
+ Yeah, you literally just pressed pad.
+ Yeah, so, so there's, there's two, uh, so to talk about linear a little bit more, there's two AI integration modes with linear right now.
+ No, it was kind of free.
+ So, there's a, there's a built-in AI chatbot, so you can just go in and chat with linear itself.
+ Um, we also have Claude, or Claude code and codex integration.
+ So, we're not really there for the most part yet, but, like, let's say a bug report comes into linear, you can go into the comments, say, at cursor, or at codex, or at Claude, see if you can find the cause of this bug.
+ And it will kick up a sandbox, it'll do as much work as you want around identifying that issue, tracing, stack traces, it'll guess or even fix the issue.
+ So, that, once we get into that Zen flow mode of using linear and using the AI, like, I think, I think it's gonna be awesome.
+ Um, and that's nice to have, but I think we're not gonna be able to take advantage of that a lot right now.
+ The other, I think, more relevant thing is linear runs an MCP server.
+ And so, you can go into Claude, I mean, I think the integrations in ChatGPT are just more awkward than they are in Claude.
+ But if you go into Claude, you go into connections, you can add the MCP server, it's gonna light up right away.
+ Then you can go in and just say, hey, connect to the MCP server, and, you know, as Jasmine just said, paste in a whole bunch of notes and say, create this as one issue, or break this into sub-issues,
+ and do estimates. Like, I bet Claude is really good at putting rough time estimates on stuff based on, again, you gotta give it enough level.
+ It has to have enough descriptive text in there so that it can get a gist of how complex it is, but I guess those estimates of 1, 2, 3s, and 5s, it's gonna do a pretty good job of it.
+ It seems like even though we're using Kibinashi, it's pretty closely related to the amount of hours as well.
+ Yeah.
+ Yeah, I agree.
+ Eight is like a full day, and then, yeah.
+ Yeah.
+ So, yeah, highly recommend everybody connect that MCP server. You have to do that on your own individual account basis, I think.
+ But if anybody needs any help with that, I'm happy to do it.
+ Okay, big picture schedule stuff for this week.
+ So, Danny is out sick today, so hopefully he is in tomorrow. I think we had moved in Aries planning meeting. We've now pushed that forward a little bit, because it's kind of a big meeting.
+ John is going to be in there. He wants to coordinate, because, again, he wrote the original contract. We've got, you know, Brent, who's working with contract adjustments. You guys have worked on the technical requirements, so we've got to just make sure everybody is on the same page there.
+ Tomorrow we have a luncheon word with Tim from Epic, which is the company that does IT.
+ Tim Cook.
+ Tim Cook.
+ Yes, Tim Cook.
+ Tim Cook will be in the building tomorrow.
+ Yeah.
+ Tim.
+ Tim O'Neil.
+ So, he's going to just kind of, among other things, we've got a bunch of stuff we're going to talk with him about strategizing and whatnot.
+ But he's going to talk about, just sort of, talk to the team about what CMMC level one and two is going to require, what kind of stuff's going to be happening.
+ We're moving, we now have Rinklink set up as an office service. We have some basic connectivity.
+ I think SaaS services are going to start getting connected to Rippling, so instead of, like, offing, you'll probably still be able to off with Google.
+ I'm not exactly sure what the flow is going to be in all the cases.
+ But what we're getting to is when a new employee gets hired, all of their accounts on Slack and Linear, wherever they need to be, are automatically created.
+ Conversely, when they leave the company, we have one click and they can no longer get in there.
+ Right now, it is manual provisioning on every SaaS and deprovisioning on every SaaS. It's a lot of work.
+ Having that automated is going to be a really good staff.
+ The second thing is that we're going to have, we need to have, one thing, and Mario, I know, we have a couple of these set up.
+ Internal DNS servers. We're trying to figure out, we need a primary internal DNS server.
+ When you are connected to the Sapphire VPN, for lack of a better word, you'll have access to a bunch of internal stuff.
+ So the LLMs that we have, like any sparks, any internal servers and whatnot, and CloudFlare, we have that now enabled through CloudFlare, and we're starting to light those services up.
+ We just don't have the DNS resolution. So we have mesh and tunnels, but not that.
+ Do we want to try to combine two of the sparks this week?
+ No.
+ We don't? Because we have those cables in the house now to do it.
+ No.
+ We're not going to allow them.
+ No.
+ I mean, why?
+ Yeah.
+ For one thing, to make our naming convention consistent, because we did designate that name to two of them, because they're the double sparks.
+ But that's a small one.
+ Yeah.
+ We got a lot more foundational work.
+ We got to get it knocked out first.
+ Eventually.
+ Eventually.
+ So anyway, all those internal servers coming together, everybody's going to have to run a CloudFlare,
+ a CloudFlare agent on their laptop. How many people have a VPN on their laptop right now?
+ Didn't you set up VPNs?
+ Yep.
+ What VPN are you guys?
+ Wirecard.
+ Was that a company? Is that a company place?
+ It was an ad, no. We're self-hosting right now. Which is why...
+ Well, I'm sorry. And that's VPN. That's not... Does that kick in? That's to connect to internal stuff.
+ Yes.
+ Okay. When you're at Starbucks, you have no additional protection.
+ It just encrypts your traffic and sends it through the tunnel.
+ But you're only using the VPN when you need to connect to something here.
+ Yes. There's no additional A thing.
+ Okay. So we also want everybody protected when they're at Starbucks.
+ Yes.
+ So the CloudFlare agent, it runs, it gives you...
+ Basically, it's using CloudFlare for DNS resolution and it's running everything over their network all the time.
+ And so your Starbucks traffic is better protected and kind of locks your system down a little bit.
+ Anyway, so that agent also is what lets you see the rest of the network and it's all automatic.
+ So the need for the VPN will kind of go away in lieu of that CloudFlare agent.
+ And also you could be using the zero trust methodology as well?
+ Yes. So I call it a VPN.
+ Although it is their zero trust gateway, basically.
+ Great.
+ So yeah, it's just a better disposition overall.
+ We also are going to be moving to MDM.
+ How many people are familiar with MDM?
+ Okay, so this is where basically everybody got company-issued laptops, but they were just blank, right?
+ So MDM is company-issued laptop and it's been pre-configured and it's connected to auth only against the internal auth system.
+ And IT can like push software to your machine, right?
+ So that means the new laptop, new, new, new staffers are going to have Slack, they're going to have linear, they're going to have kind of everything either ready to go or one click install.
+ IT can like push and pull, change core configs.
+ Those laptops are going to be a lot more locked down than they are right now.
+ For almost everybody here, the development team will have more flexibility than I would say general staff because developers have to just install a lot of stuff ad hoc.
+ But MDM will lock down general staff machines and let IT have observability, which is required, data access controls, which is required, logging, which is required.
+ When you say IT, like who's IT?
+ Epic, right?
+ No.
+ Yeah, so Epic is our managed IT firm.
+ So they, what that means right now is that they can control the Ubiquiti Wi-Fi access points.
+ That's kind of it.
+ But they're helping, they're helping roll out this stuff with Rippling.
+ As it turns out, Rippling has a great business strategy, by the way.
+ I don't know what their market cap is.
+ But they rolled out IT services, which is auth.
+ They've got MDM now, which includes provisioning.
+ I think they have it set up so like, like new employee gets hired, you can order a Mac from Apple.
+ Rippling will somehow pre-configure that and send it directly to them.
+ So it's like, white glove service of some kind, I think.
+ It's really smart of them to move out of like, straight HR into this, I guess, PEO category, which is what it's called.
+ Um, okay.
+ Anyway, so all that's coming.
+ Tim's going to give us more breakdown of that stuff tomorrow.
+ Uh, schedule-wise for the week, Lindsay and Magnuson, any big events, people's radars?
+ Nope.
+ Um, Gary's called tomorrow, Lunch and Learn tomorrow.
+ Um, John traveling for the majority of this week.
+ So, trying to just keep...
+ Lori also traveling.
+ Lori also traveling this week too.
+ Um, Al's also traveling to the Philippines.
+ Yeah.
+ Wow.
+ Um, no, I think that's it.
+ Okay.
+ So, I guess the last, let's say from my side then, um, I'm thinking a lot, so, uh, among other things, right?
+ I'm thinking a lot about productization and Sapphire having products and services in the market as soon as possible that we can monetize.
+ So, you know, some of, you know, when I'm talking to everybody about stuff in general, that's, that's one of my main objectives here.
+ And my lens, I guess, on, on how, how I'm thinking about things and why I'm asking questions.
+ So, like, with Zizia over the weekend, uh, I, I was bugging him on, on Sunday, Saturday and Sunday for stats about Ultra.
+ Uh, thank you, Zizia, for being responsive to those.
+ But, uh, you know, so, so, like, we're in this process where, in the context of Aries, we need to validate Ultra for transportability and capabilities and get all these metrics around and collected.
+ Um, but that track is a little bit independent of the question of, if Ultra actually works, how do we get it in the market, right?
+ And so, I, I'm thinking about, like, how we productize that today.
+ Um, and we have a, like, we have a supply chain for Ultra right now, which is, like, we've, we've chosen the best of the best components so that the tests perform at their highest.
+ Um, any battery company or any company that has varying types of electrolytes or different types of batteries has multiple skews.
+ So, from a commercialization perspective, I'm also curious, like, if we put the Ultra electrolyte in a lower cost hardware package, what's the price point on that and how's the performance different, right?
+ And can we be running that test parallel, potentially, to the, the test sequence that we are for, for Aries?
+ So, Zisha, that's sort of where some of those questions are coming from.
+ Um, and I've been putting, I've been putting comparative research together on the Mali cells and the South 8 cells and, and doing some of that.
+ I, I, I'm, I'm guessing there's more of that as well in Google Drive.
+ Um, some, some competitive research.
+ Yeah, yeah, so, um, there are not many, like, that we had access from South 8.
+ Um, we do have the Mali cells.
+ Um, usually when I do testing, I do, like, side by side, very long, very long testing.
+ Yeah.
+ So, whatever, uh, performance I get, I have a, uh, 10 per baseline I can, um, compare against.
+ Okay.
+ Okay.
+ All right.
+ Yeah, that, that's helpful.
+ So, so, expanding that sort of competitive research to include also pricing, uh, manufacturing scale.
+ There's, there's other, other stuff there.
+ So, uh, I think Tony is kind of approaching this now.
+ You know, he's helping, he's starting to work with Lori and putting, like, one sheets for all our stuff together.
+ Which is a business development effort right now.
+ But also, I think it lets us sort of understand where any of these products fit in a competitive sense.
+ So, that's one track that's happening on Altra.
+ With Clear and EOS, like, we have a Clear, we have a Clear customer for Clear.
+ So, we're building requirements around first customer there.
+ Um, for EOS as well, I think, uh, for, for now, like a, well, a more concrete customer for what we're talking about for initial scope is Amentum.
+ So, Amentum is a prospect.
+ Uh, we have a conversation with them.
+ We have relationships with them.
+ They run all the U.S. military bases around the globe.
+ That's their scope.
+ So, we talked last week about, you know, emulating the, the, the grid status or the open grid experience where you see the globe.
+ Uh, we can expand that to a specific customer, which is Amentum.
+ Which is, an Amentum person, Lori logs in on behalf of Amentum and sees the globe.
+ And all of the military bases, all of the U.S. military bases in the world are lit up.
+ And so, you can spin the globe and you can click into one.
+ And if we can get building level detail, we can color the building level with, if it's power generator, consumer, or storage.
+ Uh, and, you know, again, we can infer certain things about which grids they're on.
+ Oh, you're, that's a Pacific, that's a LAWDWP zone.
+ So, here's what your energy prices are.
+ Cause that's what everybody's energy prices are.
+ Uh, so there's a lot we can tell just by location.
+ And then we will work to fill in the gaps.
+ And we want to telegraph to them.
+ If they give us more data, we can give them more value.
+ It's kind of, it's kind of that simple.
+ Are we going to run into a security bottleneck?
+ Yes.
+ Like, very soon?
+ Yes.
+ I mean, so you're saying like this is our most near term thing.
+ It seems to me that that bottleneck is going to make this difficult to be a really near term.
+ So, uh, we can build a database of all the military US, all the public US military bases, right?
+ I mean, where they are, I think most of them, that's known.
+ But like, things like the architecture of the buildings and stuff like that, I assume is where you're going into that security issue, right?
+ Yeah.
+ So, some of them are going to be blacked out on Google Maps.
+ Um, but some of them won't be.
+ So, for the ones that aren't, we should, we don't have to map everything.
+ For demo purposes, we just have to have one location.
+ So, like an US unclassified sort of?
+ All unclassified, yes.
+ Yeah, yeah.
+ All unclassified.
+ Eventually, it would be able to access classified information.
+ But like, the first product is US unclassified.
+ I think we could just take that security thing down the road.
+ Okay.
+ So, we go as far as we can with public data.
+ And then for one location, i.e. the location, the base that Lori will demo in the next Emento call, she's going to know to drill down on San Diego.
+ Boom.
+ She's going to click San Diego.
+ Oh, here's the base.
+ We've got 20 buildings.
+ We colored them.
+ We can make, this could be the piece where like, we make it up.
+ Because we're going to fill in fake classified data, which we can do.
+ I have a question for this.
+ I don't know if this brings this user story.
+ So, should this bring this for EOS be more for, focus on user story for this, like, military basis?
+ Or should we stick with data science?
+ I have some question, comment regarding that.
+ Because I was kind of going down that road.
+ The last time that I had a call, which I think was about a week and a half ago with the Menta,
+ they said that they were going to connect with us in about three weeks regarding kind of who they thought they could connect us to,
+ that we would be good, you know, customers is the right word,
+ but it would be good to have a partnership with those specific people within Emento.
+ Have we gotten any response at all?
+ I don't know.
+ We don't know.
+ Okay.
+ Because I think that would give us directionally kind of what they're saying.
+ Do we build out something for them specifically?
+ Or do we just continue down the path that we're going, right?
+ I don't think we need to ask an either/or question point yet.
+ In the data center case, I think we can assume that every data center we would work with is going to have multiple locations.
+ And therefore that globe, the GIS level view is going to be required for any of our customers, right?
+ Like hopefully we're only dealing with customers that are big enough to have multiple data centers, right?
+ Like we're going to be in the top end of the market.
+ So there is a ton of work just on the GIS first view.
+ And I think this kind of drill down into more and more detail will serve us well from a priority standpoint and allow us to get to inside the data center eventually.
+ But like we have a security gap and access to real data gap, right?
+ So I think we want to just start the experience top down and then drill down and create as much value as we can at each high level layer as we kill the other.
+ So we can pull this of like the street address for every military base on the globe pretty much.
+ Building level detail, we just need to find one that we can get buildings and ideally what their functions are.
+ And if they have power storage and solar, that's even better.
+ And then we can figure out what experience to be created on that.
+ So it's a data center, again, it's sort of how you define data center, but it's really campus level view, which all data centers are on campus.
+ So that's kind of the, that's how we can craft a user story for this sprint.
+ I mean the sprint's only two weeks, so it's going to be a lot of work just to get that plumbing set up.
+ Okay, alright, that's a lot of monologue.
+ So, one more last thing.
+ Okay, we talked about some changes to the sprint schedule.
+ Actually, let's go around, we're going to do round robin wherever we're here.
+ And then we're going to talk about kind of sprint planning and the schedule for the week tomorrow.
+ But, yeah.
+ Sorry, round robin about like our typical, like what we're looking at.
+ Yeah, yeah.
+ The stand up for today.
+ Yeah, okay.
+ Like starting with me.
+ Yeah, today, you know, it's a pre-planning session.
+ So I'm going to start thinking about what many issues are going to be dropped in tomorrow.
+ I'm going to have a plug.
+ I'm going to do Jasmine about the EOS overall architecture.
+ We talked about how that's sort of incomplete.
+ And we're going to maybe.
+ That'll probably be a part of the description.
+ I would like to do something.
+ Yeah, you can join.
+ Anyone who wants to.
+ Except for Mario's.
+ I don't know.
+ Yep, good call.
+ Good call.
+ That's my plan for today.
+ Yeah, my plan for today is set up the Snowflake Give account.
+ Because I think the sprint I'm going to just like dive deep into Snowflake and escape abilities.
+ But yeah, definitely want to be with them because we kind of hash out through the story.
+ I'm working on OIBC integration for Clear.
+ So I'm trying to get his login right now.
+ Everything that Corey mentioned.
+ So I'm just going to meet up with him and Lucas and kind of help inform about the architecture
+ and also understand the diagram that he built out.
+ Aside from that, a lot of pre-planning and seeing what is like highest priority.
+ I know you said something about GIS.
+ So I'm already thinking in my head, is that something that I'm going to add on to planning?
+ So I might have some discussions as well about where the priorities are.
+ And then also, I've done a little bit of research this morning already on Snowflake.
+ I just wanted to kind of understand the problem that it's solving.
+ And then also talk to Lucas a bit about that just for my own understanding.
+ That's pretty much it.
+ Okay.
+ I'll be in Dallas looking at the system block diagrams that I have.
+ I think getting a better understanding of the systems will allow me to better plan.
+ In linear, the work that I'll take to fully flush that out.
+ And I've kind of been in task to do that to accomplish those for the next two weeks.
+ Yeah.
+ Okay.
+ Cool.
+ Cool.
+ Awesome.
+ Investor comms, NDAs, about us, one pager, and software audit still ongoing.
+ And then reviewing contracts.
+ Going over the Aries-Dallas diagram that we have going on and also making note of what components
+ we already have to get a prototype started to be connected.
+ Because regardless if we have the cells ready or not, we can see if the circuit works in general.
+ So, collecting all of our work last week into a presentation to align with Brent and John tomorrow.
+ And then meeting to make sure we're all aligned on our goals for this sprint for Aries.
+ Let's talk after this for like five minutes about that.
+ And I am working on getting that kind of view for graphics/one sheet things spun up for the Aries site as a shop.
+ Currently today I'm going to be trying to just kind of collect and unify information
+ because it seems like there's just lots of stuff and lots of different Google Drives and stuff like that.
+ So, I'm currently having my cloud run through Google Drive right now and collect everything I can.
+ And then also concurrently with that, over the weekend, Claude Design just dropped.
+ Which, Figma took a 20% stock dive right after that was announced.
+ And you can directly import Figma files into it.
+ So, I'm going to be exploring that and seeing if we can, how and what we can use that for in terms of both presentation design,
+ one-sheet design, one-sheet design and also these kind of more app-inspired infographics for both EOS and Aries.
+ Figma Dine.
+ Figma Dine.
+ Finally.
+ What's the pitch on Figma Dine? I'm interested.
+ Because I think from an execution standpoint, up until six months ago anyway, they had a great run.
+ But I haven't been in the tool a lot in the last six months, but what's the...
+ I don't want to derail, but I'll give a small snippet.
+ Jasmine, do you have a personal vendetta against Figma?
+ No, no.
+ I don't.
+ Oh, then I don't want to hit it again.
+ I just worked with designers and I remember, you know...
+ No, I'm totally kidding.
+ I...
+ But the overall, even prior to coming here, was that the designers were operating so slowly
+ in Figma.
+ And then, I don't know if this has changed, but Figma Make wouldn't actually let you import
+ your files into Figma.
+ Mm-hmm.
+ So, you had to have like two separate...
+ Basically, you could build software faster with code now than you can with Figma.
+ Figma is like such a pain and they are not...
+ All of their AI tool connectors suck so bad.
+ Really bad.
+ Like, and this is, again, working with designers day to day, like we would be so ahead of the
+ designs and it was unfortunate because the designers could not keep up with even the AI tooling
+ with Figma.
+ There's not even a way to like, apart from outside of cloud design, now you can, but like
+ before you couldn't upload Figma files.
+ Yeah.
+ Just like didn't know what to do with them.
+ Okay.
+ I would have to screenshot Figma files.
+ Yeah.
+ Or like export them as a piece.
+ Yeah.
+ I would literally just screenshot them.
+ So this isn't a, oh, you know what, we love Adobe again.
+ Oh no.
+ This is just still, still, but Figma is still not.
+ No.
+ Relationship over with Figma.
+ Okay.
+ Relationship over with Adobe.
+ New design is your best friend.
+ Yeah.
+ Claude design is our new best friend.
+ Okay.
+ No, I haven't tried Claude design yet.
+ So I'm just, I'm exploring it just, just now trying to figure out how to like, it's, there
+ are some quirks.
+ For example, Claude, it seems like Claude co-work doesn't know what Claude design is, which
+ I think is really funny because like I spent some time last week.
+ Right.
+ Getting our marketing assets into a Claude project folder.
+ But now I was like, hey, in that project folder, it's like, hey Claude, what's the best way
+ to like move us over to Claude design?
+ And I was like, I can definitely help you with that.
+ But first you need to tell me what Claude design is.
+ Yeah.
+ I was like, okay, well some project manager didn't talk to someone else at Claude.
+ But like there are ways that it looks like I can like import Figma files directly and kind
+ of redo that into a project file within Claude design that will then understand completely
+ our brand of design and can make assets from it.
+ Cool.
+ Okay.
+ Zita.
+ Sorry, I couldn't say that.
+ We'll need to adjust a second.
+ So I confirmed that our chamber here, we can go all the way down to 1970 C last week.
+ So I'm going to test ourselves.
+ We got one more catapult for 1970 C, probably this week.
+ Then I'm doing a lot of clean up.
+ Then we can see some space here.
+ And just checking on cell testing, make sure there's no phenomenal data there.
+ Yeah.
+ That's all for me.
+ Okay.
+ So I guess that's helpful.
+ So for Zija and for each kind of project team, like today, definitely be thinking about a confirmable milestone for two Fridays from now.
+ Right?
+ So on the next show and tell window, when we're done this next sprint, what do we know that we did not know today?
+ Or what can we do that we couldn't do today?
+ Right?
+ In terms of capabilities.
+ So Zija, this applies to you as well.
+ If you can think about that milestone or milestones for next Friday.
+ And then, you know, some portion of the tasking and linear should be reflective of that and be building up towards that.
+ But, you know, it can be one thing per project.
+ It could be three things per project.
+ It shouldn't be ten things per project.
+ These are not tasks that are done.
+ It's something that's kind of big and thematic in terms of, you know, a sprint level accomplishment.
+ So if everybody can kind of think about that today, socialize that.
+ It feels like at this point, we're breaking this meeting, we're probably going to go into breakouts.
+ Is that right?
+ Yeah.
+ Right?
+ So it's common areas break out, US break out, nuclear break out, potentially.
+ Wow.
+ That's Josh's favorite.
+ Yes.
+ Did we want to discuss the meeting time movement?
+ Yes, we did.
+ The last topic of today.
+ Okay.
+ So, I want to go through the, I want to go through an exercise.
+ So all in favor of moving these meetings to 9:30 in the morning, say hi.
+ Hi.
+ Hi.
+ I don't know.
+ I don't know.
+ I don't know.
+ Corey, put your hand down, all right?
+ Okay.
+ Okay.
+ So, okay.
+ So we have, we have, we have general consensus that that's directly where we're going.
+ Okay.
+ Logistically.
+ So.
+ 9:30 in the morning every day or three days a week?
+ Yeah.
+ That's a good question.
+ Okay.
+ So let's get all the, all the, all the concerns on the table are.
+ It's just laying out, guys.
+ If we reduce the number of day.
+ Okay.
+ Okay.
+ All those in favor of reducing the number of days for the full standup.
+ Okay.
+ So now there's a question about which days.
+ You guys, the remote team right now, you guys are out which day is the weekend?
+ Which days you work from home?
+ I always work from home Fridays and the other ones are flex every other week.
+ I always work from home Fridays and then, I mean, I haven't really chosen.
+ It kind of depends on the cadence of the team.
+ But I think I'm leading Tuesdays at home.
+ I mean, I can fix it.
+ Yeah.
+ I don't know if you, if you prefer to not be flex, but you know, right now I'm flexing.
+ Okay.
+ So if we're doing planning on Tuesdays, I feel like in person is like.
+ On Tuesdays.
+ Okay.
+ Um.
+ Yeah.
+ We could go without in person standups Wednesday, Thursday?
+ Monday, Tuesday, Friday.
+ Monday, Tuesday, Friday?
+ That sounds fun, Dave.
+ You don't want to do Monday, Wednesday, Friday?
+ Monday, Wednesday, Friday, and then every other Tuesday we start instead of standup.
+ I get you.
+ Tuesday, right.
+ Tuesday is a plan.
+ So I think, I think the Tuesday of the sprint start is critically important.
+ The more people we have in office, the better.
+ Yeah.
+ In general.
+ Um.
+ If that's the case, do you want to do Monday, Tuesday, Thursday, Friday?
+ Thursday is just like a touch and go.
+ I, that's how I used to have it at my prior company.
+ We had nobody Wednesdays and then we have Monday, Tuesday, Thursday, Friday.
+ Not saying, I mean, I'm saying that's an option too.
+ I feel like every time we say I'm going to get a touch and go, it's not a touch and go.
+ That's fair.
+ That's fair.
+ That's fair.
+ I don't know if this or just one group planning, though.
+ We actually need standups there, so people can break out and have their own meetings.
+ That's true.
+ Tuesday, Friday?
+ I'm good with Tuesday, Friday.
+ I think Tuesday, Friday, to me, makes sense, especially since we're doing the standup.
+ Although, neither Tuesday or Friday is a traditional standup.
+ Friday is a demo and Tuesday is a plan.
+ That's what I mean.
+ That's what I mean.
+ I mean, I feel like standup, but it replaces our traditional standup and then we just have
+ to do the series meetings recurring.
+ Yes.
+ That would be okay with me.
+ That sounds great.
+ And then, yeah, the actual standup standup can happen on a per project basis.
+ Yeah.
+ I don't know.
+ If required.
+ Are you saying just Tuesdays and Fridays, not three days?
+ That's my proposal.
+ Yeah.
+ Sorry.
+ State the proposal across the full two weeks.
+ So, yeah.
+ I like Tuesday and Friday.
+ Tuesday's the planning.
+ Friday's demo.
+ Do we have those in office?
+ I would say in office 9:30, but that's just coming from me, which we can debate.
+ And then, other team meetings can happen on a per project basis.
+ Flexible whenever you guys think is necessary.
+ I like that, personally, as one of the people who's the most objected to the time move.
+ I think that the Tuesday and Friday team makes a lot of sense.
+ So, Tuesday and Fridays, we definitely have meetings.
+ In person.
+ Yeah.
+ I feel like in person.
+ Oh.
+ In person.
+ To me, I usually do demos on Friday.
+ Oh, that is true, yeah.
+ That's just my argument.
+ I think it's fine if it's not in person on Friday.
+ I don't think it needs to be in person on Friday.
+ Yeah.
+ But Tuesday planning.
+ Tuesday planning, yeah.
+ Yeah.
+ Absolutely.
+ Yeah.
+ I feel similar.
+ Yeah.
+ In my mind, I was imagining a show working remote on Fridays.
+ But I can move that if we really want.
+ But I feel like it's gone smoothly.
+ Yeah.
+ Plus, if you're demoing.
+ Yeah.
+ I think the demo.
+ Friday is demoing from home.
+ I think it's fine.
+ Can we do Tuesdays?
+ Okay.
+ If Tuesdays are in person day, if we start locking that in, what time should we start?
+ What's practical?
+ 9:00 or 9:30 is fine with me.
+ Yeah.
+ I think it's just the one day.
+ The one day.
+ Yeah.
+ I feel like that's the one.
+ 32 days.
+ Great.
+ Well, I would have a hard time even on that hour.
+ Okay.
+ So theoretically here, no in person stand-ups Monday, Wednesday, and Thursday.
+ Yep.
+ That's what sounds like.
+ Yeah.
+ I mean, we can do it per project.
+ I feel like, I think between our project areas, I feel like it'd be helpful for us to
+ all be in person another day.
+ But I don't necessarily know if that needs to be the same day as CES.
+ Okay.
+ Cool.
+ And you can be here 9:30 on Tuesday?
+ Yeah.
+ Yeah.
+ Feels like every day is kind of a lot.
+ Okay.
+ I mean, this is a lot less meetings.
+ Yay.
+ Yay.
+ It's a lot less, right?
+ So I mean, like, well, I guess I have a question about on the, like, Monday.
+ Like, this meeting is sort of like, hey, this is what's going on during the week.
+ I would almost say that there's like a Monday night, like a touch and go on Monday that is
+ this.
+ It's kind of a stand-up, not really a stand-up.
+ I mean, like one meeting that like unifies us or lets us like, that'd be fun.
+ I think it's still good.
+ You know, my observation from four weeks ago, these meetings are really important for
+ everybody from sort of like a social and cultural basis.
+ Yeah.
+ So, you know, I don't want to, I don't want to disrupt that.
+ So I want to make sure we have enough.
+ Yeah.
+ I wouldn't go to none, like all team meetings a week from like five to zero.
+ You know, maybe just do one on Mondays and we can, you can always like adjust.
+ It's not like we're presenting this and stuff.
+ Yeah.
+ So we're doing Monday night also.
+ Monday, Tuesday, Friday.
+ Yeah.
+ Monday, Wednesday.
+ We just said we wanted to do one, just like a meeting a week that everyone is involved
+ with that like, yeah.
+ It's kind of like touching dates for like the first date.
+ Tuesday.
+ So it's just like a way to get everyone together.
+ Kind of.
+ Yeah.
+ I think a little bit more than the same word.
+ Yeah.
+ Tuesdays are really kind of deep planning.
+ Right.
+ And like, yeah, I mean, I think we're, lunch and worms are tend to be, we now have a practice
+ of it happening on Tuesday.
+ So if we know maximum in office day is a Tuesday, then that's good to build on.
+ Yeah.
+ The Monday, listen, Tuesday is like a deep planning day.
+ I think having a Monday touch and go helps prepare for Tuesday.
+ Like whatever our planning is, that would be kind of touch base with everyone.
+ We're not coming in on Tuesday like it's a Monday.
+ That makes sense.
+ I mean, I'm trying to keep a Monday meeting at 10:30.
+ Yeah.
+ We can always change it or amend it.
+ And we're generally in agreement that it's like a shorter touch and go.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ And then we keep on, and we're using stand up five every day.
+ Right?
+ Yeah.
+ So everybody's still doing that.
+ We've got that.
+ Cool.
+ Okay.
+ Okay.
+ So, so slide for just team powwow Mondays.
+ Tuesday.
+ And by the way, Tuesday is only one day out of every two weeks that's intense planning.
+ Right?
+ So the subsequent Tuesday is like, hey, we're halfway through.
+ It's a mini planning.
+ Let's like group.
+ Let's see.
+ Let's see if our burndown chart is doing this or doing that.
+ Right.
+ And trying to get that back under control.
+ And then Fridays, we got the big demo at the end of the two week cycle and then the
+ mini, mini sync up.
+ Okay.
+ All right.
+ So I'm going to just kind of jot all this down and push it.
+ And we'll have like a little mini counter and less meetings.
+ And Fridays is still 1:30 or Friday?
+ Yeah.
+ Okay.
+ Just double checking.
+ Because you said Monday is 10:30.
+ I think, yeah.
+ I think Monday is 10:30.
+ Okay.
+ So Tuesday, Friday is 9:30.
+ Yeah.
+ Sounds good.
+ 9:30 demo day on Friday.
+ Yeah.
+ Yep.
+ What?
+ Should we keep this?
+ Monday night?
+ Then I don't have to get up at 6:00 two days.
+ Count the point.
+ I have to stay up later.
+ You can stay up later if our meetings are at 10:00.
+ You guys got a different schedule.
+ I don't have to get up at 6:00 two days.
+ I don't have to get up at 6:00 two days.
+ Count the point.
+ I have to stay up later.
+ I don't have to stay up at 6:00 two days.
+ I don't have to get up at 6:00 two days.
+ I don't have to get up at 6:00 two days.
+ I don't have to get up at 6:00 two days.
+ I don't have to get up at 6:00 two days.
+ All in favor of Josh being reasonable?
+ I just plan to keep my normal, which is always Friday and then I flex every other, so not in office Tuesday, it will always be on office Tuesday since that's our plan, so it's not Tuesday.
+ Yeah, I would say, I would say generally like Mondays, Tuesdays, Mondays in office are generally good just for clean, quick kickoff, fresh start, so Wednesday, Thursday, Friday.
+ Okay, all right, that's all I have.
+ I do have a question to stop over, this is no great financial system, has there been, because I know during the offhand, John mentioned that there was supposed to be a second round of funding in the month of April, it's not the 20th of April.
+ So many days left.
+ There's like 10 days left, guys.
+ Are you asking, are there any updates?
+ No updates yet.
+ All right, go so, as soon as we do.
+ Okay, I promise.
+ I will throw a party, there will be a cake.
+ How about pizza?
+ How about pizza instead of cake?
+ Fine, whatever you want.
+ Thanks.
+ Actually, take it back, sushi.
+ Okay.
+ No!
+ I'll take that as a yes.
+ All right, breakouts.
+ All right, thanks everyone.
+ Do you guys want to break out now or do you want like...
+ No, we should do it.
+ Yeah, I say no.
+ We're all excited.
+ I can feel this energy.

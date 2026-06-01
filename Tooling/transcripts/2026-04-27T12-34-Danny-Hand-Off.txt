@@ -1,0 +1,1620 @@
+ Why do we take another one?
+ So I think it's in line with the cold weather program.
+ Yeah, you made cold weather program.
+ So what, but then these dials are not special settings.
+ So they probably are.
+ Yeah, so let me just go through the explanation.
+ So in this battery pack, there's actually two bricks.
+ This brick and battery pack.
+ Oh, this is the Boston Andex.
+ Yeah, yeah, yeah.
+ So if you look here, these are four connected in parallel.
+ OK, so this is like 1, 2, 3, 4, 5, 6, 7.
+ And then actually, I think it's 7S HP, maybe.
+ Or actually, I'll take it back.
+ I think it's actually 14S 4P.
+ Whatever it is, there's a configuration here.
+ Hell yeah.
+ Well, the SoC is like a function of like--
+ Yeah, but that means it like has something that like converts.
+ Yeah, yeah.
+ So I'm pretty sure this is a 14S.
+ And it looks like it's a 4P configuration of 18650s.
+ 18650s typically for like power-ish energy cells are around 3 amp hours.
+ So you could do the math to figure out.
+ The math is nominal voltage times S-count times capacity times P-count.
+ And then that gives you your total energy.
+ OK.
+ So now this thing.
+ Like I was saying, Sapphire seemed to have partnered up with Spectra Power a long time ago to make the sheer thickening electrolyte cells.
+ So a long time ago, before ZJ even started here, they were commissioned to do this dog battery thing.
+ I think this C2ARC stuff used to be called CAPS or X-CAPS.
+ Extreme, cold, something, performance system.
+ Yeah, just like a little--
+ Just the X.
+ Just a baby X.
+ OK, OK.
+ And then capital letter CAPS.
+ OK, OK.
+ You could probably look it up.
+ There's references like in random places, but it's a cold weather variant of the battery.
+ And so what Spectra Power did is they made a bunch of pouch cells.
+ And with those pouch cells, they put 14 in series and I think two in parallel.
+ So it's a 14S2P configuration.
+ I believe they're NMC formulation.
+ So same voltage range, 2.5 to 4.2 volts per cell.
+ And they CAPS and take the shit out of them.
+ And they probably like spot welded like nickel strips on there.
+ And what they did was they removed these from the BMS.
+ The BMS, we'll show you at the other facility, but there's a big one over there.
+ And it's just like ultrasonic or, I don't know, somehow it's-- or spot welded onto this board.
+ And what they did was they cut off all the connections and they redid the connections to the pouch cells that are in here.
+ So the next steps are to test its like capabilities in terms of like performance.
+ So if you looked at like-- I would personally go with my test plan, not Zeech's.
+ But the way that it works is you take DCIR, DC internal resistance.
+ Okay.
+ This is to see the lay of the land of the pack.
+ And you're also going to log each part of the like parallel string.
+ The reason why you're going to look at the parallel string is because like there's a number that represents the whole pack.
+ But there is actually also a number that represents each peak count.
+ And you can map each individual resistance.
+ So ultimately you'll have a plot with 14 resistance points on there.
+ And you'll see some-- usually you'll see some waviness to it.
+ Depending-- that depends on the like design architecture.
+ Basically it shows you like, oh, maybe the beginning has a higher resistance pathway or the voltage pickup for the analog front end is in a spot which is maybe like closer to the core of where current flows through.
+ Does that make sense?
+ It does-- this test plan though you said you made and it's--
+ Yeah, it's referenced somewhere.
+ I think it's a reply on Slack to Zeech's because I wasn't a big fan of it.
+ But you can Google it.
+ It's all-- it's pretty standard.
+ So DCIR, three capacity runs.
+ A capacity run is like probably C over C over 2 or C over 0.5 or sorry, C over 5.
+ And what you're going to do is you're going to just charge it or charge it, whatever.
+ It doesn't matter.
+ Choose a side.
+ And then what you're going to do is do like a C over 2 or C over 5 pull.
+ Discharge it all the way till you reach 14-- no, no, never go to 0.
+ Never go to 0.
+ But 14 times 2.5, whatever that number is.
+ Because that's like your minimum voltage.
+ Yeah, yeah, yeah.
+ It's probably like 35.5 or something.
+ Oh, so 2.5 volts is the lowest.
+ 2.5 is the lowest you should typically go.
+ And it's based off of like data sheet information.
+ Oh, that's the NMC chemistry?
+ Uh-huh.
+ Okay.
+ So a lot of these data sheets here for 18, 650s, 21, 700s, whatever, they actually tell you their method of doing like how much energy is in a cell.
+ I highly recommend following that.
+ So when you do charge, you're going to do constant current and then you're going to transition to constant voltage.
+ Now, constant voltage, technically you can charge like that forever.
+ Yeah.
+ You'll never reach 100%.
+ So what they typically do is define a cutoff current, which is going to be C over 20.
+ That's pretty industry standard.
+ So it's not C over 20 of a cell now.
+ It's C over 20 of this thing's capacity.
+ One, it's energy, but it's capacity.
+ So if this ends up being like 20 amp hours, your C over 20 cutoff is once the current reaches one amp, stop charging.
+ That's considered full.
+ And then you're going to do a C over two or C over five pull all the way to 2.5 volts per cell, whatever that expansion is to 14.
+ And then, you know, that integration is how much energy that's in there.
+ Okay.
+ So usually we do three of these things just to see like there's no wonky behavior in my capacity change because it should be for the most part pretty consistent.
+ Okay.
+ Finally, in most situations, because this is, I'd also do this for like an EOL or acceptance test.
+ I also do like a drive cycle to it.
+ So like there's some sort of mission profile.
+ It's basically like currents and times or whatever.
+ I would run that and see how its performance is in more dynamic situations versus like steady state situation.
+ This one doesn't really have it.
+ So I would probably admit it.
+ And then finally finish up with another DC IR check.
+ The reason why you do a final DC IR check is you want to see if anything weird has happened from the beginning to the end.
+ That's why I like to flank them with DC IRs.
+ So I can see like, did anything bizarre happen?
+ Like especially drive cycle things where maybe I can see like, oh shit, why did the resistance of sub block four all of a sudden jump up drastically?
+ And that tells me something's wrong inside.
+ And ultimately, I would cease for the test.
+ Now the whole purpose of all this is to see if this thing's safe to use in the dog.
+ And then eventually, Maury probably wants to see if it can operate at cold temperatures.
+ Yeah.
+ So that's why there's that thermal chamber that meets next to the cycler.
+ Because you would do the same thing.
+ Yeah.
+ But in Egypt.
+ Exactly.
+ Exactly.
+ So you have leads coming out of this.
+ So you'd have to have an umbilical cord.
+ So that's kind of like the test side.
+ There's also the electrical interfacing.
+ So in the electrical interface, it runs this guy.
+ These are probably your power connections.
+ These are your signals.
+ I'm assuming it's CAN right there.
+ I believe it's CAN because it came with...
+ Hey, you need only three wires, but...
+ Yeah, yeah.
+ I think it's on my desk, but...
+ Okay, so you just have to find a way to fly out power to wherever.
+ And you saw the size of the contacts are pretty big.
+ So I would use that to judge how much...
+ Be careful.
+ Make sure that doesn't touch the disease.
+ You'll have a bad day.
+ I think figuring out the electrical connection and the signal connection is no big deal.
+ Okay?
+ I think it's...
+ You'll eventually figure it out.
+ You know?
+ It looks like a DP...
+ Some kind of weird D-sub.
+ Yeah.
+ Is it custom?
+ Yeah.
+ I don't know.
+ I don't know.
+ But there's some sort of different D-subs, so you can probably buy it.
+ We could do a reverse Google image search.
+ Yeah, yeah.
+ We'll figure it out.
+ A lot of D-sub connections, like you can buy crimp terminals.
+ You could just use, like, a four-hit crimper and then they push into the housing.
+ You can do that with normal D-sub.
+ Yeah, normal D-sub.
+ This one's got two massive ones.
+ Yeah, so I don't know, but that needs to be figured out.
+ The hard part is actually the communication side.
+ Like, everyone's getting all these pieces of motion, but how the hell are you going to talk to the battery?
+ Oh.
+ So, one of the things that's missing is a DBC.
+ It's the database file for CAN.
+ Yeah, it's how you translate it from the raw CAN frames to actually what the hell does this CAN frame even say?
+ Right.
+ So, it's the decoder wheel.
+ How DBCs are defined is usually links the CAN ID of the CAN frame.
+ There's a payload section of the CAN frame.
+ And from that payload section, it defines how long it is.
+ Like, oh, maybe this is 32 bits long.
+ Okay.
+ And it also says where each signal is referenced at.
+ Yeah, in the bit set.
+ But do we think it's possible that, well, the DBC is coming from the BMS, right?
+ Maybe they kept the same Spot the Dog stock BMS on here, right?
+ Yeah, I'm fairly certain they did.
+ So, do we think, is it the same DBC on every Spot the Dog battery?
+ More than likely, it's a similar one.
+ But, the catch is that Spot the Dog doesn't need a DBC to know this.
+ Yeah, it can decode it all.
+ It's for us.
+ Yeah, it's only for us.
+ So, the thing is, to do the testing, you need the DBC to even understand what the hell it's saying.
+ Because there needs to be things that are mapped to, like, voltage, current, temperatures, whatever.
+ So, the DBC is necessary for this.
+ Here's the next one, the control side.
+ How do you control this?
+ So, typically, there's a heartbeat signal that you have to send.
+ Like, you can have your computer spoof the signal.
+ Basically, any CAN tool.
+ I've only used, like, Peak Can Explorer.
+ Yeah.
+ Peak Systems is the one that makes it.
+ The other one is Vector.
+ I've used Canalizer.
+ You can send whatever messages you want.
+ Yep.
+ You define the ID.
+ You define what the bitmap looks like.
+ And then you define the frequency at which you send it.
+ Yep.
+ So, a heartbeat needs to be sent over here to keep it up.
+ Typically, the heartbeat is also a state request.
+ So, you're going to say, hey, go to, like, maybe it's in standby state.
+ Go to transition to drive state or whatever state that's in there.
+ And then, what it'll do is it'll probably turn on its FETs.
+ Which then will let you be able to move current in and out.
+ I actually think that's the hard part of it.
+ There are reverse engineering from Spotify.
+ Hopefully, you don't reverse engineering.
+ It's actually really hard.
+ No, I know.
+ That's going to be a pain.
+ It's really, really hard.
+ So, I put wires in, like, you know, small little, a 26 gauge, enable copper.
+ Then, you plug it in.
+ Put the--
+ I wouldn't even go with just--
+ So, there is an adapter board for it.
+ Oh.
+ I have--
+ That fits into that connector.
+ Yeah, so let's--
+ Oh, good.
+ We got the mating connector.
+ Yeah, so let's--
+ Even better.
+ I don't think the connector--
+ Yeah, but I don't know if it could do the power that you need.
+ Why would they give us a mating connector that--
+ It's probably, like, um, I don't think it--
+ I don't know who it's from.
+ I doubt it's from Boston Dynamics.
+ They probably don't even want you fucking with a dog battery.
+ Yeah.
+ Yeah.
+ So, I have no clue where it's from.
+ But, anyways, here's all the materials.
+ These are, like, separator, separator.
+ They're, uh, cathodes, anodes, a bunch of junk here.
+ But this is kind of more proof that these are custom cells that were specked, basically,
+ by sapphire.
+ I don't know if it's sheer thickening electrolyte that's in there or not.
+ I don't know what the hell it actually does.
+ But, I think the documentation points to an NMC chemistry.
+ It's, like, graphite and some nickel, cobalt, oxide, whatever.
+ Okay.
+ Okay.
+ So, any questions on this stuff?
+ So, those cells that are taken out are just the original spot the dog cells,
+ and we don't really have any use for those?
+ Correct.
+ Unless you want a remake spot.
+ I love a remake spot.
+ No, I mean, those are probably just standard.
+ Okay, let's go to the--
+ I'll show you the tools that it came with.
+ Did he say that?
+ Oh, did he say that?
+ Yeah.
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Did he say that?
+ Yeah.
+ Did he say that?
+ Did he say that?
+ Yeah.
+ Did he say that?
+ Yeah.
+ Did he say that?
+ Yeah.
+ Basically.
+ Okay.
+ So.
+ This here.
+ Oh.
+ So there is a canned dongle.
+ So this is canned to cereal.
+ I see.
+ I see.
+ But I don't know if you have to run NI software for this.
+ Oh, national instruments.
+ Oh, true.
+ They do that.
+ Yeah, yeah.
+ Here is the adapter board.
+ So if you look here.
+ Oh, there it is.
+ Yeah.
+ That means that's a component we can get.
+ Well.
+ Yeah.
+ And that's a custom manufacturer.
+ But.
+ I hope not.
+ But then it probably comes over here.
+ So.
+ Can like typically it's like two and seven that are.
+ For can.
+ I forget.
+ I think two is a smaller number.
+ Therefore, it's opposite.
+ Can hide.
+ And then seven.
+ Yeah, you can look it up.
+ It's easy.
+ Differential pair.
+ So I'm not too worried about it.
+ Yeah.
+ You can scope it out.
+ You can probably see what goes to what.
+ And then like, you know, the power.
+ The power traces are pretty chubby, right?
+ Yeah.
+ So maybe it can do.
+ I feel like it could.
+ But it says here like.
+ This is probably for short protection.
+ Because of.
+ Yeah, that makes sense.
+ Yeah.
+ It says like 10 gauge 24 amps max.
+ So 24 amps times.
+ Pack voltage.
+ Yeah.
+ Like 48.
+ What is that?
+ How many watts?
+ It's in the thousands.
+ Is it?
+ No.
+ Wait.
+ 24 times 48.
+ That's in the thousands, right?
+ I feel like it's in the thousands.
+ Well, let's see.
+ Because like 48 is basically 50.
+ It's a thousand.
+ It's a thousand.
+ Yeah.
+ Okay.
+ So I think that's probably more than enough.
+ That's not bad.
+ Yeah.
+ I think it might be more than enough to.
+ That's a horse power right there.
+ Yeah.
+ It is a horse power.
+ So maybe this can do it all.
+ It says it can fit 10 gauge in here.
+ So.
+ I think the dog battery is probably like.
+ Oh wait.
+ More information about this kit.
+ So that came from where again?
+ That came with that stuff.
+ Yeah.
+ Okay.
+ From which company?
+ Spectra Power.
+ Spectra Power.
+ Okay.
+ So you could probably talk to them.
+ They might have a DVC for it.
+ Uh.
+ If you search the Google Drive.
+ Nader had this report from a long time ago.
+ That talked about.
+ Something called.
+ Combat.
+ Utility.
+ That's probably.
+ I think.
+ It's maybe an interface that someone had made to control the battery.
+ The dog battery.
+ Combat.
+ Utility.
+ That.
+ Utility.
+ It's.
+ It's a.
+ A.
+ Program.
+ I am hoping.
+ So.
+ I would.
+ I did.
+ Search for it.
+ I didn't find anything.
+ That'd be sick.
+ That would be cool.
+ Make everyone's lives a lot easier.
+ Almost.
+ Too easy.
+ Almost.
+ Too easy.
+ Ha ha ha.
+ Ha ha ha.
+ Oh.
+ But Danny's monitors are small.
+ It's not about the size.
+ Small.
+ What?
+ These are.
+ These are.
+ These are adequate.
+ What are you talking about?
+ These are 2040's right?
+ No.
+ They're 27.
+ Oh my god.
+ Oh yeah.
+ Yeah.
+ 27.
+ Okay.
+ Compat.
+ 20's a big one.
+ Yeah.
+ So this is like.
+ I think it's this one.
+ There's a.
+ Maybe it's this guy.
+ Line item.
+ You see the X caps thing.
+ Yeah.
+ Yeah.
+ Maybe it's this one.
+ There's some stuff.
+ I thought you said it was called combat utile.
+ Or it's reference as combat utile.
+ It might reference it here.
+ I just did a search for it.
+ Oh yeah.
+ Oh I see.
+ That's why you're emphasizing.
+ That.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ Yeah.
+ Like the completed pack will undergo comprehensive testing using newer pack testing systems and
+ external monitoring via combat utile.
+ Software to validate performance metrics.
+ There's one with like pictures.
+ Is it combat utile something that already exists or we would make like we were supposed
+ to make combat utile?
+ I don't.
+ I think it already exists.
+ There's another dock with pictures of it.
+ But I don't know where it is.
+ So CLM, UTIL.
+ It's just like combat.
+ Maybe like.
+ We don't dispel it's special.
+ We don't dispel it's special.
+ There's something from Nader where there's, maybe it's.
+ Oh, extreme climate asset protection system.
+ Oh, that's what Xcaps means.
+ Yeah.
+ I'm sure if you go through the dock, so there's something with, there's like a, I don't know,
+ spectra power.
+ Is it all one word?
+ I think it is.
+ This is crazy.
+ There's so much info in here.
+ Yeah.
+ Too much info.
+ I just spent a little bit.
+ I haven't dug deep enough in here to really understand what's going on.
+ Which folder is this in in the Google Drive?
+ I'm just doing a random search.
+ Is this a spectra power folder?
+ Don't try to load it in here.
+ Yeah.
+ Maybe like.
+ Maybe it was a slide deck.
+ Honestly, guys, I don't really know.
+ That's all right.
+ It's somewhere in here.
+ But what we're supposed to be looking for?
+ I'm just doing a random search.
+ I'm just doing a random search.
+ Is this a spectra power folder?
+ I'm just doing a random search.
+ Is this a spectra power folder?
+ I'm just doing a random search.
+ Is this a spectra power folder?
+ I'm just doing a random search.
+ Is this a spectra power folder?
+ I'm just doing a random search.
+ Is this a spectra power folder?
+ I'm just doing a random search.
+ Is this a spectra power folder?
+ Yeah.
+ Maybe like.
+ Maybe this is a slide deck?
+ Honestly, guys, I don't really know.
+ That's all right.
+ It's somewhere in here.
+ What are we supposed to be looking for?
+ I don't know.
+ What are you looking for?
+ The util.
+ Oh, like more information on the util?
+ Yeah, the combat util.
+ I'm going to ask.
+ Yeah, what else could it be?
+ Who's to say?
+ I don't know.
+ Like, it's somewhere.
+ I just don't know where.
+ I don't know.
+ I don't know.
+ Like, it's somewhere.
+ I just don't know where.
+ I don't know.
+ What else could it be?
+ Who's to say?
+ I don't know.
+ Like, it's somewhere.
+ I just don't know where.
+ What else could it be?
+ Who's to say?
+ I don't know.
+ Like, it's somewhere.
+ I just don't know where.
+ Where did you put it, man?
+ Oh, this is for Lori.
+ Well, I don't freaking know.
+ I don't know.
+ I can't find it.
+ Ah.
+ I thought it was going to be...
+ We had to find it in the Google Drive.
+ Yeah.
+ I'm sure it's in there somewhere.
+ I just don't know exactly where.
+ Anyways.
+ Any questions?
+ That's kind of where I'm at.
+ But the hard part isn't the software.
+ It makes sense.
+ The hard part isn't the software.
+ So we can do modeling.
+ I've done some reporting.
+ I've done some reporting.
+ Yeah.
+ I don't know.
+ I can't find it.
+ I can't find it.
+ I can't find it.
+ I can't find it.
+ I can't find it.
+ I can't find it.
+ Right.
+ It makes sense.
+ I can't find it.
+ It makes sense.
+ It makes sense.
+ It makes sense.
+ It makes sense.
+ It makes sense.
+ It makes sense.
+ I guess the hard part is really the software so we can do modeling.
+ I've done some reverse engineering on Canvas.
+ Because like obviously, especially for automotive, you don't get the DVC ever.
+ You'll get like standard stuff like DTC codes and everything.
+ It's really tough.
+ Because like there's like maybe, I don't know.
+ I don't know.
+ Because like one of the problems is like for like accelerator pedal position or whatever.
+ Yep.
+ Like it's kind of easy.
+ You just push the pedal.
+ And you can see.
+ And you'll see two signals go like this to the other side.
+ And you're like, oh that's the pedal.
+ Exactly.
+ And then I'll just map it myself.
+ Some stuff is really easy.
+ Is there a way to do whatever.
+ So obviously spot the button right now.
+ Can you read its own battery?
+ Yeah.
+ Can you close the same, you said like DVC, but like whatever configuration file is always
+ talked about.
+ No.
+ Can you pull it off or not?
+ No.
+ Not easy anyways.
+ Yeah.
+ It's interesting.
+ But my way of going about this right now in terms of how I'm thinking about it is,
+ remember how I was saying like stick some 26 gauge wire in there, some enamel wire,
+ and straight up sniff the bus while it's going on in Richmond?
+ Yeah.
+ But you've got to be able to decode it.
+ Yeah.
+ I mean, because there's a bunch of hex.
+ That's fine.
+ I mean, there's a bit of analysis that I've done before.
+ So you can start to separate them and try to find patterns.
+ Like temperature doesn't change instantaneously.
+ So as the spot dog gets hotter and colder, you'll see a pattern in there that can be taken
+ out.
+ It's just tough because like in DVCs, there's two things that are applied to a signal once
+ it's been converted from linear text or binary to decimal.
+ Yeah.
+ Which is, it's called a factor.
+ So it's a multiplication.
+ Yep.
+ Whether it makes it big or small.
+ And then the offset.
+ The offset just moves it up or down.
+ So typically they don't want to waste a bid for a sign.
+ Yep.
+ So they're unsigned.
+ Yep.
+ And so that's what the offset does negative numbers.
+ Yeah.
+ I'm aware.
+ Yeah.
+ But it's really a bitch talking.
+ It is a bitch.
+ It is a bitch.
+ This is going to be the worst case scenario.
+ So it's like, you don't know if a message only has one signal in it or if it has a bunch
+ of signals.
+ And then the other part is, even if you figured all that out, how would you know what the heartbeat
+ command is to stay awake?
+ And that's the other part.
+ Like especially with periodic signals, those are the ones that I find the easiest because
+ if they're happening every single time, then you know.
+ Yeah.
+ You could put an inline device in there that breaks out the CAN bus because it's a bus
+ architecture.
+ Yeah.
+ And you could sniff to both sides.
+ Because I'm sure you'll see like maybe you hit the power button on the dog and the dog
+ just starts pumping out the heartbeat signal and you're like, oh, there's a change here.
+ Yeah.
+ Okay.
+ Okay.
+ So that is going to be a challenging problem.
+ Yeah.
+ In terms of--
+ There's already something out there that can already do it because like, there's a doc
+ that Nader was able to like look at stuff or enable that.
+ He must have been able to.
+ Yeah.
+ Yeah.
+ In terms of, you know, timelines of Lory's managing and I'll just reach out as well.
+ I haven't, I haven't really looked into C2R.
+ This, all this information, you guys are just like random shit that we're looking at for
+ just like five minutes every month.
+ Yeah.
+ Yeah.
+ But like do you know, I guess maybe this is their question, like, Lory's responsible
+ for it, right?
+ Like, or do we have to be proactive?
+ I like that we gotta be proactive.
+ She's been the one that's been proactive on it.
+ Yeah.
+ To try to keep it moving along because it's, ultimately these things need to go, these assets
+ need to go to Alaska in winter time.
+ Yeah.
+ And they have to function.
+ So yeah, they have to function.
+ And so like, yeah, there is time now, but winter is just--
+ Winter is just scared about it, right?
+ Winter is coming.
+ Winter is coming.
+ Yeah.
+ Winter is coming.
+ I'm scared about it.
+ Monthly reports go on through it.
+ We just need some dragons.
+ That's good.
+ We might steal our dragons.
+ Spoiler alert.
+ So let's say we solve the problem, we get into the can, we test the battery.
+ If the battery is just a shitty battery, we can't lose it.
+ Or we get to the next step of testing the cold weather, if it doesn't work in cold weather,
+ then potentially we have to, I don't know, go feed guns here.
+ Maybe it's a thing where you just report your findings.
+ Maybe it could do that as well.
+ Yeah, I mean, I really hope it's that, because if so, we can report whatever.
+ It depends.
+ I mean, that just seems to be the approach that our company is taking.
+ It's probably best for Justin to look at the .
+ Yeah, but the contract is going to say the same thing as the area.
+ It's going to explicitly say, like, the battery needs to work.
+ Yeah, right.
+ Like, that's what the Congress says.
+ I mean, that's what the Congress says.
+ Oh my gosh.
+ They don't care.
+ That's a little bit of a different thing.
+ Yeah.
+ I mean, that's what the Congress says.
+ Oh my gosh.
+ It's just like, oh my gosh.
+ They don't care.
+ Wow.
+ That's a little bit of a different thing.
+ I mean, I really hope it's that, because if so, we can report whatever.
+ It depends.
+ I mean, that just seems to be the approach that our company's taking.
+ It's probably best for Justin to look at the .
+ Oh my gosh.
+ It's just like, they don't care.
+ Wow.
+ That's what they're kind of saying.
+ Yeah.
+ More recently, they were like, no, you actually have to do what the contract says, but only
+ what the contract says.
+ Yeah.
+ So, like, if it says it works, then they got to make it work.
+ It doesn't specifically say it needs to work.
+ It has to do exactly what the contract says, basically.
+ Yeah.
+ Yeah.
+ Okay.
+ Yeah.
+ Yeah.
+ We'll have to do it.
+ Yeah.
+ I know.
+ Well, I mean, it says like, prototypes testing.
+ Yeah.
+ We tested it, and it's a prototype.
+ More than likely, this spectral power thing, I don't think this can work.
+ Well, it's like, you know, we probably specify the cells, like how they're built.
+ Because spectral power isn't in building packs.
+ They're in doing cells.
+ So, it's more than likely it's not going to work at full test.
+ But if it's a reporting play, like you tried something, and it didn't work.
+ That's okay.
+ Maybe.
+ Maybe.
+ Maybe.
+ Maybe.
+ Yeah.
+ Yeah.
+ Okay.
+ So.
+ Anyways, I haven't been getting into the C2 Arctic, because I feel like, you know, the areas
+ is pretty far behind.
+ But we're going to have to figure out something on a period of some of these, right?
+ Whatever it is.
+ Yeah.
+ Whatever it is.
+ Because it's not really understood what exactly this we thought.
+ Yeah.
+ Okay.
+ Fine.
+ So, there's that.
+ Any other questions for C2R?
+ I feel like I'm good.
+ It'd be helpful to go to the other building at some point.
+ Well, you definitely should.
+ Why don't we go now?
+ Yeah.
+ Okay.
+ Let's go.
+ Next thing is, what do you call it?
+ I know.
+ Larry's.
+ Larry's.
+ Wait, wait.
+ Larry's.
+ Yes.
+ So, are you just talking about all that testing in terms of the equipment we need?
+ It doesn't see.
+ I got that.
+ I'm talking to the battery cycle.
+ Yeah.
+ Okay.
+ And each part of the test, okay?
+ Because we're all talking about C rates.
+ Yeah.
+ So, whatever the C rate, if it's one C, that means one hour.
+ If it's C over two, that means two hours.
+ So, that's what you would do.
+ Oh, because half the current, double the time.
+ I'm thinking you're using either a DC load or a DC power supply and you set it to just
+ be like current, constant, constant.
+ So, the cycler does both.
+ Yep.
+ Oh.
+ The cycler does both.
+ You set it to constant current?
+ You can set it to constant current, constant voltage, constant power.
+ Yeah, but...
+ You could do drive cycle so it can be programmed to like transition.
+ Oh, you can program this?
+ Yeah.
+ It's just like...
+ These are programmable.
+ So, on these units, the NHRs, on the display, it has simple functionality.
+ It could be constant power, constant current, constant voltage.
+ Right?
+ Yeah.
+ So, you can do that.
+ What's the interface look like to program it then?
+ I don't know.
+ Wait, is...
+ Let's figure it out.
+ Well, my point is that I've worked with industrial machines like this.
+ Yeah.
+ And they work typically over like Telnet.
+ Something super old.
+ Yeah, yeah.
+ Which is fine by me.
+ Do you have like, Stippy Command stuff?
+ Yeah.
+ Yeah.
+ I've done it.
+ It's not that bad.
+ Okay, hold on.
+ It's not that bad.
+ Sending it a little like terminal.
+ Yeah.
+ Let's rewind a little bit.
+ So, the company...
+ Have you used Putty before?
+ Yeah, Putty.
+ That's what I used to actually...
+ Putty.
+ Yeah, when you're sending it a little...
+ Minicom, PicoCom is the way because you can program Python to do it.
+ But anyway, I digress.
+ Yeah, Putty's fine.
+ Putty, man.
+ What are we, 1990s?
+ It is so old school.
+ Okay, so let's rewind a little bit.
+ That Cycler is made by NH Research.
+ Yeah.
+ I don't know what...
+ I got the data sheet on it.
+ They're located in Irvine.
+ I used to work with them a lot.
+ Yeah.
+ They've been bought out by NI, National Instruments.
+ So, you'll see all their literature turn from like, name, blue font to the NI green shit.
+ I think there's some software for it, but there's some interface...
+ Like, for instance, like, the AeroVironment AV Cycler, they don't come with their own software.
+ The software was made by AVL, a different company, FYI.
+ AV is different than AVL.
+ So, there might be separate software to drive these, what's it called, Cycler?
+ Yeah.
+ I'm not too worried about the...
+ As far as programming them, I've worked with very, like, where there's no manual, all we get is a terminal, and that's it.
+ So, I'm not worried about that part, really.
+ The connection interface on these machines, they're Anderson...
+ They're either EBC or ABC 350s, I think.
+ Yeah.
+ It's a Euro-style, like, it's a Euro-style low-voltage connector.
+ Wait, when we say low-voltage, or...
+ For me, low-voltage is 5 and below.
+ I think it goes up to 120 volts or something.
+ Oh, yes, low-voltage.
+ Something like a truth or whatever you're saying.
+ I was about to say, anything above 5, that's high-voltage.
+ So, the company...
+ No, no.
+ 1.8 is...
+ Actually, 1.2 is core voltage.
+ Exactly.
+ That's what I'm saying.
+ The company is called Anderson Power.
+ Okay.
+ Yeah.
+ Right.
+ They make the SVs.
+ Yeah, they do the SV family of connectors that a lot of people use, right here.
+ They're, like...
+ You know, you could connect them.
+ Oh, this is not close.
+ Oh, we're going real deep now.
+ We're going to be crimping ourselves, huh?
+ We're also wire to wire.
+ So, there's SV connectors here.
+ They look like this.
+ They're using the forklifts.
+ Oh, yes.
+ I've seen those from, like, really high credit.
+ Yeah, yeah, yeah.
+ Exactly.
+ They're cool because they, like, you know, they'll arc, and then they'll swipe and clean
+ off the surfaces.
+ Oh, sick.
+ But then the other one was the...
+ It's either the...
+ I think it's the EBC?
+ Right here?
+ Oh, wow.
+ So, this is a Euro battery connector.
+ It's Euro.
+ On the machine, it's either this side or this side.
+ I forget.
+ But you've got to find...
+ I think it's male on the machine.
+ There is another part.
+ Yeah, I think the terminals are male.
+ There is another standard called ABC.
+ American?
+ Yeah, it's American.
+ But it's slightly different.
+ They do not mate together.
+ They're compatible?
+ Just look at the NHR spec sheets, and it'll say what the connection interfaces are.
+ For this crimper, you remember that big, heavy, like, $7,000 or $10,000 crimper?
+ It crimps the lugs out here.
+ Oh, that makes sense.
+ Okay.
+ But you're also going to need to probably crimp these small lugs.
+ They do Vsets.
+ Got it.
+ Because, like, typically you want to do, like, a Kelvin arrangement, so you don't get the
+ wrong voltage measurement.
+ I guess I'm wondering Kelvin.
+ Temperature?
+ No.
+ No idea what you're talking about.
+ Kelvin is the idea of, like, you have two connections here that do where current moves
+ through.
+ Now, most devices measure through where the current moves through, and the voltage gets
+ impacted by it.
+ But if you have another set of leads, that current doesn't flow through.
+ Oh, yes.
+ You have a more accurate measurement.
+ So there's coaxial Kelvin measurement, which is, like, through the middle.
+ Like, you know the little, like, battery tester thingies that you saw over there?
+ Yep.
+ Those are Kelvin-style.
+ But what are we actually measuring on the current?
+ What you're measuring is voltage.
+ It goes to, like, a high-resistance measurement circuit.
+ Okay.
+ So you're measuring the voltage on a non-current path.
+ Uh-huh.
+ Exactly.
+ Exactly.
+ Interesting.
+ Yeah.
+ I know it's in, but it is...
+ Yeah.
+ You can look up, like, Kelvin...
+ Does it go accurate?
+ Well, no.
+ I get why you want to do it.
+ Okay.
+ But, like...
+ How it actually works?
+ Yeah.
+ How do you...
+ Oh, because you get a voltage...
+ Oh, because it's really high resistance.
+ Yeah.
+ Oh, okay.
+ Essentially, it's not in the current.
+ It's barely in the current.
+ So you would measure it here instead of through the lower one.
+ Yeah, yeah.
+ I'm following.
+ Yeah.
+ It's just like your multimeter, you know?
+ It's a high impedance pathway.
+ Oh, shit.
+ And, like, a pre-charged circuit.
+ Oh, my gosh.
+ Um...
+ It is used...
+ Yeah, so...
+ For terminal sensing, this is kind of like...
+ This is where the source is, right here.
+ Yep.
+ And then this is your voltage measurement.
+ Yeah, like...
+ Um, okay.
+ Anyways, this is kind of showing, like, a shunt variation of it.
+ Yeah.
+ Like, the resistor here is a shunt.
+ Yeah.
+ Anyways, okay, cool.
+ So that's the interface there.
+ I don't know how you connect.
+ Can you probably connect to separate?
+ It probably doesn't go to the machine.
+ Yeah.
+ Maybe it does.
+ I don't know.
+ Easy enough to...
+ But you could definitely go like this.
+ That's what's cool about it, is you can at least do C over 5, you know?
+ Do the map, put in what the constant current is, and then do a discharge.
+ Yes.
+ I mean, for one of the...
+ One thing that's really nice is we have a whole bunch of ESP32, so we can have them connect
+ to the network and send either RS-485, RS-232, we can have a Ducan.
+ I'm not too worried about that part.
+ Cool, cool.
+ We can have a web UI.
+ Yeah, I don't know what the connection is.
+ Should we go to the other place?
+ Let's do it.
+ Yeah.
+ We're going to have to go back here.
+ We have a lot of...
+ Oh, it's lunch order time.
+ Lunch order time?
+ You know, you got 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14.
+ So it's probably 14S.
+ The other thing that can help you out is, like, if you look at the resistors here.
+ This one, this one.
+ This one, this one.
+ This is like 14.
+ This one's kind of like hidden.
+ I don't know.
+ Where is this one at?
+ Side?
+ Maybe.
+ Nope.
+ No, it's not.
+ No, it's not.
+ Yeah.
+ This one's lived somewhere.
+ I think I found it once, but whatever.
+ Oh.
+ Anyways.
+ So this is the BMS.
+ This is why I think, like, they just removed this and ultrasonic or spot welded new stuff
+ on there.
+ And that's for Spot right there?
+ No.
+ That's from Spot.
+ Yeah, that's from Spot.
+ So this is Spot's enclosure.
+ Oh.
+ Oh, this is the original one.
+ This is a different one.
+ So.
+ Yeah, they probably fucked up.
+ Oh, I've done that before.
+ Yeah, I think they fucked up in production.
+ Oh.
+ Boston Dynamics.
+ Yeah, and they put a jumper in there.
+ Who did?
+ What about it?
+ But I guess it still doesn't matter.
+ It doesn't matter.
+ No, it doesn't matter.
+ It doesn't matter.
+ We're not using this anymore.
+ Wait, so do we think we can just hook this up to the battery and then read like this?
+ Well, the battery already has one of those in it.
+ Oh, yeah, right.
+ Yeah, yeah.
+ Where did I put my dress?
+ Hold on, look.
+ I thought it was in your hand.
+ I thought it was in your hand.
+ I saw it.
+ Okay, what are they using to hold this thing?
+ Oh, they're just using an ST.
+ Okay.
+ Oh, I see.
+ Yeah, an STIC.
+ Okay, so that's the, this is as far as I know about the dog stuff.
+ There's some dog cells over here.
+ Probably some drive boards.
+ Yeah.
+ Wait, hold on.
+ What'd you say?
+ Electrolyte was shooting it?
+ So the rest of the cells are here.
+ This is the other half of it.
+ Yeah.
+ I'll just use, so I like these.
+ They're insulated tools.
+ Thousand volt.
+ Nice.
+ That way I don't use any like conductor stuff on here.
+ Yeah, that's a good idea.
+ Yeah.
+ Anyway, so this stuff here, that's it for the dog stuff.
+ Oh, this is huge.
+ Oh, didn't you know the tips off of these is by any chance?
+ Oh, you know, I think there's a reason to buy some.
+ Okay, cool.
+ Or we might have some.
+ We might have some, but we haven't planned.
+ There's like a bunch of random cells we're out, so just be careful.
+ Yeah.
+ Well, let me just put this right there.
+ Put it.
+ Yeah.
+ We might have to buy.
+ That's fine.
+ We have like a whole list of stuff we were going to buy.
+ It's not that expensive, but to like get out a lot more.
+ Yeah.
+ And it retracted, and of course, it's not.
+ Oh.
+ Is this over here?
+ Oh.
+ What is it?
+ It's an inverter charger.
+ I think it's on.
+ Hmm.
+ Weird.
+ It's like we need one of those.
+ Yeah, we also have, look at this stuff over here.
+ We don't need an inverter anymore.
+ Wait, did you?
+ This is a DC to DC looks like.
+ Possibly.
+ There's also some dally, parallel.
+ Okay, we'll figure it out.
+ Yeah, this is a DC to DC.
+ This is a DC to DC looks like.
+ Possibly.
+ There's also some dally, parallel.
+ Okay, we'll figure it out.
+ Yeah, this is a DC to DC.
+ Go get them.
+ Okay, so there's four of these camera systems on tripods at various heights.
+ This one seems to have a battery on it.
+ What?
+ I'm just kidding.
+ And see this RJ45?
+ Mm-hmm.
+ It's industrial.
+ Those are the mil-spec connectors on the bottom.
+ They're pretty.
+ Inside in, yeah.
+ It's pretty sweet, because it has like an anti-rotation pin too.
+ Yeah.
+ Waterproof and all that stuff.
+ There's your taxes.
+ Aww.
+ This will turn on.
+ I don't know if this is going to shoot lasers out of it.
+ But it's going to look.
+ It's going to look.
+ Yeah.
+ So this is the Helios case, right?
+ Yeah, this is Helios.
+ It's a--
+ That's what I got from this.
+ No.
+ I'm not making a joke.
+ I was like, what is Helios?
+ You know what?
+ Through the power of being literate, we too can probably know what this is.
+ And that's the Starlink?
+ Yeah, that's the Starlink Mini.
+ How do you feel about turning the satellite cell and Wi-Fi out?
+ Okay, see?
+ See the wiper moving?
+ Oh, it's huge.
+ It's kind of Wi-Fi.
+ And so this is-- it goes to a startup sequence.
+ Oh, got it.
+ Got it.
+ And then it goes sad.
+ Watch.
+ Damn.
+ Then that's all sad.
+ Maybe because it didn't get any signal?
+ Maybe.
+ Maybe.
+ So it looks like there's, you know, satellite.
+ There's probably like LTE or whatever.
+ And then there's a Wi-Fi unit inside.
+ And then blackout mode.
+ Oh, this one is perfect.
+ But, yeah, so this one's the only one that works.
+ Like, if you look here, see this cord?
+ It's not plugged into shit.
+ Oh, so that's how you test it.
+ So right now we're on battery.
+ Yeah.
+ We're actually on battery.
+ This is, like, really cool.
+ It all goes downhill from now.
+ This is really nice.
+ Yeah.
+ So there's this one.
+ The SOC readout is fucking wrong.
+ It says 0%, but it totally has battery power.
+ Now these units here, these ones only work on AC power.
+ So, like, if we look on the back, you know, we're not plugged in, right?
+ Nothing, nothing, nothing.
+ Nothing in.
+ But then, once you plug this in, and it doesn't matter the position of the switch.
+ It starts up, so I think power is just for battery power.
+ But, yeah, the one that starts up here.
+ I left them charged, like, hopefully charging.
+ They totally never charged, so I don't think there's batteries in here.
+ And I think there's confirmation there's no batteries in these two.
+ Like, visual confirmation, or just, like, functionally?
+ No, it's a security.
+ Oh, okay.
+ So somebody actually did confirm.
+ Got it.
+ So this is the fourth unit?
+ Oh, the one where the guts.
+ Oh, and the guts are right over.
+ Yeah, so the guts are pulled, and the guts are here.
+ So these are the guts.
+ This is, like, the top panel.
+ This is the bottom panel.
+ The reason why I think there's a battery that goes in them is because, one, mean well battery charger.
+ So this is probably, like, I don't know, 600 watts or some shit?
+ Yeah, probably 600 watts.
+ 48 volts.
+ And then these are the knobs you tune.
+ And then, you know, this is the AC side.
+ This is the DC side.
+ There's, like, a remote control enable.
+ There's also, like, I think, what's this?
+ An MPPT, right?
+ Yeah, solar MPPT.
+ There's also a shunt right here.
+ So this is measuring current through the system.
+ Yeah, so I think, and I think these long boys here, maybe these are, like, opto isolators.
+ I don't know.
+ You guys know better than me.
+ Wait a second.
+ This, do we know the origins of our, is this a partnership with PicoGrid?
+ Is this, like, we're doing research with them?
+ Is it, like, we're paying them for something?
+ Yeah, that's a good question.
+ Oh, so we don't, like, just between us four, do we know?
+ I think what Liz is the most accurate, I think we just bought it from them.
+ So this is probably, it's a contract from the government to us to PicoGrid.
+ Because I think there's money owed to PicoGrid for these units.
+ That's what Justin was talking about.
+ And it's for us to keep after we pay them?
+ I think it's, after we pay them, we keep these, and then we deliver them to the Air Force or the Colorado Air National Guard or whatever.
+ For use in Alaska.
+ So we know these are great lines.
+ We don't know.
+ Well, I mean, yeah.
+ That's not fair.
+ Unless, yeah.
+ I guess that's not fair.
+ Yeah, we don't care unless somebody needs to care.
+ Yes.
+ This is cool.
+ Yeah, so there's a battery that connects to here.
+ Plus, you can look at these, like, juicy connections here.
+ Yeah.
+ So we could get this exactly.
+ I don't know.
+ Yeah.
+ I'm a little surprised to have found, like, I thought it would be.
+ Beefier?
+ I don't know.
+ A little bit more production.
+ Yeah.
+ Oh, yeah.
+ Oh, is that 3D printing?
+ Yeah, 3D printed part here.
+ Yeah, 3D printed, like, just, like, antennas.
+ Fuck yeah.
+ I mean, that's kind of what we're doing already.
+ Yeah, I know.
+ I just, I thought these guys would be more.
+ Production.
+ And then this is, like, a lot of it's an integration play.
+ I think this one's a Jetson here.
+ Yeah, yeah.
+ It's soft.
+ It's all junk.
+ But they have custom stuff, like, if you look, right?
+ Full sack junk.
+ Oh, yeah.
+ They put their cat pictures here.
+ They put a cat picture there.
+ They have another cat right there.
+ They have a cat there.
+ They're adorable cats.
+ They put a cat here.
+ Oh, it's actually.
+ Oh, it's the fucking, the meme cat.
+ Yeah, yeah, yeah.
+ So they do have a few.
+ So they happen spinning their own boards.
+ Yeah.
+ Yeah.
+ Wait, what's this?
+ This is, what do we think that is?
+ Okay.
+ So this is.
+ Is this a connector board?
+ This is just a backup power station.
+ This is just a power station that someone took apart to see how it works.
+ Oh, this is not picogrid.
+ I don't think this is picogrid because, like, the quality of this unit is very much so, like, commercial.
+ Yeah.
+ Yeah.
+ Yeah.
+ So this also has, like.
+ I don't like strangers.
+ Yeah.
+ Just don't stick your hands in there.
+ But this is, like, for pass-through.
+ I'm going to put those.
+ Yeah.
+ For pass-through cooling.
+ Oh, wow.
+ So, you know, air one side, air through the other side.
+ I see.
+ This power station doesn't have batteries, though?
+ It does.
+ It does.
+ It does in that blue thing.
+ Oh, right.
+ Yeah.
+ So if you take this off, you could see the battery.
+ It had specs, too.
+ It just looks like a giant battery.
+ Oh, no.
+ Yeah.
+ Maybe it's, it's probably LFP.
+ It's, like, a prismatic.
+ Yeah.
+ We should.
+ What's it say on there?
+ Can you lift all this?
+ We should just come over here and just look around.
+ Yeah.
+ Pick one back to another part.
+ Don't look at it.
+ Yeah.
+ So this is probably NMC.
+ If it says lithium-ion.
+ Yeah.
+ Oh.
+ I don't know.
+ It'll take 51.
+ Yeah.
+ Depends on what 51.2 divides to.
+ Yeah.
+ This is insane.
+ Standing for this.
+ No batteries.
+ What is this?
+ Yeah.
+ I don't, I don't think it had batteries.
+ Right, right.
+ Here's another power station.
+ One of my favorites.
+ I used it to drive around that lifty car thingy.
+ Really?
+ Yeah, yeah.
+ Well, you know.
+ What's the capacity on this one?
+ This one is.
+ Wow.
+ It's 1,000 watt-hours.
+ 1,000?
+ Not bad.
+ Yeah, so it can output 1,600 watts.
+ This is kind of showing, like, the art of possible of what commercial has done.
+ Yeah.
+ It has, like, a, has a joke of a solar panel on here.
+ Because it doesn't really charge with it.
+ That's it?
+ Yeah.
+ It doesn't charge with it.
+ What is that, like, 20 or 30 watts?
+ Yeah, something like that.
+ Oh, 40 watts?
+ Oh, yeah, those are 5 watts at best.
+ Yeah, it's a joke.
+ It's a big old joke.
+ It's for marketing.
+ But I do like it.
+ It works pretty good.
+ I guess if all you're doing is charging phones, yeah, you'll be chilling.
+ What an average, yeah.
+ Yeah.
+ Yeah.
+ This is pretty solid.
+ 40 watts.
+ It's a 1,000 watt.
+ Dude, that would take...
+ This is its charger.
+ 15 hours.
+ Because you're in the desert.
+ So, this is a 240 watt charger.
+ So, it'll take about four hours to charge this thing.
+ Maybe a little, but maybe, probably like five.
+ Maybe.
+ Maybe.
+ Maybe 250 watts.
+ Okay.
+ Oh, this battery pack over here.
+ Do you know anything about this one?
+ That's just a DJI battery pack.
+ Quad disassembled it to see how they do it.
+ But this actually uses like micro channel extrusion here and like convective cooling.
+ So, in the case of like, there's basically when you put this in a charger, it blows air into the here.
+ Oh.
+ It sucks air out of here.
+ And then that's where...
+ Got it.
+ Yeah.
+ And so, you're able to cool the faces of the pouch cells.
+ Got it.
+ It's really clever.
+ It's a cool design.
+ I see.
+ Oh, and then they can get really, really compact design.
+ They can get a compact design that offers great thermal performance.
+ Got it.
+ Oh, and that's the case.
+ I assume.
+ That's a different one.
+ Oh, that's different?
+ That's a separate unit.
+ Wow.
+ Where did this come from?
+ What is this supposed to plug into?
+ I don't know.
+ Oh.
+ This is an American company that makes MPPTs.
+ I've only used their MPPTs.
+ Oh, what?
+ We got one of these guys?
+ Do you have one of those?
+ But then there's just like a battery pack.
+ This has a battery.
+ Okay.
+ So, this is a server rack mount or servo rack mountable LFP.
+ Oh, I see.
+ I see.
+ Cool.
+ These are big in the DIY solar game.
+ Nice.
+ Nice.
+ It comes with CAN.
+ It comes with a lot of diagnostics on board.
+ It's kind of pretty cool.
+ Nice.
+ Nice.
+ Very nice.
+ Okay.
+ Well, that's all I have for the PicoGrit stuff.
+ That's as far as I know.
+ Okay.
+ That helps out a lot.
+ Let's see.
+ So, a lot of this is just to like reverse engineer.
+ This one is to see like reverse engineer.
+ Also, to see like the art of possible.
+ How other companies package the electronics.
+ What the hell is this thing?
+ Oh, this.
+ This is probably another battery.
+ Do you know anything about this?
+ That's just an aluminum slug.
+ There's nothing inside of it?
+ No.
+ Why is it so fucking heavy?
+ Cause it's just aluminum slug.
+ It's like a billet, dude.
+ Wait, this looks like it's supposed to charge this thing.
+ It's probably for like first photo.
+ It's probably cheaper to like.
+ Holy cow.
+ I was going to say this is probably to charge that battery.
+ Cause it's AC in.
+ Positive negative.
+ And it's also connected to it.
+ So, my other.
+ I don't think there's battery.
+ I mean, this isn't dirty.
+ I mean, this isn't dirty.
+ It's not different.
+ It's the AC in.
+ I don't know.
+ It's the AC in.
+ I don't know.
+ It's the AC in.
+ I don't know.
+ It's the AC in.
+ It's the AC in.
+ I don't know.
+ It's the AC in.
+ I don't know.
+ It's the AC in.
+ I don't know.
+ It's the AC in.
+ I don't know, dude.
+ And then.
+ It does have an extra disruption here.
+ I don't know.
+ I don't know.
+ What AC in.
+ Are these?
+ Are these?
+ Big ass.
+ Ass caps.
+ Big ass.
+ Big ass.
+ Oh, AC in, AC out.
+ Oh, so that's a charge and discharge.
+ Got it.
+ So that.
+ Okay.
+ Well, we got.
+ Lots of work later.
+ Yeah.
+ I think that's kind of it.
+ Um.
+ No, thank you.
+ A hundred watt inverter.
+ Even though this is kind of really big for a twelve hundred watts.
+ That does like bi-directional.
+ I doubt it.
+ Forty eight volt, one twenty, four, eight am.
+ What's 120 times eight?
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Oh, that's a good one.
+ Forty eight volt, one twenty, four volt, eight am.
+ What's one twenty times eight?
+ Nine sixty.
+ Nine sixty.
+ Nine, nine, nine.
+ Yeah.
+ I have no idea, so.
+ Yeah, I guess twelve hundred amp.
+ Or twelve hundred watt.
+ This is kind of big though.
+ Yeah, so like I've used an inverter that's a twenty five hundred watt inverter.
+ This looks a tiny bit wider.
+ These look like patch cells?
+ Patch cells?
+ Yeah.
+ Those came in.
+ I don't know what the hell they're for.
+ I think they would be spectra power cells that they had filled for us.
+ Filled.
+ Like they made them.
+ What?
+ Because it's like.
+ We don't know.
+ But see, this says twig.
+ Maybe this is the Helios answer?
+ I have no idea, man.
+ I'm going to.
+ I'm going to.
+ This definitely assembles right in Helios and saves it all on our problems.
+ Yeah?
+ What's the capacity on this guy?
+ I'm going to stack a couple of them together.
+ Everything we find is going to have a lot of problems.
+ Lots more of these guys.
+ Fucking brushes.
+ I think this shuts uses.
+ Oh, it's fresh.
+ Oh, this is greedy prick or two.
+ Oh, I know.
+ This is for that stuff over there.
+ It's for the mill and the lane.
+ Yeah.
+ So that you can wipe oil.
+ Those metal ones.
+ Yeah.
+ Okay.
+ I think that's.
+ That's it.
+ Just kind of give you an idea of how big of an inverter is.

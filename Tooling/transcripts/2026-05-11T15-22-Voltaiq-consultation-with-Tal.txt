@@ -1,0 +1,1173 @@
+ Yeah. But we're just hoping to do, like, in our minds, what we have is DCIR and capacity testing and drive cycle testing.
+ At different temperatures.
+ Yes, exactly.
+ Capacity, drive cycles. Are you guys going to do what's common in the automotive pack side is what's called hybrid pulse power characterization. Are you familiar with that?
+ I'm not familiar with that.
+ Okay, so the way you normally map out, because I think looking at your website, it looks like you're going to move towards AI-driven controls of these energy systems, right?
+ I would say mostly AI-driven monitoring, like, for, like, fleet-wide.
+ The goal of Sapphire, like, highest level, is complete energy intelligence.
+ And what that looks like, moreover, is characterizing and profiling batteries using AI statistics in a statistical analysis to do so.
+ And bringing in data, like, weather, and maybe even cost data on electricity and make just, like, smart decisions with what you're using the batteries for.
+ Okay, okay, so basically informing the one, the system that's going to bid and actually control the battery.
+ Yes, that'll be one use case of it.
+ And also, as, like, a broad picture as to where we fit into all this and why we seek your help, is that these machines were essentially gifted to us.
+ And, but the thing is, so I'm a lead firmware engineer over here.
+ I do a lot of the back-end software and firmware.
+ And from what we, the project that we got dumped into, takes us away from being able to figure out how to do all of that stuff over there with the battery cyclers, thermal chambers.
+ I've used them in the past before, but we got so much on our plate, that's what we're trying to offload right now.
+ And that's why he said the DCIR test capacity, and the, what was the third test, the drive cycle?
+ And one of the big questions we want to be able to answer is, how much load can you take off of us?
+ Ideally, the whole, like, as much as possible, right?
+ Okay, so yeah, that, I think that gives a good sense.
+ And then how do you want, what kind of data do you want for your models to be able to assess the battery health and things like that?
+ Do you want that fully packaged up?
+ Well, as far as the data itself, yeah.
+ I know that's your breading butter.
+ So, as far as the data packaging, we're, that'd be great for these just to get us to get us shipped out.
+ But long term, our goal is to be able to have our system set up so that we can drive them.
+ So we can set up tests.
+ We can, an ideal work case scenario would be, we have a cell pack, and we throw it in the machine, hook up the leads.
+ We have standardized tests.
+ We hit go, and it does them.
+ And then we get data out, and then we can do whatever we want with our data.
+ We also have a couple in-house data guys, AI guys, at the other location as well.
+ Okay.
+ Okay, and then do you know what output you want?
+ Like, so if you have a DCIR, you have a drive cycle, do you know what you want to do with that data yet?
+ So, maybe not.
+ I can tell you what our vision is.
+ And then, like, the vision is DCIR is, I want to match it to data sheet, DCIR information on either a cell or a theoretical, and try to determine the health of the pack.
+ Yep.
+ And then capacity, same idea, just testing, like, actual versus theoretical and making sure that they're close.
+ So, let me just walk you guys through a couple things as well.
+ That'd be great.
+ So, yeah, set up, is the equipment here?
+ Did they give you the actual tester and the computer that came along with it?
+ Oh, it's supposed to come with the computer.
+ I can show you what we got if you want to check that out first.
+ Yeah, so sometimes they don't come with that.
+ And then the NHR team used to actually be here before they sold to NI.
+ And, like, the lead, I know the guy who developed the hardware, he's now retired.
+ And now in Florida, I just looked him up before as I was heading over here.
+ Oh.
+ But there is, it shouldn't be too hard, but if there's any issues.
+ You know, I think we can get a lot of things cleared up with a small tour real quick.
+ Yeah, let's do that.
+ I can also, I emailed to NHR and my temperature chambers with ESPEC.
+ The NHR guys sent me an email back saying, you know, Windows 10 device and then download this virtual computer stuff.
+ And they gave me some files and stuff.
+ Oh, so, okay.
+ So, let me give them a quick, I can show you an email.
+ Okay, yeah, so, it's welcome.
+ Yeah, it's all a mess.
+ It's pretty empty right now.
+ So, all this stuff is, like, more higher volume pack stuff.
+ Yep.
+ Which is not, like, an immediate priority for us.
+ Like, right now we're having outsourced builds.
+ Yeah, exactly.
+ And, like, all of our contract, so, a lot of the battery side work we're doing right now is for Sibir research contracts.
+ In which all the deliverables are pretty low volume.
+ So, the idea is to use those low volumes and then try to sell commercially.
+ And, who knows when we'll get.
+ ESC also innovates selling their equipment used now, too.
+ That didn't work.
+ Well, that one's in the next, like, it's down in Irvine, so, okay.
+ Wait, who started this?
+ Manufacturers or a battery company?
+ Battery cell company.
+ And so, if you want more cell stuff, there's a whole bunch there.
+ Well, depending on what, hopefully we're not missing anything.
+ We can do everything with what we got here.
+ Yeah.
+ I mean, we got a fillable team that was up the wazoo.
+ That's great.
+ But, oh, so, hey, let's get closer to them.
+ See what he gets.
+ Yeah, all right.
+ Hopefully, we don't go down too far down that road.
+ But, so, these guys, this is what we're working with right here.
+ These are 208 three-phase machines.
+ As far as what we know about them, that's about it so far.
+ Yeah.
+ And do you know if they were integrated with NHRs before or were they operating separately?
+ I'm sure.
+ That is a great question.
+ I can say we bought all of the equipment in the same lot.
+ Okay.
+ They were maintained, which is good.
+ Yeah, a lot of them have cell holders.
+ And they have fixtures, suites.
+ Again, like the immediate stuff is all going to be packed up.
+ So, I recommend one thing is you probably should actually, for the packs that you're making,
+ test the cells as well.
+ Okay.
+ So, you want to match the cell modeling to the pack itself and see if there's any quarks
+ in there.
+ Okay.
+ Between cell to pack and then.
+ Can we do that through, so, like, we're going to be buying cop cells for these initial
+ packs.
+ Will the DMS record that through, like, the balancing lines?
+ Well, that, because it depends on the parallel, like, you could have so many in parallel, but
+ you won't know which ones are characterized as what, right?
+ Yeah, it depends how many voltage sensors you put on there.
+ So, like, working with, like, a GM, sometimes they have packs with, like, thousands of thermal
+ sensors and all kinds of voltages.
+ And so, it just depends where you have that instrumentation on there to actually track.
+ Oh, and then I'm assuming to do that, then we can guarantee performance knowing that each
+ set of the characters are at the cell level.
+ If you understand, usually people model from the cell and then validate how that works on
+ a pack, see if there's any discrepancies there.
+ I see, I see.
+ What happens if you don't do that?
+ Best case scenario.
+ So, the biggest thing that will kill you is the variability across your pack.
+ So, if you have a bad cell, that's going to drive the performance of the entire pack.
+ Oh, I see.
+ And so, usually what customers will spend a lot of time on is figuring out how to properly
+ bin what cells are going into your packs or how to set the right requirements for those
+ cop cells for a supplier.
+ Oh, okay.
+ I'm assuming that also then suppliers will vary in grade versus, like, ones that will test
+ the cells for you and ship you out the best cells versus the ones that, here you go,
+ to figure it out?
+ And if you're not asking for the right thing, so a lot of times it's just asking for the
+ right thing, because if you're not, you're getting the balance.
+ Ah, that makes sense.
+ It's a good strategy for them.
+ Yeah, right?
+ So, I'm assuming there's, like, a minimum standard quality that is not that great that
+ they'll just ship them out as?
+ Depending on the provider.
+ Depends on the provider, yeah.
+ All right, well, here is our battery test testers here.
+ These we know not too much about.
+ So, but I can say we're planning on only setting up initially one of these and one of the thermal
+ changers.
+ Okay.
+ And the rest we're thinking we would sell, but maybe we'd hold on to some extras for future.
+ To get the space to shove you in the port.
+ Yeah.
+ Yeah.
+ Hey, who knows?
+ They will stack.
+ Yeah.
+ Yeah.
+ The same.
+ The lead times to get them new.
+ Okay, we've got a mac or cell cycle.
+ Oh.
+ So.
+ Well, what's the difference between these and those?
+ Well, this one's for cells, right?
+ But I don't, I mean, I don't know.
+ Okay, so I guess.
+ To do a proper program.
+ Yeah.
+ Test the cells.
+ Yep.
+ Do the same protocols across the packs, or when you do less testing across the packs.
+ Yeah.
+ It's way cheaper to do the testing here than with full pack builds.
+ Okay.
+ And then, yeah.
+ So that makes sense.
+ So it's beneficial to have this and this set up.
+ Okay, so the mac core is for the cells and then the NHR 9200.
+ For packs or modules, yeah.
+ Gotcha.
+ Okay.
+ No, I thought I'd just take a picture of it.
+ Yeah, go for it.
+ There's some tags back here, too.
+ And the top, top.
+ You know, like your favorite series?
+ It's an easy one to deal with.
+ Oh, that's good to hear.
+ Yeah, this is the kind of stuff that we don't know.
+ We have this guy, too, which is maybe the computer that was meant to go with these NHR guys.
+ Possibly.
+ We don't know.
+ Oh, wait.
+ I don't know what's left here.
+ Computer.
+ Sounds manageable.
+ Oh, wait.
+ This is a power supply?
+ Yeah.
+ I don't know why.
+ I think I might have used that exact same one at Tesla.
+ Maybe.
+ Who knows?
+ These are all 492.
+ Yeah, they're all 492 units inside.
+ Let the team know what they're getting into.
+ What's that?
+ Let the team know what they're getting into.
+ Yeah.
+ And like I said, in an ideal world, this stuff is all set up, power, programs.
+ We just throw shit at it, and it works.
+ I mean, now the whole world could be like that.
+ I'm viewed a happy man.
+ Yeah, this cabinet here works like maybe this is a problem that it's cut.
+ Yeah, not too much of a worry for us.
+ I think it is.
+ I think it is.
+ And for some reason, it's got a power supply, and it's something you can.
+ Tired to the packs.
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do guys know where it came from?
+ Do guys know where it came from?
+ Do guys know where it came from?
+ Do guys know where it came from?
+ Do guys know where it came from?
+ Do guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Do you guys know where it came from?
+ Yeah, everything we shared with you is pretty much everything that we know about those machines.
+ How quickly do you need something set up?
+ Do you already have packs here?
+ We have a pack that is fully built and ready to be tested.
+ Look for some feedback from you on what's realistic, but like in a perfect world, I get the power and the machines hooked up over there
+ within a couple weeks and then we're able to run our first test within a month, maybe a little bit less than a month after that.
+ That's kind of what we're looking at.
+ Yeah, so from machine having power and ready to be worked on to you guys doing your thing being done, about a month.
+ Now, is that realistic?
+ Can we talk to the team, see what they think?
+ Okay, sounds good.
+ Yeah, I think the big thing, the Mac Corp is easy, that's definitely doable.
+ The NHR, we'll have to do a little dig in there.
+ Okay, great.
+ And we have an, sounds like an open communication channel right here.
+ Yeah.
+ Fantastic.
+ Cool, cool.
+ So we'll get an email from you at some point?
+ Yeah, let me follow up the team, I think I have enough info.
+ And then...
+ And again, reach out to us if you have any additional questions that, you know, obviously these questions come up after everybody leaves.
+ Mm-hmm.
+ Okay.
+ Fantastic.
+ Thank you very much for stopping by.
+ All right.
+ Mr. Park over there?
+ Uh, I actually took my own own car.
+ My wife actually took 30 days for both of them.
+ So I took a wing over.
+ Oh, fantastic.
+ It was nice.
+ Those guys are on the highway now, right?
+ Yes.
+ Who were you?
+ They're on the highway.
+ I heard.
+ Yeah.
+ Oh, fantastic.
+ It was nice.
+ Those guys are on the highway now, right?
+ Yes.
+ Who were you?
+ They're on the highway.
+ I heard.
+ Oh, fantastic.
+ It was nice.
+ Those guys are on the highway now, right?
+ Yes.
+ They're on the highway.
+ No.
+ They're on the highway now.
+ Yeah.
+ I loved them driving around like Santa Monica and Venice.
+ I don't know how I would feel if that was going on the highway, but we'll find out.
+ It was much more aggressive this time.
+ I haven't taken over a couple of months.
+ Yeah.
+ It was much more aggressive navigating around like a bus and everything this time.
+ It, it, yeah, it does do some pretty advanced maneuvers, but.
+ Yeah.
+ Oh, those things.
+ You wouldn't hear about it in the news if they got that one.
+ Yeah.
+ I don't care to take attention ever.
+ That's your work.
+ Oh, yeah.
+ Thank you again for the time.
+ Appreciate it.
+ Thank you.
+ Thank you very much.
+ Thank you.
+ Thank you.
+ Thank you very much.
+ I'm here.
+ You too.
+ Thank you again for the time. I appreciate it. Thank you very much. I hope you're here.

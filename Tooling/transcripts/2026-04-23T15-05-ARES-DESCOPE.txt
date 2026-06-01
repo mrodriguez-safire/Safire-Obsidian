@@ -1,0 +1,4534 @@
+ Someone mentioned it. It's under the prototype category.
+ But anyways, okay, so the pack, yeah.
+ So, you know, I was just trying to, like, collect my thoughts by putting categories to them,
+ and then I was like, fuck, maybe the next level is, like, what is affected by it?
+ Like, what components?
+ Because to me, that's, like, we're trying to de-scope, ultimately, our integration efforts.
+ Yeah, totally.
+ Yeah, to be able to deliver something that...
+ Less complex components, more options, less risk, all that.
+ Right, right.
+ So, I was like, okay, well, this goes into the USB controller converter, and I think this is solid.
+ I was thinking minimum would be zero, but then it's worthless.
+ For USB-C?
+ Yeah, yeah, it's worthless, but...
+ I agree, the minimum is zero, and to charge anything, they either have to use the case or buy, like, separate adapters.
+ Uh-huh, yeah, or we have to provide a charger unit.
+ Well, I think we have to provide a charger, a way to charge them.
+ Yeah, yeah, so one of the things I was thinking is, maybe we should put that on here, is, like, AC charging or whatever.
+ Yeah.
+ We can't provide AC chargers for them.
+ That's what I think is going to be the easiest way to get them a charger.
+ Yeah, if you looked at the picogrid stuff, there's a meanwell charger on there.
+ It's meant for lead acid, but it totally does, what's it called, lithium, too, because I've used the exact same model in the past.
+ You know that?
+ Oh, so you're saying it's integrated.
+ No.
+ No, no, no, no, he's just saying it's integrated.
+ Like, you just, here's some fucking chargers, and then we terminate them with whatever the high current interface is.
+ Yeah, and, like, those types of chargers that are usually meant for lead acid are current limited, right?
+ Uh-huh.
+ So then you should...
+ It's either current limited or it's going to be power limited.
+ Oh, okay.
+ Whichever one hits first.
+ Oh, okay.
+ Just whether they answer the...
+ And they do the same kind of charge behavior.
+ It's, like, constant current charging.
+ So, like, in terms of, like, the current profile, it's, like, constant current charging, and then it's going to be a rapid decay.
+ Yep.
+ Or the other one is, you know, the voltage rises, and then it'll hold steady.
+ Oh, it does.
+ From the CCCD section.
+ Got it.
+ Yeah.
+ So they totally do it.
+ There's a float volt thing, so you might not be able to get all of it fully charged because, like, the lead acids actually, like, kind of overcharge them, and then they drop down.
+ It's something weird about their behavior, but it totally works fine for the bulk of the capacity.
+ The kind of the, I don't know if it's a downfall, but how they work is they're monitoring terminal voltage.
+ So there isn't any, like, comms that happens.
+ Yeah.
+ It's just, like, whatever your terminals are at.
+ And so I think some sort of interlocking strategy needs to happen to be able to, like, recognize that a charger is there.
+ You know what I mean?
+ Yeah.
+ So we have communication between the...
+ That or some sort of signal...
+ Talk about it.
+ ...to interlock it.
+ So, like, one method is, like, your microcontroller in here.
+ Yep.
+ It sees that these two pins are shorted.
+ That's exactly the point we came up with.
+ Yeah.
+ Is that just on the charger, we have two pins shorter together, and the microcontroller is pulling and saying, like, are these two pins shorter?
+ Right, right.
+ Totally.
+ That's easy to know.
+ Yeah.
+ So it's, like, the power...
+ You just hook up power, you hook up signal, and then on the signal side, we just have two pins shorted.
+ That's it.
+ Perfect.
+ And then I think the only thing we've got to do is, what's it called?
+ Tuning.
+ So there's two knobs to tune the controller.
+ One is, like, your final set point for voltage, and I think the other knob is what your current limit is going to be.
+ So that's on the charger?
+ That's on the charger itself.
+ So if you look at the Newell charger...
+ Do we need, like, an adjustable one like that?
+ So you put plugs in afterwards.
+ The thing is, like, because you can choose what your set points are, it needs to be adjustable, because I think they're trying to fit many applications.
+ It's kind of an industrial charger, but it's enclosed.
+ Like, we can't just, like, choose one and then buy it, basically, I'm going to call it an AC inverter, but is it more than just an AC...
+ Not an AC inverter, an AC converter.
+ Converter, yeah.
+ Is it more than just an AC converter?
+ Uh-huh, because it doesn't put out, like, a fixed output voltage.
+ It has to do voltage following.
+ It's, like, you can't cheat physics, so, like, whatever the delta V is and whatever the impedance is, it really drives how much, like, current...
+ Yeah.
+ And so, like, if you had a large delta V, the current would be...
+ It's crazy.
+ Yeah, it would be crazy.
+ Hopefully, whatever device you have has some sort of current limiting capability, and that's where it'll do voltage regulation to, like, actually not let the current...
+ Voltage following, God, I meant that.
+ Right, it has to voltage follow to be able to charge, so they are very smart devices.
+ Now, there's two approaches to it.
+ The mean well thing, it's, like, it has one defined profile, and that's what it does, whereas, like, the delta Q...
+ You have to flash the firmware for many of their charge profiles.
+ I'd say we'd probably, like, don't do that.
+ Well, it's, like, hey, man, can you just give me, like, the best out of the box for this application here?
+ It still will terminate on, like, this is the target constant voltage I want to be at, and then this is the cutoff criteria.
+ The cutoff criteria is, like, if current is this number or lower, cease charging.
+ Yeah, so just to bring you guys up to speed of, like, battery stuff, normally, the CD side of things, the set point, if you want max capacity for NFC types, you'll charge up to 4.2 volts per cell.
+ If you want longevity, you'll charge up to 4.1 volts per cell.
+ It gives you more cycle length.
+ Ah, I see.
+ By not going all day to the top, because it really, like, it really stresses out, I think, the...
+ Like, the battery chemistry?
+ Uh-huh.
+ It stresses out the battery chemistry in there.
+ The other criteria is, like, when do you finish charging?
+ Okay?
+ I mean, technically, never.
+ Technically, you could never finish charging.
+ You could just keep going, and it just trickles down to nothing.
+ That's the perfect world, but there is a point where you need to say you're, like, done, so you're not taking forever to never get to 100%.
+ So, is this Matewell box, is it small enough that you could reasonably package it and give it to them as a charger?
+ Like, it's not going to be...
+ So, the box is fairly packaged.
+ I don't think it's IP rated.
+ Okay.
+ I forget.
+ I forget if it has, like, basically, like, screw terminals on it.
+ Yeah.
+ I think it does have screw terminals on it.
+ Wait, hold on.
+ We're just trying to de-scope, right?
+ Yeah, yeah, yeah.
+ Sorry, sorry.
+ But we could define how much power it is.
+ But, like, I think a 600-watt unit is pretty fucking big.
+ So, I don't think we can use a 600-watt unit.
+ Well, the thing is, like, if it's not part of the pack, that's an easy way to charge it, and it could allow for, like...
+ I agree, but I still don't think you can give them a charger with an entire, like, fucking box on it.
+ Like, what do you mean?
+ It's no different than your laptop.
+ We give you a laptop, and it comes with a charger.
+ Yeah, but is the...
+ So, is the AC converter, this charging thing you talked about, going to be as big as that trash can?
+ That would be unreasonable.
+ No, no, no, no.
+ That's huge, dude.
+ It's super thin.
+ It's like this thing.
+ Okay.
+ I mean, it's thick for a charger, but it's not so thick that we can't give it some...
+ Yeah, realistic, and we can give them a charger with that without them punching us in the base.
+ Yeah, well, the thing is, like, these chargers aren't stuff that they would normally have to carry unless they want to charge up the battery packs.
+ It's like, maybe at home base, you just have a bunch of them, plug in all your packs, charge them up.
+ Okay.
+ This is a way to charge them with that, as in the case.
+ Got it.
+ So, okay, next thing.
+ The Net Warrior thing, I totally agree.
+ On the pack, definitely no Net Warrior.
+ Mm-hmm.
+ Yeah.
+ That's where I'm really biased towards, this is the bare minimum here.
+ Okay.
+ Weird.
+ Wait, so what was the first thing we...
+ So, I think we're all...
+ I'm just going to highlight things in, like, blue that we are...
+ Aligned with?
+ Yeah.
+ Yeah, yeah, yeah.
+ I like it.
+ How about green?
+ Like, I like green.
+ Yeah, I like green.
+ All right, cool.
+ Like, the third one down.
+ Yeah, I just don't like that these are green.
+ Oh, my eyes!
+ That's good.
+ That's real good.
+ We didn't decide on this one yet, right?
+ The only thing we've...
+ Like, that whole conversation we were just talking about.
+ PC charging.
+ Okay.
+ What do we think for USB-C?
+ I do think there needs to be one.
+ Yeah.
+ I think there needs to be one.
+ There needs to be at least one.
+ So, the question in my eyes is, what's the difference in complexity between having 100 watts and 60 watts?
+ It's not much.
+ I think there's probably no complexity change.
+ Yeah.
+ It's just, like...
+ A module with 201.
+ That's getting chubbier.
+ Like, the power electronics just get chubbier.
+ Like, significantly?
+ Not really.
+ Oh, sorry.
+ Not chubbier.
+ They get...
+ Chunkier?
+ Longer.
+ Okay.
+ Because, like, the...
+ In terms of USB, like, it's 5 amp max, period.
+ And so, therefore...
+ Yeah.
+ But, I mean, so, I guess, what's your opinion?
+ Do you think 200 watts makes the electronics chubby enough that it is a risk for our path being unreasonably big?
+ I don't know.
+ Um, I looked up as far as, uh, what's the name?
+ USB PD, uh, modules.
+ Like, straight up having an off-the-shelf module.
+ Don't even do anything to it.
+ Yeah.
+ Connected to the battery voltage.
+ But not that big.
+ From 48 to...
+ Yeah.
+ I mean, the 48...
+ The 48-volt ones I haven't looked at, but I looked at the 60 and the 100-watt ones.
+ They're about, like, that big.
+ Okay.
+ But pretty tiny.
+ And then, what, we'd have to use our own buck converter to get into that, or...
+ Uh, yes, we would need an additional buck converter, but still, buck converter, or boost buck converters are pretty small.
+ It would have to be both.
+ Yeah.
+ Yeah.
+ Okay.
+ Just because the voltage range is pretty wide.
+ Yeah.
+ Uh, okay.
+ So, it sounds like we feel comfortable with 100.
+ I think, for me, it's not just the 100, it's the how many ports.
+ Yeah.
+ And how many discrete power generation ports.
+ In particular.
+ Yes.
+ Yeah.
+ Yes.
+ Okay.
+ Do we want two ports?
+ Do we want them all to have some sort of, like, max power capability?
+ You know?
+ So...
+ But I think we should just shoot for one.
+ One port?
+ And I would...
+ And I think the compromise is 100 watts is good.
+ So, one 100 watts?
+ I think that's the compromise I really like the most, is one 100 watt.
+ Because, like, I would be happy with charging with my laptop at 100 watts.
+ Yeah.
+ Okay.
+ That feels good to me.
+ I'm going to order some modules right now.
+ Oh, yeah.
+ We were talking about this.
+ So, the high current power outputs.
+ So, this is, like...
+ That's what I'm assuming it means.
+ So, yeah.
+ It doesn't really matter much.
+ Like, the cell stack's going to be capable.
+ Maybe.
+ Yeah.
+ So, the cell stack, whatever the cell stack is, it's more than capable of, like, 300 watts.
+ It's probably more than capable.
+ Like, even if we had a one kilowatt hour capacity, well, then it would be a tough one.
+ Yeah.
+ So, we talked about minimum allowable, right?
+ Mm-hmm.
+ So, that's what I think we're defining, right?
+ Yeah.
+ So, are we using this to define the cell stack, or...?
+ This is how big they are, by the way.
+ They're about, like...
+ They're fairly tiny.
+ Hey!
+ For the 100 watts.
+ Yeah, I like it.
+ That's pretty cool.
+ Is it bi-directional?
+ Uh, don't know.
+ Let me check.
+ We don't need bi-directional, but...
+ Well, that'd be sick if it was, if it's already packaged.
+ Well, if it's already packaged, I can see an argument.
+ If it's already packaged.
+ Let me see.
+ Let's see product details, product description.
+ Let me just...
+ Directional.
+ That's how it's sick as fuck.
+ Like, they're like, we can charge this battery pack through this port?
+ No way!
+ So, I think part of this is the cell stack, but I think the biggest part of it, to me, is
+ decreasing the size of all of our power electronics.
+ The inductors get huge after this.
+ So, I see AC converter and the AC converter.
+ So, I know that's not really in the pack.
+ That's in the case.
+ But, they're obviously related.
+ Yeah, yeah.
+ So, the way I look at it is...
+ As well as that.
+ The output power limits.
+ If it ends up going like a switch, like a contactor that does it, you can't really control anything there.
+ I don't want to control it.
+ So, I just want to define, like you said, the minimum allowable.
+ Like, how big is our AC...
+ What's our AC inverter and what's our AC converter going to put in?
+ Oh, okay.
+ That's what my opinion is, what's important to define, unless you have a different...
+ Yeah, the only data point I have for the definition of that is that 1800 watt reference.
+ I think it's like 1795 or something, is that reference point.
+ On the Yeti?
+ When they field tested it.
+ So, to me...
+ V1.
+ V1.
+ Okay.
+ So, to me, it's like, we need to probably have, like...
+ At least that.
+ Uh-huh.
+ Rats.
+ Yeah.
+ And, you know, we probably need some margin just for, like, power conversion losses.
+ So, 2,000 watts continuous?
+ But, here's the thing.
+ Is it one pack must be installed, or two packs?
+ So, yeah.
+ So, let's leave that one blank for now, and let's talk about one versus two packs.
+ So, if there's no hot swapping, I don't see a lot of a need for having two packs versus one pack.
+ Wait, one more time?
+ If we're not hot swapping, right, meaning, like, you can't have anything powered when you're swapping batteries,
+ then I feel like we can get away with only one Aries pack in the case.
+ Yeah.
+ If you're hot swapping, which I do think is, like, a pretty valuable feature, then you need to.
+ So, you were concerned about hot swapping ability and the complexity there.
+ Is that strictly from a pre-charging perspective?
+ Oh, it's from, like, a delta V perspective of two different packs.
+ Like, you have this bus voltage.
+ Yeah.
+ You're pulling in another pack.
+ Oh, so, like, one pack might try to charge the other pack?
+ One pack will definitely charge the other pack.
+ Yeah, you want the delta Vs to be ideally zero between the packs.
+ Ideally, yeah, yeah, yeah, because then you don't have cost corrects.
+ And that's where the cascade came in, where you can only draw from one pack at a time.
+ Yeah, because the other packs, I mean, the case is telling the other pack just, like, close off.
+ Or open.
+ Yeah.
+ Stay open.
+ Open, yeah, yeah.
+ Open circuit.
+ Because it doesn't matter what it looks.
+ I mean, at that point, we would have to have some fancy electronics in between there to make sure that the voltages are the same.
+ To be able to draw from a smaller pack, or a lower charge pack, which adds way too much complexity.
+ Right, right, right.
+ It's like...
+ Can it be done?
+ Absolutely, but...
+ Absolutely.
+ It's like shrouding it behind DCTCs.
+ Yeah.
+ Yeah, which is like...
+ It's a thing.
+ It is a thing.
+ It's a great way to be able to have, like, two different health packs.
+ Because, like, we haven't even got it to pack health implications of hot swappability.
+ Like, if you put an old pack with a new pack, the old pack's going to start, like...
+ It's not...
+ It basically has more resistance.
+ So, the new pack's going to do way more work.
+ The old pack's going to be lagging behind.
+ It's probably going to actually offset a little bit.
+ It's not going to be an even split of effort.
+ It's not going to be 50-50.
+ Yeah.
+ And I'd say another risk area for multi-pack operation that are unregulated is the total round-trip length.
+ Of, what do you call it?
+ The conductors that go to the DC bus really bad.
+ Oh, yeah.
+ Because then you get additional resistance just in between the conductors.
+ Yeah.
+ And it might seem trivial.
+ It's fucking not.
+ Okay.
+ Yeah.
+ Yeah.
+ So, it sounds like, you know, in a perfect world, we ditch hot swapping, right?
+ Yeah.
+ The downside is, how pissed off are they going to be?
+ And it doesn't seem like it, like, V1 didn't have hot swapping.
+ Obviously, V1 didn't have hot swapping.
+ Do we think that we are super promising?
+ I have a crazy idea.
+ I'm ready.
+ I'm really excited for this.
+ I know Captain Shaw said, one case, four packs.
+ But that's because there's an assumption of how much a pack is.
+ Yeah, yeah, yeah.
+ Okay.
+ What if it's, the variations are one case, no packs, because the pack is part of the case?
+ Oh, I see.
+ It's just intubated.
+ Just like V1?
+ Yeah.
+ It's just like V1.
+ Because, like, where is the, does the contract language specify?
+ I don't know.
+ I thought we decided yesterday that the modularity was kind of a requirement.
+ Let me ask.
+ Okay.
+ These things are, like, at definite odds.
+ What Aaron wants and what?
+ What John wants.
+ Yeah, 100%.
+ I was saying there.
+ But I'm just laying out what one possibility is.
+ Yeah, yeah, yeah.
+ Another one is, well, where does this 25-pound requirement come from?
+ It doesn't.
+ Yeah.
+ Where does this two packs come from?
+ It doesn't have to.
+ Yeah.
+ What if it's just one pack?
+ I think one pack in one case and having them be separatable is reasonable.
+ The question is, what value is the pack, or is the case bringing?
+ And I guess it's just the AC inverter, right?
+ Mm-hmm.
+ And do we think that's reasonable?
+ Maybe.
+ I had a crazy idea to build off of that, too, which maybe it's jumping ahead, too.
+ Yeah, we go.
+ What if the, you can't charge it through the case?
+ All you do is put charged battery packs in the case.
+ Uh-huh.
+ And when you.
+ I like it.
+ So, like, you can't charge the case.
+ You got to take them out and charge them up with the cable?
+ Well, you have spare ones that you have charging in the side.
+ When the one on the inside dies, you replace it with a new one.
+ Uh-huh.
+ Uh-huh.
+ I like it.
+ So, wait, what was your idea?
+ Is that you remove the charging capability from the case.
+ Yeah, you can't charge it through the case.
+ You're just charging.
+ You're just putting full charge packs in the case when you want to use the AC inverter.
+ Oh, yeah.
+ Like, in all the cases, basically, you need to see.
+ And if you really want to charge it, you could just bring that mean well thing that I was
+ talking about.
+ Yeah.
+ Like, a charger for the packs.
+ Yeah, but you couldn't.
+ Yeah.
+ No, so I think that that mean well thing you're talking about is the only charger, but you never
+ charge the pack through the case.
+ You just charge the pack.
+ Yeah, yeah, yeah.
+ Do we think that's, like, completely unreasonable?
+ Like, we just have one pack in a case, and the only way you charge it is the pack itself.
+ Yeah.
+ I think the decision point for that is the availability of AC inverter slash chargers.
+ Like, if a one unit solution exists.
+ Yeah.
+ Because in terms of effort, it's not really that much effort.
+ The only part where it adds a little bit of effort to me is, I feel as though, so I want
+ to get rid of charge and discharge at the same time functionality.
+ Hold on.
+ Let's get some questions in.
+ I'm going to just do a bulk dump from Claude, and it'll reference all the Google Drive files
+ and the notes I've been taking about it.
+ What was the one that we were talking about, about the modularity?
+ Like, was that promised?
+ Yeah, it was the module TH to require.
+ And another one.
+ I feel like that's complex.
+ Weight limits of the pack.
+ What the?
+ I don't think we have a weight limit.
+ Yeah, weight.
+ I don't think that is something.
+ Yeah, that's 100%.
+ I mean, that's just, like, something that is, like, a really hard thing for us to get.
+ Because then, like, if we don't hit it with our custom components, then what?
+ We're going to customize it and optimize on weight.
+ Like, that's, like...
+ All right.
+ Next one?
+ Yeah.
+ Maybe, can you query hot swappability?
+ Yes.
+ Or if you guys have it already?
+ Yeah.
+ So, I feel like having discharge and charge at the same time is complex.
+ There's a hot swapp.
+ It depends on what's doing the coordination.
+ Like, you're saying AC side, DC side, all the sides?
+ Any other questions?
+ Mostly in general.
+ Okay.
+ We'll start with those.
+ But, like, just, yeah.
+ Mostly in general.
+ Like, if I am...
+ Let's say we did have a charging port on the case.
+ Mm-hmm.
+ So, I'm trying to charge the battery through the case.
+ But I'm also trying to draw power from that battery.
+ Yeah.
+ So, I'm hoping that the bi-directional inverter...
+ Just takes care of that?
+ Takes care of it for you.
+ I think that's a...
+ But, and even if it's...
+ I have a USB thing plugged in that I'm trying to charge.
+ Yeah.
+ So, you think it would take care of the AC and the DC part?
+ But here's the cool part about the DC part.
+ The DC part, you just let physics do it.
+ Nice.
+ So, ultimately, the DC bus...
+ Oh, yeah.
+ I would look at it like...
+ The DC bus would be...
+ It's just like a pool of water.
+ It's a lake.
+ The USB shit just sipping from a straw.
+ Yeah.
+ And then you've got the AC, DC charger.
+ It's just throwing water in.
+ That's the water coming in.
+ Mm-hmm.
+ And then the dam.
+ You know, you control how much the, like, power generation is through the dam.
+ Yep.
+ Open the gate.
+ Close the gate.
+ That's the AC inverter side.
+ So, do you think that's realistic for us to hope that the AC inverter is going to do that part?
+ The AC inverter is not going to manage the DC side.
+ Yeah.
+ DC side is just whatever.
+ Yeah.
+ The inverter is the dam.
+ The straw is the PD.
+ Uh-huh.
+ There's many straws.
+ There's...
+ There could be a straw.
+ Yeah, yeah.
+ The batteries are straws.
+ But is it going to manage the AC part of me trying to charge the case at the same time
+ that I'm trying to draw AC power from it?
+ Yeah.
+ So, a lot of these things, what they do is they'll have a pass-through function.
+ Yeah, yeah, yeah.
+ Yeah.
+ So, hopefully...
+ So, that's, like, kind of realistic.
+ Yeah.
+ Hopefully, it has that management, the pass-through function.
+ And then, also, it has enough overhead to be able to divert to the AC charger side of things.
+ Oh, wait.
+ Hold on.
+ So, here's what we found.
+ So, was modularity a strict requirement?
+ Partially, with an important distinction, the two-pack removable design, the case shall
+ carry two battery packs simultaneously in dedicated slots, is tagged as a customer-stated.
+ However, modularity is a broader concept.
+ It doesn't appear as a stated requirement anywhere.
+ The customer-stated requirement, specifically, two removable packs in dedicated slots, not open-ended
+ modularity.
+ Now, is that in the contract language?
+ No.
+ Not in the contract language.
+ None of this is in the contract language.
+ It's not in the contract.
+ Where it gets messy is the fact that, like, it's what we responded to it, right?
+ Like, they might have said that, and we're like, oh, yeah, we can do that.
+ That's the contract.
+ But we are directly going back on, like, what we've pulled in.
+ Right.
+ So, this is where I think the expectations management is where I think the pickle is, because, like,
+ we're in a place where there's these two extremes, okay?
+ And, heck, even people-wise, there's two extremes, what the CEO says and what the CTO says, okay?
+ And I think on our extreme, including Darren, we're actually, like, not an extreme.
+ We're actually reasonable.
+ On what we're trying to deliver right now?
+ Just in general.
+ Even before, it's still fairly reasonable.
+ It's not like everything, and the kitchen sink?
+ Is that the same?
+ Yeah, yeah.
+ Throw in the kitchen sink.
+ Yeah, but it's like, this thing is looming over us, and that's why we can't, that's why
+ I think we're having a hard time.
+ And it's like, the social aspects, it's like, okay, we got these players who are Dana, which
+ I'm assuming he's a contracting officer?
+ Something like that, yeah?
+ Yeah.
+ It's between Dana and Shaw, Captain Shaw.
+ Well, Shaw is, like, technical point of contact.
+ Okay, yeah, yeah.
+ I think.
+ Like, he's the one who fields the equipment.
+ Yeah, yeah.
+ Dana's the one who, like, is a liaison through making this ideation.
+ So, you got an end user, you got someone in the middle who's also partially, like, an end
+ user.
+ It's like, you know the bare minimum.
+ How do you spell Dana?
+ Is it D-A-N-A, I think.
+ D-A-N-A, that's it?
+ Yeah.
+ Okay.
+ You know they're going to be, like, very disappointed.
+ Yeah, which is, like, I mean, that's just kind of, like, what we have to do.
+ Like, we have to disappoint them to an extent because I think we fucked up our expectations
+ with stuff, like, with a fixed contract.
+ Like, I think you just have to say, like, this is what we're, the record of you.
+ It really comes down, the thing that got fucked up is probably just.
+ Overpromising?
+ The rifts.
+ No, the rifts.
+ Oh, the rifts.
+ The rifts and the, which is ultimately a function of, like, the burn rate.
+ Well, that too, yeah.
+ Like, if we still have, like, the same team, we can deliver them what we want.
+ But I don't know if it was necessarily the smartest.
+ I don't know.
+ If we thought we were going to sell it as a marketable product, then it was very good.
+ If we were just doing it all for this contract, then we should not have set those expectations.
+ And then this is kind of, like, back to the John versus, like, Darren and everyone else thing.
+ It's like, do we want to?
+ Because that whole idea, I think, of the Sibbers are, like, oh, let's try to get money into these small businesses so that maybe they make something marketable and, you know, bring it out there.
+ It's like, this is money to, like, make something.
+ Yeah, to innovate.
+ I mean, that's the point of the Sibbers.
+ But John's idea, and I agree with it too, is let's have base functionality that meets the contract.
+ And then from there, we can make whatever our own decisions are on how we want to produce this product.
+ And we're not bound by delivering to the contract.
+ You disagree with that, or you don't think that's what his perspective is?
+ It's like, if you're already in an area of, like, austerity, you think all of a sudden things are going to change.
+ Like, there's some potential market demand here, but we're not trying to pursue any of it.
+ It's like, I don't know.
+ I personally think, like, we're just in, like, a holding pattern until one of the three opportunities kick off.
+ Yeah.
+ And then it's like, okay, now we have a production.
+ Because now there's, like, money to pursue.
+ Okay.
+ So you're saying that this is just a delivery of the contract then, right?
+ Yeah, ultimately.
+ Now it is.
+ Yeah.
+ That's what John wants.
+ Yeah, I think that's what John wants.
+ We're in a tough place.
+ I mean, if that's our direction, that's fine.
+ Anyways, we should probably get back to de-scoping, right?
+ Yeah.
+ Yeah.
+ So the thing we were debating was, I don't know, kind of overall.
+ But...
+ To me, the de-scope for us, I think, really is just parts.
+ Yeah.
+ What parts can we remove to make integration efforts easier?
+ And, okay, one of the ones you were talking about is charging and discharging at the same
+ time.
+ Yeah.
+ At the pack level, it's a given.
+ That it needs to happen, you think?
+ No, no.
+ Oh, that it's not going to happen.
+ No, it just happens.
+ Oh, because it's DC.
+ Yeah.
+ It's unregulated.
+ Okay.
+ So whatever happens is whatever happens.
+ Yeah, whatever has the higher delta V gets...
+ Power gets drawn from that.
+ Right, right.
+ It's like the fucking weather.
+ Yeah.
+ Higher pressure, a little pressure.
+ Yep.
+ Wind's going to go there.
+ But I will say, part of the in and outs, you know, charging, discharging thing, I did
+ put a comment where I think it's also like, you know, does USB-C do it, too?
+ Discharge?
+ Does it have a charge controller?
+ USB-C, like as in charge controller, like it'll regulate how much...
+ We're charging via USB-C, let's say if it ends up there, and then we're discharging through
+ high current.
+ Well, I'm assuming there's two ports for power.
+ USB power?
+ Oh, maybe we're not allowed.
+ Yeah, okay.
+ So we were talking about one bus.
+ Oh, shit.
+ Just through USB-C?
+ What are you talking about?
+ Well, I think there's like a regulated thing, which is USB-C for GC, I-O, or maybe just O.
+ And then for the other side, it's the high current contacts.
+ Oh, yes, yes, yes.
+ Oh, okay, okay, okay.
+ Yeah, okay.
+ Okay, so there's two...
+ That is a bit of a compromise.
+ The minimum is like, the minimum, minimum is it's just a USB-C source sync, and you get
+ really shitty power, but that's not viable.
+ So, yeah, we're in agreement that there is this USB-C, but you'll be able to just like
+ natively without us adding components, charge the pack through that high current DC, and
+ just charge the pack through the USB-C.
+ Wait, one more time, sorry.
+ Like charge and discharge at the same time.
+ So, just charge through high current, charge through USB-C?
+ Other way.
+ Oh, or it could be vice versa.
+ The reality of it is, if you're charging via USB-C, it's just going to go, oh, right out
+ the door.
+ And then if you're, let's say it's the other way around.
+ Let's say you're charging via high whatever, and this is just charge, it's going to go right
+ out the fucking door.
+ The DC bus is, that's how we want it.
+ The DC bus and ultimately the batteries are your accumulator.
+ Yep.
+ It's like that's what's allowing all this to happen, and don't worry about what's happening
+ inside.
+ Yep.
+ Yeah.
+ And that's good.
+ That's how we want to top it.
+ Yeah, it's a lot less complexity.
+ Okay.
+ Cool.
+ And then, you know, the BMS we wrapped over it.
+ That is the protection factor.
+ Yeah.
+ Like overcurrent protection.
+ Yeah, overcurrent, balanced cells, temperature, a thermal cutoff.
+ Okay.
+ Okay.
+ The voltage.
+ No, no.
+ Throw that out the door.
+ So we're on pack.
+ Heaters?
+ Nope.
+ Yeah, I think no.
+ Okay.
+ Waterproof.
+ I put in quotations, because I feel like maybe we could, is it IP66, like just like you
+ splash water on it?
+ I don't know, about six.
+ Number seven, IPX7, that one is, I think, 30 minutes under one meter of water.
+ I don't know where the reference is, like, very common.
+ Yeah, do we think we can get away with one layer lower than that?
+ Yeah.
+ Can you just wiki, like, IP English protection?
+ Can I cloud it?
+ Yeah, you can cloud it.
+ It doesn't matter.
+ As long as it puts up a table, it tells you what their time durations are.
+ Summary of different rules.
+ Here we go.
+ Here we go.
+ Four, five, six.
+ Six K?
+ Yeah.
+ Six K is high time.
+ Oh, high pressure jets?
+ Oh.
+ I think we could even do five.
+ Fuck, these are different.
+ Okay, so just because you meet five doesn't mean you meet seven.
+ Just because you meet seven doesn't mean you meet six.
+ They're mutually exclusive of each other.
+ Yeah, so there's a, yeah.
+ So, like, I would say, yes, it's a seven target.
+ You think so?
+ Yeah.
+ So it does have to be actually water-free.
+ Well, we could say, like, we designed to it.
+ So it's like, please don't use this in the rain.
+ And if you're going to use it in the rain.
+ We can't guarantee.
+ Like, take it off the ground and put a cover over it.
+ We can't guarantee that it's going to be water-free.
+ Yep.
+ But we designed in that manner.
+ All right.
+ I'm just going to put a bunch of these boost buck converter and USB PDs
+ and just see if any of them will do our bidding.
+ Nice, nice.
+ Which is my guess as to where Naderwa and the whole team were at.
+ They were like, because there was, it's funny, I was looking at it.
+ I think I told you about this.
+ I was looking at Amazon of, like, what would I need to do to get this thing off the ground?
+ I'm like, wait, these are already bought.
+ We got exactly the same thing.
+ They had to make the Aries case V1 work.
+ Yeah.
+ And so I'm just like, damn, this is exactly how I would have gone about it.
+ Yeah, yeah, yeah.
+ Okay.
+ Let's talk about HMI, I guess.
+ I don't think the pack needs any paper display.
+ I think all it needs is four LEDs to show the state of charge.
+ We're good with that?
+ Yeah, I think so.
+ It probably does need a safety, like, power-on, power-off, like, mechanical power-on, power-off.
+ Or do you disagree?
+ I disagree.
+ You don't think it needs it?
+ No, I think it needs a software one.
+ For what?
+ Oh, yeah, yeah.
+ I think it's a software on-off switch, too.
+ I agree.
+ It's not mechanical.
+ Yeah, I don't think we need a mechanical one.
+ Okay.
+ I'm good with that.
+ I had keep blackout mode just because it's really easy.
+ Yeah.
+ But it does add another button.
+ I was thinking the impact is button and just the control capability.
+ It's a button to hold the screen on-off.
+ Yeah, yeah.
+ I think it's fine.
+ Or LED is on-off.
+ I think it's fine, too.
+ Okay.
+ Stick with our 1.5 kilowatt hour.
+ Yeah, to me, it's just, like, do you have more cells or less cells?
+ But I will say, as a lever, to adjust, like, let's say the case keeps getting really big.
+ Sorry, not the case, the pack.
+ Granted, there is no true size constraint.
+ This is just what I was talking about.
+ Yeah.
+ Oh, yeah.
+ The radio target, like, pouch thing, that's definitely an alive shipping.
+ Yeah.
+ In terms of how big it is.
+ Okay.
+ Okay?
+ So I think there's Google room there.
+ Like, let's say we don't have enough space to put all the shit in.
+ Yeah, just make it a little bigger.
+ Yeah, just make it a little bigger.
+ Or make this a little smaller.
+ Whatever needs to happen.
+ Okay.
+ As long as it can satisfy the alpha power requirement.
+ So I'd say the floor is definitely 1 kilowatt hour.
+ I'd just be mindful.
+ Like, at 1 kilowatt hour, there might be de-rating that occurs.
+ Yeah, on some of the output.
+ Yeah.
+ But the thing is, like, we won't, I don't think we'll be able to, like, I don't know.
+ Can these, these, maybe there's a way to tell all the output types to reduce their output current capability.
+ We were talking about this.
+ That's the de-rating strategy.
+ But if your cell stack can satisfy all the power, no matter what SOC you're in, then you don't need to use that.
+ So that's the benefit of having a bigger cell stack.
+ It's called the state of power.
+ It would reduce the complexity if your cell stack's bigger.
+ Okay.
+ Yeah.
+ I mean, I'm good with, then to me, I think decreasing the electrical risk and complexity is the biggest thing.
+ If the case needs to be a little bit bigger, it needs to be a little bigger.
+ Okay, cool, cool.
+ That'd be my opinion.
+ Yeah, yeah, yeah.
+ I agree.
+ Maybe if it could just be one.
+ Would it be massive?
+ It'd just be twice as big.
+ But in terms of power, electronic space, not that much bigger.
+ Because, like, we're still going to have a USB-C controller and converter.
+ We're still going to have high current contacts.
+ But you're saying that one pack has three kilowatt of power.
+ Uh-huh.
+ I mean, does that fulfill the contract?
+ Yes.
+ That's, like, a significantly worse product, for sure.
+ Maybe, yeah.
+ Just because, like, it gets away from the whole man portability thing.
+ Well, relative to, what was the human engineering?
+ 40 pounds.
+ 40 pounds?
+ Yeah.
+ It could probably be right there.
+ The only shitty part, it's not going to get thicker.
+ It becomes immensely harder to make it thicker.
+ So that's kind of...
+ So then it's going to just get fatter?
+ Yeah, I don't think...
+ Longer?
+ Or wider, longer.
+ I don't know if that's reasonable.
+ Because you've got to stack more cells in there.
+ Yeah.
+ Yeah.
+ I also don't think it is fat.
+ All right, this was...
+ I don't think it has any wireless comms.
+ Fuck yeah.
+ Yeah, no wireless comms, for sure.
+ The wireless comms is a lot on my end.
+ Because that's, like, it cuts a component.
+ So do we...
+ Yeah, that's a whole Bluetooth chip out, which is...
+ I was going to say, like, that's going to take a while for me.
+ Do we have a firmware port?
+ I think yes.
+ Yeah, because I don't want to open up that case every single time I want to flash firmware.
+ Yeah, can we just fly off the pins to the comms connector?
+ Yep.
+ That's my thought.
+ Nice.
+ But it's going to need to be a separate one, right?
+ It can't be the same USB...
+ Or can you do it over USB?
+ Like, can we use the same USB-C port that we're using for charging?
+ Or does it need to be separate?
+ I'd say it's got to be separate.
+ Here's the thing.
+ We're already going to have a signal connector.
+ I don't know how many pins you need.
+ I mean, minimum...
+ What's the signal connector for?
+ Oh, to like...
+ Oh, for the can.
+ Gotcha.
+ Yeah, the can to the pack.
+ Oh, for can, I need four.
+ Oh, sorry, three.
+ Or three.
+ So, yeah.
+ So, it's just the data port that we use for the case.
+ Cool.
+ Right now, the way that it's set up is, at least for flashing, I can only do...
+ I need either a USB port or I need three pins for flashing.
+ That's just flashing only.
+ That's fine.
+ I mean, so, like, the data port between the case and the pack right now just has, what,
+ three pins for can or whatever?
+ Yeah.
+ Just make it six pins and have three of those.
+ Perfect.
+ Let's do it.
+ Yeah, don't forget interlock pins.
+ Oh, interlock pins, yes.
+ So, then that's eight pins.
+ Sure.
+ But same idea.
+ I mean, we're not going to split hairs over that many pins.
+ That's easy enough.
+ And we can make our own customer adapters to make them break out whatever we want.
+ Uh-huh.
+ Yeah, exactly.
+ So, another thing was, like, I was thinking on the enclosure front, like, handling.
+ So, I was thinking bare minimum, one handle.
+ One handle.
+ One top handle.
+ One top handle.
+ So, you can put it in the case.
+ That's it.
+ Yeah, that's fine.
+ Yeah.
+ One top handle.
+ Oh, data logging functionality.
+ I was thinking, like, the minimum is no.
+ Data logging.
+ That's just me.
+ Yeah, I'm making more firm.
+ That one is actually no big deal.
+ Okay, cool.
+ But wait, wait, hold on, hold on, hold on.
+ No, because we don't.
+ Like, data logging in the sense of just, like, fault logging.
+ Yeah.
+ Not actually.
+ And, like, some sort of algorithm to, like, clean up the memory every once in a while.
+ If I just stick with the onboard flash memory, which is about two megabytes, which that's, you
+ can get a lot, a good amount of logs there.
+ Okay.
+ This is, what are you using?
+ STM?
+ Yeah, STM.
+ Okay.
+ So, yes, native.
+ Yeah, maybe just, we should define, like, maybe just faults only.
+ Faults only.
+ Yeah.
+ Faults only and maybe, like, something that tracks total throughput energy.
+ Here's a question.
+ Yeah.
+ What would we do with that data?
+ The faults only?
+ Faults only, I could very see a use for that.
+ Oh, yeah, for sure.
+ Total throughput?
+ But total throughput?
+ I don't know, man.
+ You could make it to come up with a really shitty SOH algorithm.
+ Yeah, but the thing is, like, how long are they going to be fielding this?
+ Yeah, that's the other part.
+ But it's just, like, more of, like, a marketing thing.
+ Like, look, we have SOH.
+ I would say, no, that sounds like EOS territory.
+ Yeah, yeah, yeah.
+ Let's not go there right now.
+ We're putting the carriage before the horse at this point.
+ So, faults only.
+ So, to me, we have our pack here, right?
+ Other than, I don't think, like, we're not really going to define the current.
+ Power output, am I?
+ 100 watts.
+ I don't think so.
+ Okay.
+ I don't think so.
+ Because it has a lot of dependencies.
+ I think it's, like, the cell stack.
+ But if we're leaving the cell stack where it's at, like, that cell stack nominally can be 3,000 watts.
+ And that's more than enough to drive, like...
+ Oh, yeah.
+ We're chilling.
+ 3,000 watts.
+ Like, 260 watters at the case plus 2,000 watt conversion.
+ 3,000 watts can knock you off your rocker.
+ You're good.
+ It's pretty good.
+ It's pretty healthy.
+ It's, like, the equivalent of, like, what?
+ Like, a Ford and some odd change horsepower motor?
+ Oh, 750 times, 1 kilowatt.
+ 750 is 1 kilowatt, approximately.
+ Yep.
+ I think it's technically...
+ Wait, 750 is 1...
+ Wait, 750 watts is 1 kilowatt?
+ 750 is 1 horsepower?
+ 745 watts is 1 horsepower.
+ Yeah.
+ Somewhere around there.
+ Yeah.
+ All right.
+ It's like a spicy lawnmower engine.
+ Very spicy.
+ I'm going to now...
+ Let's talk about the case.
+ Yeah.
+ Case.
+ I will now forever refer to...
+ This is, I think, the bigger mind can really slash some shit.
+ I will forever refer to these types of batteries as spicy lawnmower engines.
+ Uh-huh.
+ It's hilarious.
+ They're very spicy.
+ Oh, yeah.
+ Like, the short-circuit capability of this thing is fucking insane.
+ The power density is insane.
+ Uh-huh.
+ All right.
+ I think we should start with the biggest, highest-level ones.
+ Hit us.
+ And to me, that is...
+ Rattle them off.
+ How many packs are in the case?
+ To me, that's the highest level.
+ Well, if we come to the conclusion that 1.5 kilowatt hour is acceptable, which I think we have,
+ then I would say two.
+ Two.
+ And are those...
+ But what are we contractually obligated to?
+ Nothing, but Shaw is expecting us to compete with...
+ Yeti and not get shittier than if you wanted.
+ Uh-huh.
+ Yeah, yeah, yeah.
+ So, I would say that that really drives it towards two.
+ I think...
+ Just from a capacity standpoint, right?
+ Uh-huh.
+ Yeah, yeah, yeah.
+ I think the complexity side of the house, it's not super complex.
+ Because, like, the voltages are going to be reported over can.
+ Yeah, for two, you're saying, right?
+ Yeah, yeah.
+ So, I think Mario just needs to come up with a strategy of how, like, cascading occurs.
+ That's...
+ As long as we have, like, some external contactors, pre-charge circuits, I can do that.
+ Is hot swapping being grouped into this combo or a separate combo?
+ Hot swapping being grouped.
+ Like, are we assuming if we have two packs, they hot swap, or no?
+ Yeah, so with Mario's strategy, it would be hot swappable.
+ Yeah, it definitely would be.
+ So, like, how it would work is, pack one, once you hit the on button or whatever, it pre-charges into the bus.
+ Okay.
+ Pack two, different SOC, but let's say it's higher.
+ Or, sorry, let's say it's lower.
+ Lower, yeah, lower.
+ Pack one's going to discharge, and then once it's close, this one's going to come in line.
+ Yep.
+ And then they'll both discharge together, and they'll both have the same performance if they have no delta V.
+ Okay, so they'll equalize on their own eventually.
+ Yeah, oh, yeah, yeah.
+ I just kind of basically just keep monitoring the bus, and what's the bus voltage in the pack that's not connected to the voltage match?
+ Yeah, you might get – so when you go into the bus, like, the DC bus voltage measurement, it kind of can lie to you.
+ Oh, yeah, that's where you need to get, like, actually accurate readings from that point, because, like, millivolts really matter.
+ Yeah, I think the line to you, it's kind of vast because it ties into the bus, but what you could look at, too, is, like, total stack voltage, too.
+ Like, each series or parallel string that's connected in series, you do a summation of all, and then do, like, a kind of, like, oh, what is it actually at?
+ Because, like, once you connect to the bus, it's, like, am I measuring the cell stack or am I measuring the bus?
+ Yeah, yeah, yeah, yeah.
+ Yeah, it's –
+ Well, so the BMS – from the BMS, I can get the pack voltage and the cell voltage, so I can check both before anything.
+ Right, right, right.
+ And, I mean, you might know better than me on this one, a voltage sag.
+ So, like, once you connect a battery to a load, the voltage sag just a little bit, how large is that sag with lithium ion?
+ Okay.
+ Is there anything I have to worry about in that sense?
+ So, that sag is totally a function of the internal resistance of the cell stack.
+ So, it's, like, cell stack plus any other items.
+ Like, you have contactors in there.
+ They all add some level of contact resistance.
+ Yep.
+ Plus bars, whatever.
+ And there's a test that's conducted called DCIR, DC Internal Resistance.
+ Yep.
+ And that looks at a specific load case at a specific SOC, tells you what that sag behavior is.
+ So –
+ And the sag behavior is non-uniform across the SOC band.
+ Okay.
+ It's a smiley machine.
+ Well, my wonder is that when I connect this pack, let's say we have a 100% SOC and a 50%, once it gets down to 50%, one has a load, one doesn't have a load.
+ And I'm wondering, like, is there an offset I need to account for?
+ More than likely, yeah.
+ So, like, is that offset non-trivial?
+ Like, is it, like, a couple millivolts?
+ I am not sure.
+ I don't think it's in the millivolt range.
+ I think it's in the single-digit volt range.
+ Okay.
+ But we can do some math to figure it out because, like, DCIR figures are provided.
+ Hello?
+ Lunch app?
+ Quick question.
+ Yeah, should I send a lunch?
+ Yes.
+ Because we don't have Lindsay or –
+ Yes, please.
+ What are we going to do?
+ Tony is all this?
+ Where is everyone at?
+ Tony is at a – oh, no, he's doing a BD thing.
+ Oh, isn't he selling stuff at an OC?
+ He's selling stuff.
+ He's at a country club.
+ Yeah, he is.
+ Yeah, but –
+ Chipotle is what Danny said he wanted.
+ Oh, okay.
+ I like kava.
+ I would vote for kava, but I actually don't care, but –
+ Kava it is.
+ Sushi.
+ Kava vote?
+ All right.
+ Oh, my gosh.
+ I would say, like, kava slash Mediterranean.
+ There was a place that's straight up called, like, protein bowls or something like that.
+ Oh, I was going to say, what was the other one?
+ It's another – is it in the grill?
+ Do you want to just send a link for that?
+ Do you know how to do the Uber Eats thing?
+ No, but I'm going to figure it out.
+ I was just like – I looked at the time and I was like, nobody's going to order lunch for probably another hour.
+ Yes.
+ That's a good call.
+ Good call.
+ See, that's why they pay you the big bucks.
+ That's what it's for.
+ Yeah, without –
+ Tell Corey.
+ Tell Corey.
+ And Darren pushing us.
+ I'm down with Chipotle, too.
+ I don't care.
+ Spoken like a man who cares.
+ But, yeah, totally.
+ Yeah, I know.
+ It is a thing.
+ Since he's on a sidetrack –
+ Yeah.
+ This is me –
+ No, wait.
+ We should take a picture of this before we erase it.
+ Oh, yeah.
+ Okay, we're not erasing it.
+ Perfect.
+ Okay, just this is – I'm deriving all of this from my knowledge of electrical engineering.
+ I don't actually know if these are issues or not.
+ You're totally right, though.
+ It is an actual thing.
+ Okay.
+ So, like, we look at it like this, right?
+ Yeah.
+ Battery.
+ Two batteries, yep.
+ Yeah.
+ But the abstract inside here is modeled like this.
+ Oh, yeah.
+ And then –
+ Oh, yeah.
+ And the capacitors and deductions and resistance.
+ No, no, no, no.
+ You're right, too.
+ That's a thing.
+ But the model that they use for, like, black box modeling of this behavior is a two-rc circuit.
+ Oh, I see.
+ So, this part here is to capture this, like, lag and delay that occurs when you're pulling stuff out.
+ Like, why –
+ Like, this accounts for the voltage sag, but what accounts for the slow rise back to a digital voltage?
+ Oh, you've got to be able to calculate the time constant to be able to calculate how long it's going to take.
+ Maybe.
+ I don't know.
+ Probably.
+ Oh, that's a good way to look at it.
+ That's a good way to look at it.
+ But it's modeled in this manner.
+ I'm pretty certain.
+ Okay.
+ I don't know if this is in the right spot, but they call it the two-rc circuit.
+ Got it.
+ I mean, okay.
+ Two-r-one-c makes sense.
+ Yeah, yeah, yeah.
+ So, okay.
+ Now, the batteries, like, from a simplified perspective, I don't look at it like this.
+ I look at it like there's a fucking resistor in here.
+ Yeah, it's the internal series of resistance.
+ Right, right.
+ This is – to me, this right here – not to me.
+ This is an actual –
+ Yeah, I was about to say, that's how they –
+ This is DCIR.
+ That's how they define it.
+ Yeah, this is DCIR.
+ Now, when you're in some sort of situation where you're connected to a load, right?
+ Yeah, let's look at, like, the time plot.
+ It's like – oh, fuck.
+ I don't think I put one switch.
+ One switch.
+ It's fine.
+ Yeah, open circuit.
+ Yeah.
+ So, anyways, you'll see, like, I don't know, what is – whatever.
+ And what you'll see is it'll be really black.
+ And then once the event happens, this is, like, switch close.
+ Yep.
+ You'll see a load, it starts to decay.
+ Yep.
+ The shape is – eventually it'll be curvy.
+ Oh, yeah, yeah, there's a sharp drop off at the end, but for, like, most of it, it's black.
+ Yeah, or a constant – it depends on where you're at.
+ In the SOC's – right.
+ Spectrum.
+ Yeah.
+ Like, you'll see in terms of –
+ Like, the first 20% of a cell decays cash in the end of it seems kind of like this.
+ Yeah.
+ So this is SOC versus voltage.
+ Yep.
+ Yeah, so if you put that into here, that's the shape you're going to check to look at.
+ Okay, anyways.
+ Yeah, but when we tie this other battery in, that's the problem.
+ So I think there's a math you could do to figure this out.
+ I think so, too.
+ Yeah.
+ I mean, also with – but it's like, yeah, if you're – if the other pack is here, for instance, at its voltage, you know, that pulling into there, yeah, what's going to happen?
+ Like, there's going to be cross-currents flowing.
+ So it sounds like no matter what, though, that, like, zooming out from this and going back to the chaos attack assembly that we're making, we're going to have possibilities, sounds like.
+ Yeah, and here's the cool part.
+ Let's say we're wrong, and there is a large amount that goes cross-current.
+ Oh, yeah.
+ Instead of going, like, you know, I going this way, like that.
+ Oh, yeah, we don't want to.
+ I, one, I, two.
+ Okay.
+ The reality is it could go this way.
+ Yep.
+ It could go that way, which is totally fine.
+ It's totally fine.
+ The safety net that we have is we have a contactor control, and so what you could do is open the contactors.
+ The only downfall is, like, when you, when you open this one's contactor, let's say, for instance, this one's being, like, or, sorry, this one's basically just being charged, and this one's doing all the work.
+ Yep.
+ The other pack that doesn't have a contactor opening is going to see a large rise of current as soon as the pack comes offline.
+ Yes.
+ Yeah.
+ But if we have, if we have a power capability from a self-stack perspective, and power electronics or a contactor capability, oh, yeah, that's not a problem.
+ Yeah, it's not a problem.
+ Okay.
+ And then, I mean, so far, all the VMSs that we've been looking at, they can all discharge at, like, oh, sustained at, like, 120 to 130 amps, and then with that, that's without heat's anticipation.
+ So that's the question, is the, do the VMSs include less or not?
+ Ah, yes, okay, so.
+ Like, do they include switching or not?
+ And I think if they include switching, then we need to, like, be very mindful about what the DC out, unregulated DC out capability would charge.
+ Okay, so I looked into this yesterday.
+ Yeah.
+ We have two options, one with internal FETs and one with, you need an external SSR.
+ Uh-huh.
+ Obviously, with an external SSR, you can handle way more current.
+ Yeah, yeah, yeah.
+ Which I think might be the way we should go, just because the external SSR gives us so much more flexibility.
+ I think so.
+ I mean, it's nice to have the internal one.
+ Well, what can the internal ones do?
+ Uh, I believe, not much.
+ I believe they max out, like, 50 amps.
+ Oh, that's not enough.
+ It's not enough.
+ That's not enough.
+ Wait, wait, wait.
+ What's 50 times 35?
+ 50 times 35 is, uh, 106, hold on, yeah, 116?
+ I don't know.
+ Wait, 50.
+ 50 times 35, do it.
+ Tell us, computer.
+ Do it!
+ Oh, it's 175.
+ 175?
+ 175.
+ Fuck.
+ That sucks.
+ Yeah, it's that much.
+ That's super, really?
+ 50 times 35?
+ Oh, wait.
+ Put a zero on there.
+ I forgot to put the zero.
+ 750?
+ 1750.
+ 1750.
+ Yeah, 15 times 35.
+ That's pretty fucking good.
+ 1750.
+ Yeah, that's all right.
+ That's watts where we can get out of a BMS?
+ Yeah.
+ Yeah, that's at the lowest SOC.
+ Lowest one.
+ So, beyond the lowest at max 58.8 times 50?
+ Dude, you're looking at almost 3,000 watts.
+ That's not bad.
+ That is a contender.
+ I think so, too.
+ Do you guys want to get that?
+ Oh, here, let's get the...
+ You can do it on my computer if you want.
+ Or, actually, you can slide it.
+ Fuck it!
+ I want to do this one!
+ Where'd you order from?
+ The protein place?
+ The general protein place, yeah.
+ I think Mario's maybe had it with me before.
+ Wait, ID general?
+ The protein hub.
+ I just like this place.
+ Wait, PD general or ID general?
+ ID general.
+ ID general?
+ I don't see shit.
+ Wait, wait, wait.
+ Oh, I'm sorry.
+ ID office.
+ Oh, fuck.
+ I think I'm in...
+ No, I'm in under my wife's account.
+ That's going to be weird.
+ No, no, no.
+ Just imprison your wife.
+ No, no, no.
+ Maybe I'll log out.
+ Maybe...
+ Is there a way to do it not using the app?
+ Fuckers!
+ Well, I mean, if you do the app,
+ you can just say what your name is
+ when you go and join the order.
+ Oh, really?
+ Yeah, I did.
+ I thought last time they put my wife's name.
+ Oh, that's hilarious.
+ Yeah, yeah, yeah.
+ Okay, well, maybe...
+ I'm going to log out.
+ I'm going to log out.
+ I'm going to call this number right here.
+ Sign up!
+ What's the number?
+ Restaurant, call me about a reservation.
+ What?
+ You dog.
+ All right, continue as a guest.
+ Barbecue, steak, protein bowl?
+ Fuck yeah.
+ What's your favorite here?
+ I don't know.
+ I don't recall being here.
+ I don't recall being here.
+ Man, the way that they call these things,
+ you can get white rice or power grains.
+ Is that like a...
+ It's brown rice and quinoa.
+ Brown rice and quinoa.
+ That sounds cool.
+ No, no, no.
+ It is power grains.
+ I like power grains.
+ White...
+ Brown rice?
+ Quinoa fucks.
+ But brown rice?
+ I don't know.
+ Yeah, I would just rather have just all quinoa.
+ Like, yeah, right?
+ Like two different sizes of things.
+ Two different sizes of grain?
+ Yeah.
+ Plus, like, textural differences, like...
+ Or maybe they don't blast their brown rice.
+ Yeah, I think for what we presented there,
+ and now we don't present that as a function
+ because I just think it's a bell and whistle.
+ Yes.
+ Unless you think it's pretty mandatory.
+ I don't know.
+ Like, if I'm a lazy fucker,
+ which many people are,
+ I would rather leave the packs,
+ the heavy packs,
+ in the case to charge them.
+ Yeah.
+ Versus, like, pulling them all out to charge them.
+ I'd be like...
+ Or...
+ But...
+ You're not wrong.
+ Wait.
+ But...
+ What if you can...
+ That's like a quality of life increase.
+ Well, you can just...
+ So the...
+ The port on the pack...
+ Yeah, you could.
+ You then have to charge both individually.
+ All right, all right.
+ But...
+ We could charge them faster.
+ If you have two cables.
+ Yeah, yeah, yeah.
+ Yep, give them two cables.
+ Oh, dude, if you do,
+ they can charge faster.
+ I think we should probably
+ give them two cables anyways.
+ Oh, wait.
+ One cable per pack.
+ I think the...
+ I don't think we need to give
+ one cable per pack.
+ The bare minimum is no charging capability
+ through the case.
+ Yeah.
+ And then the...
+ Nice to have.
+ This is where maybe Derrick
+ can put his little spin on it
+ if he wants.
+ Well, his spin's gonna be...
+ Even the USB-C thing
+ is like kind of his spin on it.
+ Because we could do no USB-C.
+ Yeah, yeah.
+ Yeah.
+ You just carry these bricks around with you.
+ What would you want?
+ Wow.
+ I would want to have charging through the case.
+ Not as an end user.
+ As us engineering this
+ in the next two months.
+ Then that complication
+ is really through...
+ Does that exist
+ in a bi-directional?
+ But it does very much
+ limit...
+ Like, I guess, yeah,
+ we can look and see
+ if that's a very standard function.
+ But either way,
+ it limits the amount
+ of options we have
+ for that bi-directional inverter.
+ Potentially, yes.
+ Potentially.
+ And also just like...
+ That's why I think like...
+ Two-way current
+ through the case
+ just makes everything
+ much more complex.
+ Even if we come up
+ with the T-scope,
+ like, we're not going to
+ advertise what it is.
+ No, I know.
+ But, well...
+ So, that's why I'm like...
+ No, but I think
+ what we do have to do, though,
+ is say like,
+ all right,
+ you guys didn't want
+ to change the timeline.
+ Just make sure, like,
+ you're okay
+ if this is the battery
+ that we deliver
+ in that timeline.
+ Like, just to let you know,
+ like, this is what
+ it's going to be
+ and, like,
+ don't expect
+ anything amazing.
+ To me, that's the part
+ that we do need
+ to, like,
+ let them know.
+ I was sitting at,
+ no, we don't have
+ to have it.
+ Yes, I'd like it.
+ I don't know
+ if there's flexibility
+ for that answer.
+ Like, if we can't get it,
+ no.
+ What if it's easy?
+ Yes.
+ I think we can make it.
+ So, I'll put
+ no charge
+ through the case,
+ comma, stretchable.
+ Uh-huh.
+ Uh-huh.
+ I dig it.
+ If we have...
+ Yeah.
+ If it works, it works.
+ All right.
+ What do we think now?
+ Get to ports?
+ Yeah.
+ So,
+ I was thinking
+ maybe we drop down
+ to NEMA 5.15.
+ No, no big deal to me.
+ Yeah.
+ And then,
+ how many NEMA 5.15?
+ And I think
+ that's a function of...
+ Yeah.
+ Like you said,
+ not having to derate
+ makes it much easier, right?
+ Not having to derate
+ like the...
+ Because it's self-stacked
+ power capability?
+ Yeah.
+ Yeah, yeah, yeah.
+ It definitely does.
+ Well, like,
+ let's say we're shooting
+ for 2,000 watt,
+ whatever you call it.
+ That, like,
+ technically,
+ you're supposed to have
+ two NEMA 5.15 outlets.
+ Like,
+ two circuits.
+ Because they're 15 amps
+ a pop.
+ And it's only one.
+ 15 times 120.
+ Like,
+ 16 amps or something.
+ 16, 17 amps.
+ So,
+ one duplex outlet set
+ isn't enough.
+ Yeah, so...
+ Two outlet sets,
+ four plugs.
+ Unless we went NEMA 5.20.
+ Then,
+ NEMA 5.20,
+ you could do one duplex
+ and meet all your power required.
+ Well, I think
+ I'd rather have
+ four plugs
+ than two plugs.
+ I agree.
+ So, I think,
+ like,
+ two duplex NEMA 5.15s.
+ Yeah, I mean...
+ Because I don't think
+ they're going to have
+ any NEMA 5.20 devices.
+ It's a very rare fucking thing.
+ Okay, cool.
+ How many NEMA 5.20 devices
+ have you guys run into?
+ NEMA 5.20?
+ 5.20.
+ Like,
+ industrial equipment.
+ I don't know.
+ I don't know.
+ Like,
+ when have you ever seen
+ the sideways fucking plug?
+ Oh, wait.
+ I take it back.
+ I have.
+ This building has an outlet for that.
+ It has an outlet.
+ Where have you seen
+ the plug for it?
+ The plug?
+ It doesn't exist yet.
+ Not only that,
+ the only reason
+ it's sideways
+ is differentiated
+ to say that
+ it draws more power.
+ Like,
+ it's still the same
+ amount of voltage.
+ It's still the same...
+ It's a rejection feature.
+ Yeah.
+ Yeah,
+ because it's going to be tied
+ to a higher
+ current-rated breaker.
+ Yes.
+ Yeah.
+ Okay,
+ so I have
+ four 5.15 plugs.
+ Fuck yeah.
+ Now,
+ let's go to the DC side.
+ Maybe,
+ like,
+ two duplex
+ NEMA 5.15.
+ Two times
+ four outlets total.
+ Duplex.
+ Because I think
+ that's pretty reasonable.
+ I think that's fine, too.
+ all right.
+ So,
+ two 100-watt
+ USB-C.
+ Okay,
+ here's the catch.
+ Okay.
+ what if
+ the USB-C's
+ on the packs
+ are accessible?
+ So,
+ it's kind of tough
+ to manage, though,
+ because you remember
+ I was saying, like,
+ DC just figure it out.
+ The pool, yeah.
+ Yeah,
+ well,
+ it actually kind of
+ can fucking suck
+ if you have a load
+ on one,
+ and then it's like,
+ oh,
+ this one's...
+ Yeah,
+ trying to figure it out.
+ Yeah.
+ It makes it not as even,
+ so it makes it difficult.
+ So,
+ I think the bare minimum
+ is two.
+ Just because, like,
+ you're going to charge
+ a laptop,
+ you're going to charge
+ your whatever the fuck.
+ And we'll keep them
+ at 100 watts.
+ Yeah,
+ I think 100 watts
+ is solid.
+ And size is not
+ as limiting
+ of a factor
+ on the case.
+ Yeah, yeah, yeah.
+ I think that's cool.
+ So,
+ the big net warrior.
+ I think the easy answer
+ is zero net warrior.
+ I think it's zero,
+ yeah.
+ I think maybe,
+ and you guys can tell me
+ no,
+ it's unreasonable.
+ It's a stretch goal
+ to have two,
+ because they do make
+ these, like,
+ pretty COTS plug-and-play
+ things,
+ where all you just need
+ is you give it
+ 19 volts,
+ and then
+ it has
+ net warrior
+ and it does all that shit.
+ Do they have any,
+ like,
+ USB-C
+ to net warrior adapters?
+ USB-C?
+ To come out?
+ Yeah.
+ Yeah,
+ this does do that.
+ Because, like,
+ I see an AC-DC converter
+ here,
+ and you said
+ it's 19 volts.
+ Yeah,
+ so we would skip
+ over the converter part,
+ right?
+ Yeah.
+ It does the USB-PD
+ negotiation, too,
+ yeah.
+ It's a USB
+ data power distribution
+ hub.
+ What?
+ Wait, hold on.
+ Whoa, wait, wait, wait,
+ wait, wait, wait.
+ What is,
+ hold on.
+ What the hell is this?
+ What are you telling us here?
+ So,
+ I think all you would need
+ to do,
+ and they sell adapters
+ for regular USB,
+ all you need to do
+ is feed it,
+ this is the power brick
+ that comes with it.
+ 19 volts,
+ 180 watts.
+ Not bad.
+ That's juicy.
+ And just,
+ That's too juicy.
+ You can buy
+ adapters for
+ USB and
+ NetWarrior,
+ and you just feed those
+ to the external
+ IO port.
+ Well,
+ as far as I can tell,
+ also from what I was
+ looking up on NetWarrior,
+ wait,
+ are we going to include
+ communication from the
+ PAC,
+ or from the PAC
+ and or case,
+ to their NetWarrior
+ devices?
+ Hell no.
+ That's what I'm thinking,
+ just power.
+ Dual is power.
+ Yeah,
+ I like it.
+ Great,
+ that saves a lot on my end.
+ Yeah,
+ because like,
+ what are we going to
+ talk to it about?
+ I mean,
+ the only thing I can think of
+ is like state of
+ feelings,
+ state of health,
+ state of charge.
+ Commercial protocol
+ cables and adapters.
+ So,
+ such as USB or
+ J45,
+ RS232.
+ So it's like
+ power and
+ comms,
+ comms,
+ and comms.
+ Yeah,
+ so I would assume
+ they have a USB PD
+ adapter.
+ Worst case,
+ dude.
+ You can plug
+ their shit in there.
+ That's what I mean.
+ It's like,
+ it's just that
+ USB CPD,
+ it's like,
+ it's voltage tier
+ is 20 volts,
+ which is pretty damn
+ close to 19 volts.
+ So,
+ I'm going to do
+ zero times network
+ out and then
+ stretch goal.
+ Or do you think
+ we should
+ try to use that?
+ Maybe stretch goal
+ of one.
+ Or do we think
+ it's unreasonable
+ to...
+ Well,
+ I was just thinking
+ you buy that,
+ you get it a buck
+ converter to get it
+ 19 volts.
+ Maybe it has to be
+ a boost buck.
+ Wait,
+ are you saying
+ put that inside
+ the case?
+ Yeah.
+ Oh!
+ Yeah,
+ there's a stretch
+ goal bucket.
+ Again,
+ it doesn't seem
+ too hard to me.
+ And that does
+ give them
+ something that they...
+ But you remember
+ trying to de-scope.
+ No,
+ I know.
+ I think zero
+ and then...
+ I'm trying to
+ balance de-scoping
+ with giving them
+ something that said
+ like,
+ hey,
+ we tried to
+ make this
+ specialized for you.
+ Yeah,
+ yeah,
+ yeah.
+ Something that's
+ not asked.
+ Yeah.
+ And there's also
+ the balance of
+ what has already
+ been promised
+ and trying to
+ take up.
+ NetWarrior is
+ something that
+ we told them
+ we're going to
+ give you more.
+ And to me,
+ all this stuff
+ like USB-C,
+ NetWarrior,
+ it's like,
+ if we have
+ all the power
+ available to it
+ from the cell
+ stacks,
+ does Mario
+ need to
+ supervise his
+ units?
+ Yeah.
+ And I think
+ the answer
+ is probably
+ no.
+ Okay,
+ so that'll
+ be a stretch
+ goal.
+ Well,
+ maybe he
+ can supervise
+ like an
+ enable pin
+ or something.
+ It's not
+ does the MCU,
+ it's does Mario.
+ Mario is just
+ switching things
+ on and off.
+ That's how I
+ think of it.
+ He's a challenge.
+ I think it's
+ Waterproof 6's
+ Pelican Case
+ is Waterproof.
+ Yeah.
+ And then this
+ is just a
+ goal.
+ Say that again?
+ They all said
+ they're all
+ good while
+ they're lunch
+ orders.
+ Darren's not
+ getting anything.
+ Okay.
+ Go to
+ checkout.
+ Continue.
+ I can have
+ fork and
+ napkin
+ for only 25
+ cents.
+ It's not
+ bad.
+ Minimum.
+ Maybe
+ we could just
+ have like
+ status LED's
+ or something.
+ What Liz
+ brought up
+ yesterday,
+ I guess in
+ general,
+ this is kind
+ of a big
+ picture thing.
+ I see
+ everything
+ for regular
+ use of the
+ case on the
+ outside of the
+ case so they
+ can use it in
+ the rain.
+ Like all these
+ ports are on
+ the outside of
+ the case.
+ Yeah.
+ I think that's
+ fine.
+ Okay.
+ So,
+ the reason
+ Liz brought up
+ perhaps an
+ interactive display
+ is your
+ anchor yesterday.
+ There was a
+ button to like
+ cycle through
+ display,
+ she said.
+ All the
+ different things
+ that that was
+ showing,
+ do we want to
+ show that stuff
+ and or can we
+ fit it on
+ one screen?
+ so like if I
+ were an end
+ user,
+ I would like
+ to know a
+ non-multi-segment
+ LED version of
+ capacity.
+ Yeah.
+ Just one of my
+ pet peeves is
+ looking at like
+ five or four LEDs
+ and be like,
+ well, fuck, how much
+ energy do I actually
+ have?
+ Oh, you want to
+ know like a
+ percentage?
+ Yeah, I love
+ percentages.
+ Yeah.
+ I love
+ percentages.
+ Oh, yeah,
+ because it's like,
+ you know, anywhere
+ between like, say,
+ 50 and 75%,
+ but you don't know.
+ Right, I have no
+ clue.
+ And I think,
+ you know what,
+ 100 LEDs.
+ I think for larger
+ pools of energy,
+ the granularity does
+ matter versus like
+ small pools,
+ like little power
+ banks, it doesn't
+ matter because I'm
+ like, ah, fuck it.
+ Yeah.
+ Yeah.
+ Okay, so.
+ So I actually would
+ like a display that
+ is at least just
+ output only.
+ Yeah.
+ And we can cycle
+ through screens or
+ I don't think they
+ should have selectable
+ menus.
+ I agree with that.
+ Yeah, yeah.
+ No selectable menus.
+ We just provide them
+ with whatever we're
+ going to provide them
+ with.
+ Yeah, like maybe
+ there's a fault
+ screen, maybe
+ there's a SOC
+ screen, and maybe
+ there's a power
+ screen.
+ So that's what we
+ came up with is a
+ cyclable display,
+ non-interactable,
+ but there's a display
+ and it's cyclable.
+ I propose that
+ that lives, I guess
+ so the next question
+ is, does that live
+ inside the case or
+ outside the case?
+ Yeah.
+ I think it lives
+ inside.
+ Inside, yeah.
+ Yeah.
+ Because that's like
+ not, like you
+ don't, for outside
+ I think maybe
+ there's just some
+ LEDs.
+ Yeah, yeah, yeah.
+ Like status.
+ Status, whether
+ it's state of charge,
+ on or off, and
+ then output types.
+ And do we, to me
+ that display on the
+ inside is just an
+ LED display of
+ sorts.
+ It doesn't matter.
+ Unless it's
+ specifically called
+ out.
+ The only reason I
+ say LED is because
+ then you get, you
+ take care of your
+ like night and
+ day operation.
+ But I guess we
+ can figure out
+ those details.
+ Oh.
+ What about brightness?
+ For e-paper?
+ No, no.
+ For whatever
+ display methodology.
+ That's not e-paper.
+ Because like,
+ oh, you, you.
+ Ah, shit!
+ At nighttime, you're
+ blinded.
+ At daytime, like,
+ is there, do any of the
+ displays come with like
+ an ambient?
+ Like a sensor?
+ Light sensor that's
+ integrated, or you
+ don't have to do it.
+ Not that I know of.
+ That feels, that feels
+ extra.
+ Yeah, it does.
+ I like it.
+ So that's, that's why
+ I propose LED, because
+ I think you can mostly
+ get day and night with
+ one brightness.
+ Or no?
+ I don't know.
+ I think like, if you
+ have like a, like a
+ LED display.
+ LED display.
+ Uh, are you doing
+ OLED, QOLED?
+ I'm thinking like,
+ more basic, like,
+ like, almost like a,
+ almost like a, oh,
+ LCD.
+ LCD with an LED
+ backlining array?
+ Yes.
+ Oh, you, well,
+ that's staring.
+ Do you think that's
+ really shitty?
+ I don't think it's
+ shitty.
+ I, but I, well,
+ other than maybe like,
+ angles of viewing?
+ Not, maybe the
+ angles of viewing suck.
+ Because of the
+ crystals, you know?
+ Yeah, they're
+ polarized.
+ Yeah, it polarizes
+ it, whereas like,
+ the OLED's kind of,
+ it doesn't do that,
+ right?
+ OLED's like, if it's
+ a light source.
+ Ooh, yeah, that's
+ tough, man.
+ Freaky, freaky,
+ freaky.
+ You don't like it.
+ But I will say,
+ a lot of displays
+ in general,
+ especially cheaper
+ displays, get
+ fucking blown out
+ in the sun.
+ You can't see shit.
+ It's like, you're
+ really just gonna,
+ like, put your
+ hand over it.
+ And e-paper's
+ better at that?
+ Yes.
+ Yeah.
+ Definitely way
+ better in direct
+ sunlight.
+ Okay.
+ There's a bunch
+ of balls that
+ roll around.
+ So then, so
+ then, so then,
+ I think it
+ probably is an e-paper
+ display then, right?
+ But then the e-paper
+ display doesn't have
+ any backlighting.
+ I know, so then I
+ think you use the
+ LEDs on the outside
+ and you just don't
+ read the screen at
+ night.
+ No, you can get backlit
+ e-paper displays.
+ Or front-lit.
+ They have light-up
+ back-pick e-paper
+ displays, don't they?
+ Probably.
+ Maybe.
+ But I don't think it,
+ can it be backlit?
+ I'm looking right now.
+ E-backlit, e-ink,
+ display.
+ Maybe if the light's
+ bright enough,
+ I feel like I've
+ seen like certain
+ tablets.
+ Maybe.
+ Like certain types
+ of the upgraded
+ Kindle has like
+ a backlit function.
+ Maybe.
+ Oh.
+ Between the balls?
+ It looks like
+ this doesn't really
+ do a thing.
+ It really doesn't
+ happen.
+ Yeah.
+ So can you,
+ what's,
+ can we front-light the
+ front-light?
+ Oh, yeah, like,
+ yeah, exactly.
+ So we can,
+ that's what we're
+ going to target.
+ Yeah.
+ Maybe it's just like
+ a little light strip
+ or something.
+ Or maybe,
+ you can,
+ hopefully you can
+ buy a display
+ that has this
+ functionality,
+ where he can just,
+ Mario inside,
+ can just pull
+ the levers
+ and make it light up.
+ Yes.
+ We're not
+ considering an MCU
+ in here.
+ We're considering
+ it's actually you
+ and they're just
+ kind of controlling
+ things.
+ I can live with it.
+ That's like
+ the abstraction
+ of software people.
+ It's like,
+ I put myself inside.
+ Yep, that's how it goes.
+ All right, cool.
+ I think blackout mode
+ is really easy,
+ so I think we keep it on.
+ Fuck yeah.
+ It just adds a switch.
+ Who cares?
+ You're already
+ putting a bunch of switches.
+ So the other switches
+ we had,
+ one was a,
+ power cutoff switch.
+ Oh,
+ like a,
+ like a,
+ like a battery bus
+ bar cutoff switch.
+ Yeah,
+ like a master kill switch
+ or something.
+ We had talked about
+ that originally
+ being like an actual
+ like mechanical switch,
+ not just a software switch.
+ Yeah, yeah, yeah.
+ I think it's fine
+ to keep on the inside
+ of the case
+ because it's like
+ pretty easy to put there
+ and we're not that
+ space limited.
+ Yeah, I think so.
+ Like there's already
+ one in the group
+ concepts.
+ Yeah.
+ What do we call it?
+ Like master shutoff switch
+ or something?
+ That sounds cool, huh?
+ Master shutoff.
+ Parent shutoff switch.
+ Primary shutoff switch.
+ Master.
+ I don't know, man.
+ Main.
+ Ooh, main.
+ Yeah, main's a good one.
+ Main master.
+ I hate that.
+ Ooh.
+ Okay, so then we also
+ talked about switches
+ to individually.
+ These were more
+ software oriented
+ turn off DC out ACO.
+ Yeah.
+ I don't know
+ if they're actually required.
+ Like the Ecoflows
+ all have them
+ and I think it's
+ kind of stupid,
+ but I don't think
+ it's necessary.
+ Yeah.
+ Is it really?
+ Like there's no
+ fucking switches
+ to do this.
+ Yeah.
+ I think it's annoying.
+ I think it's silly.
+ The only reason
+ why I can imagine
+ the switches exist
+ is maybe there's
+ like a cost penalty
+ in terms of energy.
+ Like by having
+ the AC inverter on,
+ it's going to cost you something.
+ But you would use
+ the master cutoff switch
+ to mitigate that.
+ I guess so.
+ But then, you know,
+ you got to turn
+ that fucker on
+ to look at the SS.
+ I guess there should be
+ a general,
+ like I do agree.
+ I don't think we want
+ the AC inverter
+ running all the time.
+ That is cost energy.
+ I feel like these
+ are trivial things
+ though,
+ like these switches
+ and pins
+ on his microcontroller.
+ Like, are they not trivial?
+ It's trivial.
+ Okay, so then
+ we should have those.
+ Yeah, fuck it.
+ Yeah, they're trivial.
+ Okay.
+ What are we talking
+ about, you guys?
+ An AC slash DC
+ cutoff, shutoff switch.
+ Yes.
+ Just enable
+ or disable outputs.
+ Oh, easy.
+ Yeah.
+ Easy.
+ It's easy for him.
+ Okay, and
+ are those...
+ Because, like, if he recognizes
+ something, then he's going
+ to go over here
+ and he's going to say,
+ hey, turn off the...
+ We just got to make sure
+ that these connections
+ are soldered on
+ and they cannot come off.
+ That's the only thing.
+ So, the blackout mode
+ and those shutoff switches
+ all live external?
+ Yeah.
+ Fuck yeah.
+ I think on the outside
+ there's no e-paper display
+ and there's just
+ five LED indicators.
+ Yeah, do it.
+ Got to work on my consistency
+ a little bit
+ with external, outside,
+ trying to see the lashes
+ all over the place.
+ It doesn't matter.
+ The point is driven home.
+ This was, like,
+ charging and discharging
+ at the same time.
+ I think we're shooting
+ no charging.
+ Charging is the stretchable,
+ so I'm going to leave it at that.
+ Yeah, yeah, yeah.
+ Yeah, I think that's fine.
+ And...
+ Yeah.
+ Powerports only on outside.
+ Yeah, I think that's fine, too.
+ And the data
+ slash firmware port,
+ is that...
+ Can that be the same
+ port that connects
+ to the same data port
+ that connects
+ to the pack?
+ Or should it be
+ its own?
+ It needs to be something
+ to tap to the MCU.
+ So I think it can be
+ that data port, right?
+ Where the packs connect?
+ Yeah.
+ No.
+ Because they're, like,
+ they're pointless pins
+ that are going to the...
+ Or can.
+ Yeah, but again,
+ same idea where we're adding
+ a few other pins.
+ Yeah, maybe you could repurpose it.
+ Yeah, maybe it's fine.
+ Mario?
+ Yeah.
+ For the port on the case
+ for firmware updates
+ and data extraction,
+ do you want that
+ to be its own port
+ on the inside of the case
+ or do you want us
+ to use the same strategy
+ we're using on the pack
+ where we take that data connector
+ and we add a few extra pins?
+ Well, here's the thing.
+ The data connector
+ on the pack side,
+ we already added
+ three pins, right?
+ Yeah.
+ The mating side
+ is going to have
+ three empty cavities, too.
+ Is there a problem
+ if they're connected together?
+ Like, use these three pins
+ that go to the case MCU.
+ You're right.
+ Use these three pins
+ that go to the pack MCU.
+ If they're connected together,
+ is that a problem issue?
+ I don't think there's ever
+ an issue
+ because they're not, like,
+ forced to talk to each other.
+ Right.
+ The question is,
+ does that give us
+ additional capability?
+ No, no, wait.
+ Hold on, hold on, hold on, hold on.
+ These three pins,
+ where do we say
+ these three pins do?
+ On the pack side,
+ programming the MCU.
+ Okay, three pins for,
+ yeah, because I need...
+ They're for firmware updates.
+ Okay, three pins.
+ And for pulling fault bugs,
+ if you want.
+ Yeah, okay.
+ So, yes, yes, yes.
+ Is there an advantage
+ to having the case MCU
+ and the pack MCU
+ directly talk to each other?
+ With the same three pins?
+ Yeah.
+ Oh, it could be
+ for Flash and Loley.
+ Yeah, I'm not asking
+ about that, Mario.
+ Okay.
+ I don't want them
+ to talk to each other.
+ Okay.
+ What I want to do
+ is I want to recycle
+ extra pins
+ that are on the case side
+ that go fucking nowhere
+ and use it to, like,
+ oh, hey, Mario needs
+ to update the firmware
+ on the case.
+ Case, yeah.
+ Well, I'm going to leave,
+ I don't know,
+ maybe I'll leave
+ one of these things
+ plugged in.
+ I'm going to plug
+ a harness into
+ the signal connector
+ of pack number two
+ that goes to the case
+ and then I'm going
+ to reprogram that way.
+ Oh, so that I can
+ program it through
+ a connector on the case
+ to the pack?
+ But only for programming
+ the case.
+ Yeah, only for programming?
+ Well, no,
+ it might ramp together.
+ Never mind,
+ I take it back.
+ I was going to say,
+ I think it makes
+ too much sense.
+ Yeah, let's just add
+ a separate port.
+ Separate port.
+ Separate port.
+ It's on the inside.
+ Easy, easy, yeah.
+ Over-complicating
+ something that's simple.
+ You're right.
+ I love doing that.
+ Because the pack is,
+ the case is not
+ waterproof when the
+ lid's open.
+ Yeah, fuck it.
+ The thing is,
+ we're not going to be
+ reprogramming in the rain.
+ No, I'm just saying,
+ like, that's a...
+ That's a general consensus
+ here, right?
+ Yes.
+ Okay.
+ This is the last
+ ditch resort.
+ No heaters.
+ I agree.
+ Yeah, no heaters.
+ Should we still
+ provide them adapters
+ for all their shit?
+ Like, maybe a stretch goal?
+ Well, the thing is,
+ like, one of the things
+ we haven't talked about
+ is what is,
+ maybe I put it over here?
+ Fuck, maybe I didn't.
+ That's all right.
+ I'm going to add it.
+ DC,
+ DC in capability.
+ Yeah.
+ that right now...
+ Because I don't think
+ we've all addressed it
+ anywhere, right?
+ We've kind of addressed
+ it in saying
+ we're not having
+ charging of the case
+ as an absolute priority.
+ Yeah, so if you can't
+ do that, then
+ there's no dongles
+ required.
+ Yeah.
+ Yeah.
+ That's it.
+ Is that fine?
+ I think so.
+ I think so.
+ Yeah.
+ It's in line with...
+ Plus, it's like,
+ let's do our WAG,
+ and then show Darren
+ and see what he says.
+ Yeah.
+ Power port's only
+ on the outside.
+ Yeah, we said that's fine.
+ Yeah.
+ I think it's most useful outside.
+ I'd rather not open
+ the case to access power.
+ I agree.
+ So it's like,
+ charge and discharge choices.
+ You don't have to make
+ that choice if the case is...
+ That's like cascade
+ versus parallel.
+ No charge,
+ discharge stuff.
+ What?
+ What's that mean?
+ Cascade versus parallel.
+ Well, we are not going to do
+ parallel, I think.
+ Cascade versus parallel.
+ How many...
+ We wanted to have a mode
+ where you're charging both
+ packs at the same time
+ through the case
+ or a mode where you're
+ only charging one pack
+ at a time.
+ Oh, this is...
+ To me, cascade and parallel
+ actually applies
+ to both directions.
+ So even though
+ we're not doing
+ the charging side
+ through the case,
+ like let's say
+ that's off the table,
+ you still need to come
+ up with a strategy
+ for discharge,
+ whether it's like
+ discharge cascade
+ where this comes down,
+ ties together.
+ We talked about this earlier.
+ Oh, so we still do need
+ a strategy for that?
+ Oh, totally.
+ And are we having
+ separate modes
+ or it's just out of the box
+ it is what it is?
+ I think out of the box
+ it is what it is
+ because it's like
+ we can't get around
+ the physics of it.
+ Okay, cool.
+ Like charging
+ the modes make sense
+ but for discharge
+ the modes make no sense.
+ And then to me
+ the only thing
+ like I still see that
+ as something that
+ we should define
+ is like what's our goal
+ for total power output?
+ Yeah, I think
+ the lens to look at
+ for me is
+ subsection power outputs
+ and then the summation
+ just comes from those.
+ like you have
+ USB, CPD
+ maybe NetWarrior
+ and PrideUp
+ and then you have
+ AC inversion.
+ So I was saying
+ define the AC inversion tier
+ and then
+ those numbers
+ are the total power output.
+ So I need to define
+ the AC inversion tier
+ before I can say
+ how much power
+ these outlets are running?
+ The total output.
+ So like I think
+ for AC inversion
+ you could say
+ like 2000 watts
+ for example
+ or 1800 watts
+ continuous
+ and then you just
+ add up the USB-C
+ capabilities
+ to 100s
+ or whatever
+ and then that gives you
+ a total output
+ of 2200 watts.
+ Well, what if we want
+ full draw
+ on
+ these outlets
+ how many watts
+ do we need?
+ just need
+ well
+ it doesn't really
+ doesn't affect that?
+ Nah.
+ Okay.
+ Because you mean
+ it would never be
+ useful to all?
+ Yeah.
+ There's like a
+ fucking flaw
+ in the electrical
+ distribution system.
+ Like
+ you can plug in
+ a fucking power strip
+ and have 50,000 outlets
+ but it doesn't mean
+ you can take
+ however many watts
+ of power
+ Yeah.
+ You'd have to distribute
+ Oh, you're right.
+ You're right.
+ But the wires
+ are limiting
+ you know?
+ That makes more sense
+ to me.
+ So let's assume
+ though that they
+ want to plug in
+ exactly
+ that's why
+ we have breakers
+ into all four
+ outlets at the same time
+ what's like
+ a big device
+ they would plug
+ into all four
+ 300 watts per?
+ Probably
+ but I think
+ it's ultimately
+ like
+ circuit breakers
+ are going to
+ interrupt the elements
+ so it's probably
+ going to go like
+ outlets
+ are hidden behind
+ an AC power
+ distribution unit
+ like your
+ circuit breaker panel
+ and it's going to
+ have a breaker
+ for each
+ two plex one.
+ It's going to be
+ 15 amp here
+ 15 amp there
+ and then
+ we're going to have
+ there's probably
+ a main circuit breaker
+ that's already
+ on the inverter
+ where if it's
+ like above
+ 2,000 watts
+ it'll like
+ it'll probably
+ just kill power
+ completely.
+ So don't we need
+ a way for them
+ to access those
+ switches?
+ They probably
+ can
+ maybe we'll get
+ ones that can
+ automatically reset
+ or you just
+ flip open the lid
+ and
+ 2,000 watts
+ seems bigger
+ than we need
+ for four outlets.
+ Well technically
+ if you wanted
+ to fully drive
+ four duplex outlets
+ you would need
+ 30 amps
+ times 120
+ slot.
+ You'll get
+ 3,200.
+ I guess two outlets
+ if we're going to
+ I mean a standard
+ outlet can only do
+ like what
+ 17 or 1,800 watts
+ something like that.
+ Yeah, yeah.
+ Whatever.
+ 15 times 120.
+ 15 times 120.
+ That's it.
+ So 1,800 watts
+ is like the
+ total capability
+ of it.
+ Of one outlet.
+ Of one outlet set.
+ And the thing
+ is like
+ that doesn't mean
+ you can put
+ two 18s together
+ it means like
+ you can put
+ one 1,800
+ device
+ and that's it.
+ Well that's
+ what's fucked
+ about the
+ I know what you're
+ saying.
+ Alright so you
+ think if we have
+ four plugs
+ that you can plug
+ into
+ 2,000 is a good
+ limit?
+ Well it's
+ and that
+ number comes
+ from their
+ 1800 watt
+ like usage
+ that people
+ saw.
+ Okay.
+ Yeah.
+ Alright.
+ That's where
+ it's coming from.
+ Gotcha.
+ And plus like
+ your inverters
+ are probably
+ going to come
+ in like
+ But I think
+ they did have
+ more
+ they had
+ eight plugs
+ didn't they?
+ Yeah but
+ most likely
+ they didn't
+ have eight plugs
+ one day.
+ That's ridiculous.
+ That's fucking
+ great.
+ They're charging
+ everything.
+ Yeah.
+ What are you
+ going to do?
+ Alright so the
+ AC inverter is
+ 2,000 watts
+ and then the
+ total throughput
+ is 2,400
+ watts
+ because we
+ have
+ oh it's
+ 2,200
+ 2,200 watts
+ yeah.
+ AC charger
+ so that's
+ like kind
+ of a
+ pack side
+ right?
+ No I don't
+ know.
+ I think
+ we'll see
+ it depends
+ on the
+ stretch
+ you can
+ delete it
+ but
+ let's
+ keep it
+ keep it
+ in mind.
+ AC charger
+ how fast
+ do we
+ want to
+ charge
+ these things?
+ Yeah like
+ if there
+ was one
+ on there
+ I would
+ say
+ maybe
+ a
+ thousand
+ watt
+ charger
+ my logic
+ behind that
+ is
+ no sorry
+ 500 watt
+ charger
+ yeah
+ a logic
+ my logic
+ is it
+ takes six
+ hours to
+ fully charge
+ two batteries
+ three kilowatt
+ hour
+ yeah I think
+ we can
+ it's not
+ actually true
+ it's not
+ it's not
+ actually six
+ hours
+ it's probably
+ like eight
+ hours
+ but I think
+ 500 watts
+ I like
+ but if
+ you want
+ to charge
+ this set
+ and charge
+ our other
+ set
+ through the
+ case only
+ then I'd
+ say
+ 1000 watt
+ but let's
+ start with
+ 500
+ and who
+ even knows
+ if it's
+ there
+ and what
+ do you guys
+ think
+ I think
+ we give
+ two of
+ those
+ what do
+ you mean
+ how many
+ charging cables
+ are we
+ giving
+ them
+ this is
+ only if
+ it's
+ included
+ in the
+ pack
+ I guess
+ 500 watts
+ if it's
+ included
+ in the
+ pack
+ like you
+ buy a
+ pack
+ you get
+ a charging
+ cable
+ yeah
+ I think
+ that's
+ doable
+ too
+ all right
+ sure
+ so yeah
+ we'd
+ end up
+ giving them
+ like four
+ charging
+ cables
+ four
+ packs
+ oh look
+ at this
+ guy
+ whoa
+ oh man
+ can I
+ give you
+ a little
+ help
+ you gotta
+ adjust
+ your
+ gig
+ line
+ please tell
+ me it
+ worked
+ it didn't
+ work
+ are you
+ kidding me
+ I ended
+ up not
+ needing
+ it
+ but it
+ didn't
+ work
+ I'm
+ excited to
+ hear about
+ your
+ morning
+ at some
+ point
+ Tonya
+ adjust
+ your
+ gig
+ line
+ your buckles
+ offset
+ funny
+ keep going
+ keep going
+ to your
+ left
+ a little
+ bit
+ more
+ that's
+ too
+ far
+ go back
+ a little
+ bit
+ that's
+ perfect
+ that's
+ what a
+ gig
+ line
+ is
+ hell
+ yeah
+ dude
+ look at
+ this
+ bang
+ yeah
+ you're locked
+ in
+ I'm locked
+ in
+ is there
+ anything else
+ big we need
+ a empty scope
+ or that
+ I don't
+ I don't think
+ so
+ I think that's
+ pretty much
+ it
+ okay so
+ we covered the
+ adapter
+ docker
+ because
+ there's
+ no
+ docker
+ needs
+ to be
+ running
+ docker
+ compose
+ up
+ dash
+ d
+ it
+ depends
+ should we
+ give them
+ a
+ so
+ now
+ it
+ was it
+ running
+ before
+ oh yeah
+ it was
+ running
+ before
+ it was
+ already
+ running
+ when I
+ first
+ yeah
+ now
+ it
+ cool
+ but
+ it's
+ for
+ demo
+ videos
+ charging
+ okay
+ let's
+ make
+ this
+ so
+ that
+ this
+ just
+ starts
+ on
+ because
+ I didn't
+ shut it
+ down
+ or
+ anything
+ like
+ I didn't
+ I didn't
+ slurge
+ the computer
+ I mean
+ that's so
+ wild
+ like a
+ DC
+ boost
+ buck
+ that takes
+ in any
+ DC
+ and converts
+ it to
+ whatever
+ 52
+ 58 volts
+ whatever
+ that's the only
+ thing it was
+ so
+ and then
+ on the other
+ side
+ you have
+ yeah
+ all good
+ and that's
+ charging
+ people
+ yeah
+ but it's
+ that's
+ that's
+ hard
+ yeah
+ it's like
+ it's hard
+ and it's
+ you gotta
+ buck
+ boost
+ on the
+ input
+ side
+ and then
+ you have
+ to have
+ a DC
+ charge
+ controller
+ on the
+ output
+ side
+ to be able
+ to charge
+ the battery
+ well I think
+ I would want
+ the boost
+ to be
+ also
+ on the
+ cable
+ like
+ right
+ right
+ right
+ so you need
+ to have
+ both
+ it's like
+ buck
+ boost
+ on the
+ inside
+ and then
+ you have
+ to like
+ be able
+ to regulate
+ what
+ out
+ is
+ maybe
+ the buck
+ boost
+ can
+ do all
+ of it
+ in one
+ that's
+ what I mean
+ but I
+ still
+ think
+ it's
+ like
+ I don't
+ think
+ we should
+ push
+ for
+ meetings
+ yeah
+ so
+ it's
+ basically
+ like
+ a DC
+ charge
+ controller
+ yeah if
+ they really
+ want it
+ maybe that's
+ a solution
+ for it
+ so I
+ so I
+ feel
+ like
+ the
+ one
+ that
+ we
+ just
+ came
+ up
+ with
+ we
+ could
+ probably
+ get
+ done
+ there we go
+ okay now
+ it is set
+ to turn
+ on no matter
+ what
+ so
+ do you need
+ the lunch
+ we just did
+ okay that's
+ fine
+ you should
+ set to go
+ so
+ here's the fun
+ part too
+ it ended up
+ being like
+ we were sitting
+ at a table
+ having breakfast
+ so it wasn't
+ really like
+ okay but you
+ want to be
+ ready
+ but I was
+ like let me
+ show you
+ what I'm
+ talking about
+ hold it
+ up
+ one second
+ it was
+ like a
+ protected
+ like it
+ was a
+ password
+ protected
+ network
+ I'm not
+ going to
+ let the
+ waiter
+ the
+ wifi
+ password
+ I'm just
+ going to
+ keep moving
+ and so I
+ was able
+ to just
+ present
+ like
+ we're not
+ going to be
+ using our
+ ultra
+ things
+ it was
+ all getting
+ impact
+ like
+ that we
+ can't
+ eliminate
+ it was
+ funny
+ because I
+ was like
+ okay
+ well maybe
+ I can
+ access
+ the
+ cells
+ because
+ like
+ we
+ reloaded
+ them
+ realizing
+ all
+ also
+ not
+ mother
+ trucker
+ could we
+ also
+ wow
+ everything
+ went wrong
+ slap
+ sapphire
+ on the
+ side
+ yeah
+ maybe
+ it was
+ all good
+ anytime that
+ happens
+ I think
+ that's
+ the
+ I would
+ just like
+ it like
+ wasn't
+ the vibe
+ of that
+ meeting
+ to like
+ need to
+ worry
+ people
+ got it
+ or is
+ if we
+ actually
+ need to
+ do that
+ is the
+ only option
+ for us
+ to just
+ buy one
+ and slap
+ our name
+ on it
+ I don't know
+ I would
+ just try
+ to eliminate
+ it
+ it's just
+ extra work
+ it's
+ because
+ it's
+ like
+ making
+ if it
+ has a
+ BMS
+ on board
+ it's
+ like
+ it's
+ making
+ another
+ pack
+ Mario
+ did you
+ find out
+ what
+ the
+ mini
+ is
+ the
+ mini
+ oh
+ yeah
+ yeah
+ we did
+ a CDR
+ on it
+ and
+ at least
+ I was
+ told
+ for
+ sizing
+ study
+ wise
+ make it
+ half
+ capacity
+ so
+ it's
+ the same
+ thing
+ as the
+ Aries
+ pack
+ just
+ half
+ capacity
+ yeah
+ so
+ just
+ like
+ instead
+ of
+ 6p
+ it's
+ 3p
+ so
+ that's
+ really
+ easy
+ as long
+ as
+ like
+ if we
+ get one
+ done
+ the other
+ one
+ can get
+ done
+ pretty
+ easy
+ right
+ yeah
+ and
+ maybe
+ for that
+ one
+ it's
+ like
+ maybe
+ we
+ we
+ we
+ we
+ can
+ make
+ it
+ so
+ that
+ Aries
+ mini
+ doesn't
+ have
+ high
+ current
+ connections
+ it
+ just
+ does
+ USB
+ okay
+ so
+ it's
+ not
+ compatible
+ with
+ our
+ case
+ right
+ yeah
+ because
+ then
+ we
+ have
+ like
+ power
+ output
+ capability
+ problems
+ like
+ you know
+ a half
+ stack
+ is going
+ to be
+ 750
+ watt
+ hours
+ and
+ in
+ terms
+ of
+ like
+ its
+ power
+ output
+ capability
+ only
+ going
+ to
+ be
+ like
+ 1500
+ watts
+ nominally
+ which
+ isn't
+ really
+ much
+ it's
+ not
+ enough
+ power
+ to
+ fully
+ drive
+ these
+ things
+ okay
+ here's
+ what it
+ is
+ yeah
+ Aries
+ mini
+ what it
+ is
+ it's
+ a
+ small
+ tactical
+ universal
+ battery
+ a stub
+ with
+ sapphire
+ cells
+ per
+ the
+ statement
+ of
+ work
+ the
+ stub
+ is
+ the
+ feature
+ of
+ the
+ department
+ of
+ defense
+ carried
+ equipment
+ power
+ resources
+ with
+ a
+ common
+ USB-C
+ power
+ delivery
+ interface
+ facilitates
+ battery
+ charging
+ it has
+ to
+ be
+ the
+ stub
+ standard
+ I
+ think
+ stub
+ is
+ small
+ tactical
+ universal
+ battery
+ maybe
+ it
+ isn't
+ a
+ standard
+ I
+ don't
+ think
+ it's
+ a
+ standard
+ it's
+ just
+ from
+ the
+ name
+ of
+ it
+ maybe
+ it
+ is
+ a
+ standard
+ I
+ thought
+ there
+ is
+ it
+ is
+ stub
+ but
+ I
+ thought
+ the
+ Aries
+ mini
+ was
+ a
+ remapping
+ of
+ the
+ Aries
+ or
+ sorry
+ the
+ stub
+ to
+ Aries
+ mini
+ you
+ know
+ the
+ contract
+ modification
+ table
+ can
+ you guys
+ open
+ it
+ yeah
+ I
+ have
+ it
+ so
+ compliance
+ no
+ sorry
+ yeah
+ no
+ the
+ contract
+ modification
+ table
+ yeah
+ I
+ know
+ I
+ just
+ kind
+ of
+ like
+ wasn't
+ really
+ thinking
+ for a
+ second
+ it's
+ okay
+ it's
+ okay
+ oh
+ there
+ we
+ go
+ yeah
+ the
+ stub
+ is
+ converting
+ to
+ the
+ Aries
+ mini
+ yeah
+ which
+ is
+ just
+ our
+ branding
+ is it
+ or maybe
+ it's
+ something
+ completely
+ different
+ maybe
+ Aries
+ mini
+ is
+ whatever
+ we
+ want
+ it
+ to
+ be
+ and
+ Aries
+ mini
+ is
+ half
+ of
+ an
+ Aries
+ pack
+ okay
+ which
+ is
+ really
+ easy
+ and
+ it's
+ only
+ usb
+ in
+ and
+ out
+ maybe
+ yeah
+ well I
+ mean
+ let's
+ decide
+ yeah
+ I'd say
+ it's only
+ usb
+ in
+ and
+ well we already
+ have
+ we have
+ all
+ available
+ it's
+ just
+ going
+ to
+ get
+ shorter
+ in
+ reality
+ it's
+ not
+ going
+ to
+ get
+ shorter
+ it
+ really
+ depends
+ on
+ the
+ bussing
+ strategy
+ of
+ the
+ current
+ collector
+ collection
+ so the
+ way
+ I
+ have
+ it
+ from
+ COTS
+ current
+ collectors
+ is
+ like
+ this
+ so if
+ we
+ make
+ it
+ 3P
+ it's
+ it's
+ actually
+ like
+ so let's
+ say
+ this
+ is
+ the
+ pack
+ yeah
+ it's
+ just
+ going
+ to
+ get
+ shorter
+ but
+ it'll
+ still
+ get
+ long
+ so
+ if
+ I
+ buy
+ different
+ bus
+ bars
+ where
+ it
+ goes
+ like
+ this
+ you know
+ it
+ goes
+ like
+ 666666
+ whatever
+ then it'll
+ get
+ shorter
+ in length
+ what do
+ you think
+ about
+ this
+ it's
+ the
+ same
+ exact
+ form
+ factor
+ but
+ it's
+ just
+ lighter
+ and
+ cheaper
+ maybe
+ yeah
+ that's
+ doable
+ too
+ like
+ is
+ that
+ I
+ think
+ proof
+ of
+ concept
+ wise
+ it's
+ like
+ hey
+ what
+ do
+ you guys
+ feel
+ about
+ the
+ weight
+ because
+ maybe
+ weight's
+ the
+ problem
+ not
+ the
+ volume
+ yeah
+ so
+ that's
+ what
+ we're
+ gonna
+ I
+ think
+ that's
+ gonna
+ be
+ yeah
+ maybe
+ maybe
+ Dscope
+ is
+ same
+ exact
+ form
+ factor
+ it's
+ just
+ the
+ cell
+ stack
+ as well
+ and
+ the
+ BB250
+ where
+ like
+ I just
+ say
+ we
+ buy
+ a
+ BB250
+ pack
+ or
+ this
+ is
+ the
+ airy
+ stripe
+ yeah
+ it's
+ a
+ BB250
+ pouch
+ cell
+ pack
+ this
+ is
+ deleted
+ I
+ don't
+ think
+ from
+ John's
+ conversation
+ yesterday
+ the
+ goal
+ is
+ to
+ figure
+ out
+ how
+ to
+ deliver
+ on
+ the
+ modification
+ I
+ guess
+ that's
+ like
+ probably
+ a
+ new
+ problem
+ but
+ that's
+ what
+ I
+ think
+ we
+ do
+ is
+ try
+ to
+ what
+ tells
+ you
+ it's
+ the
+ BB250
+ I'm
+ gonna
+ look it
+ up
+ right
+ now
+ because
+ like
+ if
+ you
+ looked
+ at
+ the
+ contract
+ modifications
+ oh
+ what
+ I see
+ what
+ you're
+ saying
+ Mario
+ had
+ had
+ something
+ on
+ why
+ the
+ strike
+ is
+ a
+ BB250
+ yeah
+ so
+ like
+ if
+ you
+ look
+ here
+ BB25
+ nine
+ pouch
+ prototype
+ next
+ to
+ it
+ and
+ it's
+ right
+ next
+ to
+ it
+ Mario
+ what
+ do
+ you
+ got
+ on
+ that
+ why
+ did
+ you
+ had
+ Florence
+ look up
+ that
+ strike
+ is
+ a
+ pouch
+ cell
+ BB250
+ pack
+ why
+ did
+ it
+ say
+ that
+ was
+ let's
+ find
+ out
+ wait
+ BB250
+ no
+ 2590
+ there we
+ go
+ that's
+ better
+ strike
+ mini
+ de-scoped
+ contract
+ okay
+ both
+ products
+ were
+ formally
+ de-scoped
+ on
+ April
+ 20th
+ 26th
+ you said
+ strike
+ strike
+ is a
+ contract
+ contract
+ status
+ I'm
+ going to
+ ask
+ about
+ this
+ point
+ two
+ yeah
+ so like
+ you're
+ right
+ maybe AI
+ is just
+ like
+ relating
+ that the
+ two
+ are next
+ to each
+ other
+ could be
+ that's
+ what we
+ got to
+ make
+ sure
+ and it
+ is saying
+ that not
+ much
+ information
+ is available
+ yeah
+ so we
+ might have
+ to tell
+ John
+ to call
+ Nader
+ and ask
+ what it
+ is
+ I think
+ that's the easiest way to go
+ I think so too
+ give it a second
+ the statement
+ of work
+ itself
+ the contractor
+ shall produce
+ prototype design
+ fabrication
+ and testing
+ and development
+ of an advanced
+ BB2590
+ battery pack
+ with sapphire
+ pouch
+ battery cells
+ okay
+ so it comes
+ from the
+ view of the
+ state
+ oh
+ nice
+ fuck yeah
+ yeah
+ but this is
+ this is
+ so long
+ oh
+ that's where
+ it comes
+ from
+ yeah
+ so that's
+ fine
+ that's where
+ the BB2590
+ pouch version
+ comes from
+ yeah
+ so which is
+ not in scope
+ anymore
+ that whole
+ that whole document
+ is basically
+ so the answer to strike
+ is we need
+ John to call
+ and see what it is
+ yeah
+ or if
+ if like
+ yeah I think
+ it's best to call
+ because if we
+ make a guess
+ and then Dana's
+ like that's not
+ what you guys said
+ and it's just like
+ what did Nader say
+ like well Nader's not here
+ you know
+ yeah yeah
+ exactly
+ got it
+ cool cool
+ cool cool
+ um
+ all right
+ Mario
+ I have a comment
+ what do you got
+ so like the stuff
+ we ordered from Amazon
+ I'm concerned
+ that we won't be able
+ to use that
+ we definitely won't be able to
+ okay
+ so it's for
+ Benchtop
+ Benchtop build
+ seeing what we need
+ see what's going on
+ because
+ while
+ the components
+ can't be made
+ or can't be like
+ Chinese bot
+ um
+ there's nothing that says
+ the firmware can't run
+ on those components
+ I highly doubt
+ that those components
+ are going to be
+ vastly different
+ electrically and firmware wise
+ from anything that we buy
+ in state
+ you're saying
+ the firmware can't run
+ no like for the stuff
+ that I need to do
+ firmware wise
+ uh
+ and like component
+ and make sure
+ everything works
+ I could just get
+ Chinese components
+ oh yeah yeah
+ for testing your firmware
+ yeah yeah
+ that's what I'm getting
+ but we'll still have
+ to figure out
+ um
+ you know
+ what an actual
+ part number
+ we can use
+ for the hardware side
+ of that is
+ for our delivery
+ right
+ yeah
+ okay
+ cool
+ we're aligned
+ um
+ all right
+ I'm gonna look at
+ certification
+ and line line
+ and see
+ wherever it is
+ break
+ break
+ yeah
+ yeah
+ yeah
+ yeah

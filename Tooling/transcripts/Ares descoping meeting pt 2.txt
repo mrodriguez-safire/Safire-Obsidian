@@ -1,0 +1,248 @@
+ rescoped yet. That's something that needs to happen. And then Justin had a question on communications
+ interface. Does the pack need to have this between the pack and the case? So one of the things that
+ the case will need to do is advertise how much capacity is left or maybe how much time based on
+ the load. Something like this, right? The thing is that do you need to be able to transmit that
+ information? So it's more efficient for the battery. Yeah, it's definitely more efficient
+ just from the battery to tell the case where it's at. Yes. Right. And here's an interesting
+ thing, though. When you start having more than one BMS, someone needs to be an aggregator.
+ It has not been defined of who the aggregator is. Oh, this comes down to like producer-consumer
+ event versus polling versus this. I'm thinking more like what's the PC terms now? Primary
+ and secondary parent-child. Yeah. Basically, who's the master? Oh, now I understand. To me,
+ it's the case is the aggregator. Yeah. It depends on how you want to handle your architecture. Yeah.
+ The topology of this and hardware as far as a digital standpoint is a solved thing in terms
+ of producer-consumers, subscribers versus what do they call it? Publishers? Publishers,
+ yeah. Because I think this will be not too much of an issue. Okay. Okay. Sure. But it does
+ need to have a communication interface. Yeah. I just wanted a second to like think. So position
+ identity. This one is most likely a must-have. What is that? GPS? Oh, yeah. GPS or is it which
+ body is in which slot? Oh, good. Good one. Good one. Yeah. So this one's specific to which
+ one's in what slot. Got it. This is mainly for like Canvas. Oh, yeah. This is probably going to define
+ like the signal set that each device is going to communicate on so you don't have like signal
+ collision. Yeah. Okay. So normally you could do it through pins. So it's like whatever to the second
+ power. So if you have like four pins available. Yeah. That means you could address 16 devices. Yep.
+ Um, in terms of like how this relates to Michael's user configurable topology is he had a like a north
+ side and south side canvas. So we have three can buses per device or per battery pack. One is the main
+ communications canvas. The other ones are just position identifiers. Like if I see nothing on the north
+ and something on the south, that tells me most likely I am the first or index zero pack and then
+ so forth and so on. Because what's going to happen is once you put all these series configurable devices
+ together. The middle ones probably need to close all their bets. And then one, one end is going to be
+ defined as who does precharge. Because like, you don't want to run all your pre-charm circuits. It's just
+ like, yeah, is that not over complicated? Like if there's just, it's not, it actually is this, it actually
+ is this way. So this is the, even if there's only two, like we were, we're designing the case too. So you
+ can only stack two of them and it still needs to be like that. Yeah. So like we still need
+ hardware identifiers. Um, cause like, yeah, but no, we need a hardware identifier, but like,
+ can't the case just read like, I'm getting charged from port or communication from, you know, port one
+ and rather than port two. I see what you're getting at. So that's north and south is one perspective of
+ reducing total IO. This is from an architectural perspective, but another way to do it is like I
+ I said, the pins, you know, like however many pins you have to the second power defines how many devices
+ can be addressed. Yeah. Yeah. So there's a method you could just use pins to do it too. Yeah. Uh,
+ so this is an addressability problem. There's no positions and it can't be done from the case
+ side. It has to be done from the pack side because the packs are the ones who are going to determine what,
+ uh, signals are pushing out over camp. Hmm. Well, one of the ways that I've seen something like this
+ being solved is where the connectors themselves are the, are the addresses in that, uh, it will not only
+ tell the MCU in the case, which address is or what battery address it is, but it will set the address
+ of the, uh, battery pack connected. Yeah. That's one way to go about it.
+ You know, when I talk about the pins. Yeah. So on the Aries battery pack, let's say there are four pins
+ dedicated to hardware ID. The first one, the first pack you plug in on the connector on the harness,
+ there will be no shorted pins. Therefore, this device will probably think it's zero, zero, zero, zero.
+ Therefore hardware ID zero. And then, um, next one, we would have maybe, uh, one pin shorted to ground
+ or something like that. So then it would zero zero zero one. Oh, I see. And then it would be like,
+ oh, I must be hardware ID one. I see. Just a bit, bit wise operation. That's it. Yeah. Okay. Yeah.
+ So there's multiple ways to do it, but it's architecturally why this north south perspective
+ happened was because you need a shitload of pins if you're going to do a ton of these batteries.
+ Oh, and the mass scalability was the, in terms of parallel or series. So some way to identify,
+ identify position needs to exist regardless of if it's seriesable or parallel.
+ Got it. Okay. That makes sense. How that came about. Yeah. Yeah. Yeah. That's just kind of
+ the history behind it, but you know, very good to know as long as it can be identified. Um, maybe,
+ maybe I can do this better. Like, um, I mean, that's fine. I just make sure it wasn't part of the
+ vision to like, be able to like stack these however we want. It needs to happen in the parallel
+ configuration anyway. Yeah. Like it really does. Um, bond rate, we never, like, dated on this one,
+ but they're all configurable as far as I know. Well, yeah. So I had some devices that, um,
+ we're going to run independent of the BMS. And so those like only ran a 250. Yeah. Or they only have
+ the 250 versions in DigiKey. I mean, there's not really any critical timings that need to be achieved
+ with, uh, this CAN bus at my assumption. Like, like if it's, if it's running at it,
+ ultimately this is just how much data throughput you can do. Yeah. And it defines the length.
+ Yeah. Just cause it takes a long time to like, you know, ship the bus over to the, like the other
+ value in terms of the capacitance. Oh, like if you have a super long wire pair, you know,
+ then it could have a lot of capacitance to it. It don't take a long time for the bus to switch over,
+ and you could have like signal degradation. Fair enough. I mean,
+ the signal degradation part is, uh, sort of built into the CAN bus standard.
+ Uh, so if you have it really long, it, you'll see.
+ Well, we're still like talking about like within the case, right?
+ Yeah. Yeah. Yeah. But this is why these different speeds exist is for like a length.
+ Yeah. Yeah.
+ Anyways. And then the amount of data you're pushing through. But if we have two devices,
+ you know, I think like 250 is fine. 500 is more than fine for like, how many? Six in parallel.
+ Well, we're, we'll keep scope to the four for now. Yeah. So these, this is what, like I said,
+ this is just kind of going over what the numbers are or sorry, what the requirements are, not so much
+ what they should be. Oh, okay. Well, yeah, this is just a familiarization. I'll hold my questions then.
+ Cause I wanted to apply this to the case. Cause like, we're just writing stuff on a document.
+ I think it's kind of silly. I really think it should just go on like a spreadsheet or database
+ of some sort so we can like query it and see how we're doing. I love variability. Yeah. So, um,
+ firmware update over CAN, that's an idea. Yeah. Okay. Got it. Uh, yeah. We're not voting on this.
+ We're just going through it. Yeah. Yeah. Yeah. Performance characteristics. So this is like,
+ what does the BMS need to be able to report? SoC, SOH, amp hours, voltage, current, battery temperature,
+ time remaining, blah, blah, blah, blah, blah. Uh, version identification. So what,
+ hardware and software versions are on there. SOP is state of power. Okay. Well, how many,
+ like power remaining? So this is like, uh, it's, uh, analog for like heat accumulation, but
+ basically cells, um, are usually defined as like, Hey, at this temperature,
+ I can do this much current for this long. And that's the heat analog to it. Got it. Yeah.
+ So there's usually like, um, like, uh, rolling integration thing that actually happens that builds
+ like heat within the system. And then there's a, a decrementing that happens, which is like pure
+ heat rejection capability. Got it. Yeah. Okay. All right. Okay. Um, faults, it should have fault reporting.
+ It should be, it should have battery states. So, uh, there's a state machine that typically operates on a
+ VMS. Well, I was thinking like dormant, uh, initialized, operational, standby, maintenance
+ state, protected, blah, blah, blah. Got it. Um, shipping. So this is into compliance level.
+ So you shall be UN 38.3. Yeah. My favorite compliance level dimension. So this is like how big it is.
+ Uh, this is from end user. So this actually comes from Elijah. Elijah's, uh, he was an army ranger and he
+ works very closely with third ASOS to drive these things home. Uh, because some of it's not really
+ understood by even the end user. They don't really know. So that's how these things came about. So like
+ the weight shall be equal to or less than 25 pounds. Got it. Like if we went off of the mill standard for
+ human engineering, it would be 50 pounds at the max. Yeah. Got it. Um, EMC, EMI. I just, I don't know. I made some
+ shit up. Yeah, that's fair. I mean, it's going to be government. Oh no. Uh, it'll be like in a
+ Faraday cage within, so nobody can like try to get the campus signals.
+ I don't know. Anyways, I just put mills. Okay.
+ Whatever. I like it. All right, cool. Even easier, even easier.
+ Correct. So, um, but if it does totally F with their stuff, well, it is a prototype.
+ No, I mean, yeah. So I think with that verbiage being understood that it's a work in progress,
+ I think it's fine. Yeah. Um, operating temperature range. These are all environmental conditions.
+ Um, storage temperature, altitudes. Um, this one's really for creepers and clearance kind of stuff.
+ I think it's more clearance. Um, humidity, immersion, rapid decompression,
+ temp shock, mechanical shock, vibration, blowing sand and dust, salt, atmosphere,
+ contamination by fluids, explosive atmosphere. This goes into the IP rating, like the bloats.
+ Many of these things do, but they're actually, yeah, they're eight, 10 values.
+ Okay. I'll let you guys take care of this. This is your guys' area.
+ Yeah. Yeah. We'll see what, you know, what we do. We don't like explosive atmosphere.
+ I don't think we need that crap, but anyways, uh, ESD type of stuff. That's its own thing.
+ And handles like handling identification, color markings, um, operating conditions,
+ high current DC output powered. If you can see, there's no specification, uh, modularity,
+ like interoperability, whatever that means operating is energy. So 1.5 kilowatt hour,
+ hour of usable energy. That is, that is a real phrase usable. So usable means like,
+ like you will always be able to get that. Well, well, so normally we do like beginning of life
+ specifications. Cause like end of life specs, the energy is lower. The other thing too,
+ is there's max like energy that these battery systems have, but for longevity reasons, sometimes,
+ sometimes you like D rate. So instead of being like 2.5 to 4.2 volts per cell, it would be three
+ to 4.1 or 4.15. Oh yeah.
+ Like EV companies do it all the time where they over spec their, uh, their battery pack so that you
+ can have like a longer lasting battery, even though it's just killing cells as it goes down.
+ So not, not, not killing, but there's cells that are, that perform less over time.
+ It makes it definitely last longer. And then there's, you know, the customer level where they
+ only charge to 80% of the D rated range. Yeah. Okay. So battery power, you know, how much it should
+ provide. Um, and this is like shell power, whatever system. So this is, if you look,
+ this is the end user needs clarification, uh, shell power light vehicles. Like what the hell
+ does that mean? What kind of light? Exactly. That'd be a great thing to clear. Exactly. So that's why
+ I put the end user. Yeah. So this is who's requesting it, but this is who I was going to go to
+ before the rift to start nailing down these requirements because you know, what's the point
+ of doing design if you don't have requirements? Yeah, exactly. Um, shell power edge of battlefield
+ equipment, um, shall provide a continuous output of some amount. You shall have a minimum of two
+ USB-C PD 240 watt. I just put that in there myself. That's fine. Shall have one or more ports
+ be capable of being the source or sync, um, what the power levels of each port are. Cause I was being
+ like high in the sky. Yeah. Um, shall have one net warrior port, shall be night vision device
+ compatible, shall be compliant to blackout lighting. Oh my God. Shall battery shall be able to go up.
+ This is a battle overrides basically flip a switch and it lets it go into like hardcore mode.
+ So instead of like stopping at 2.5 volts per cell, you could probably take it to nothing. Yeah.
+ Like you can get every ounce out of it. Yeah. And the thing is that it's going to affect the cycle
+ life because maybe they need that extended power. Yeah. Right. Like I see. Exactly. Exactly.
+ So battery voltage, you know, where, where it operates, uh, cycle life, um, and this is a pretty
+ good wag for NMC, which is 800 cycles, uh, NMC being nickel, manganese, cobalt. It's a lithium ion chemistry,
+ um, retention of charge. Um, this is how much charge loss it has during calendar gauging. Cause you know,
+ like batteries lose charge over time. Yeah. Storage life. Um, I think this kind of ultimately goes into like,
+ uh, uh, logistics aspects like how long can you leave home sitting there doing nothing. Yep. Yeah.
+ Service life. Um, this is warranty shit, um, charging. So what sources it can be charged from.
+ So USB-C and or high power DC terminals, charge time, how long it takes to charge to some amount,
+ um, charge time fast. This is fast charging, um, touch safe. This is, uh, IP2X. I think we talked
+ about it. It's a finger pro. Yeah. So it's a really good idea. I like it. I'm a big fan of touch safe.
+ Um, overpressure relief device. So this is, so if there's a thermal runaway event,
+ the battery case doesn't explode, um, air pressure equalization. This is for like altitude change. Oh,
+ yeah. So like when these things go into playing type of thing. Um, so this is like, uh, usually
+ it's like a permeable membrane, uh, dielectric strength and installation resistance, um, cell abuse
+ testing, cell overcharge, cell short circuit, cell over discharge, cell penetration, crush, leakage,
+ um, and then kind of the same thing for the battery side over current, overcharge, uh, over discharge,
+ over temp, low temp, um, oh, battery impact resistance. This is if you have a non-metallic case.
+ A lot of these things come from the 16 military standard, um, battery crush, battery penetration,
+ battery drops, um, lithium safety. There's a United States Navy lithium safety program. Uh, if you guys are
+ ever curious, here's the standard. I think I might have it saved. I don't remember. And then, um,
+ I put this tactical micro grid crap on here, kind of like looking at further things and that's about it.
+ So there's probably more requirements that need to happen, but, uh, this is the general idea in terms
+ of the categories. It just has like an ID. It's just a made up serial, um, name, what that system is,
+ the section it belongs to just so it's easier to sort a description. So people understand what it is,
+ who is asking for it, whether it's end user, maybe it's like government compliance, maybe it's internal
+ requirements, just so we know where the source of it comes from that way, you know, it's easier to
+ challenge. Yeah. And like, if it's internal, we can figure that out easy and just say, just go ask the
+ person. Yeah. Why the hell you put this on here? Or maybe it's something like Sapphire does that's
+ unique to it. Yeah. Yeah. So this is a new, uh, field, COTS. Oh, one second. I just, uh, came up with
+ the idea. Yeah. Hmm. I'll share this with you too. So take a look. Um, so COTS, this is really figuring
+ out like, can we buy it or do we need to make it? Yeah. Hopefully, uh, as we go through these,
+ it can be like, yes, some might be NA cause yeah, we won't know until we get there. Well,
+ some things just might be stupid that aren't applicable to like a physical item. You know,
+ it's like a concept versus like, uh, uh, actual like tangible device category. I don't remember what
+ this is for. It looks like the same shit as a section. I don't know why I put that on there,
+ but whatever priority. Uh, I wanted to put like some sort of priority stack on here just to like
+ which ones we actually can focus on and which ones are like, Oh, it's nice to have, uh, acceptance
+ criteria in that. So this is clarity and conciseness testability outcome. Oh, this is basically having
+ concurrence that the requirement is legitimate. Yeah. Yeah. Cause like, you know, in requirements
+ writing, it should be able to be tested. And then the verification method. Um, I think this,
+ if it's been verified, it looks like the state of it, target release, like when we're actually going
+ to be compliant against it. And if there's any applicable standards to it. So this is kind of
+ just like a framework, like chat CPT, this shit. And then nice. I wrapped over, I wrapped my layer over
+ too, just to get the nice coloring in there. Well, no, cause some of it's some of the AI shits nonsense. And so
+ like, you know, using like professional engineering stuff in here, you can't believe those games
+ are garbage. Well, you know, it's, it's, I wouldn't, that's how I would do my first go to.
+ Yeah. But then I would like, if it seems significant, I would read the source docs just so I can like
+ understand the contextual information. Cause like, maybe it's cause I'm old, but, uh, I see,
+ sometimes I don't trust the AI stuff and I just want to understand, I just want to understand the
+ context. Cause I think AI can do the 70 to 80%. Yeah. But unfortunately it'll last like, you know,
+ 20 to 30% takes like 70 to 80% of your time. And it, and there's not a lot of data that it's, um,
+ built off of. So it'll get better over time, but for now, I mean, it's already gotten pretty good,
+ but we still got a long ways to go. There's, there's a lot of stuff I think from the design
+ south side, maybe not software that only exists in like engineers brains are locked away at like,
+ you know, aerospace defense companies where you're never going to get access to that data.
+ Oh yeah. Oh yeah. Yeah. You can't talk to anyone. Like Justin's like, I can't talk about that.
+ You know? And that's the thing. Yeah. I hate it when he does that to me. Yeah. Yeah. I can't get that.
+ Anyways, this is like the framework that I have. I think we could apply a similar layer to, um,
+ the case and we should. So any questions? I have some general questions. Yes, sir.
+ Oh shit. Do I need to bring back up? No, no, no. Okay. Cool. Cool. Cool. I just think we should
+ outline what our next steps are. Yeah. Immediate next steps. Yeah. So that's where we're going to
+ use linear, but any other questions on the requirements stuff? Okay. Well, the requirements
+ doc looks good, but I think like part of our next steps is like we have to go through and decide which
+ ones we actually 100% want. Yes. I agree with you. But, but the document's off the screen. So thank you
+ for getting that together. Yeah. Put it a long time ago. Yeah. Cause I was like,
+ these motherfuckers are not building around a consistent thing. I was like, oh yeah,
+ I think the systems engineering side is what I'm tired for. I'll keep you humble. It looks all right.
+ So, um, I think the next part is, um, I think we should use linear. Um, I think we should build our own
+ team. Yes. Uh, so let's, let's, let's, what are we going to call this? Like, uh, battery?
+ You guys want to just call it that? Well, uh, yeah. He just sent a message at one of the four.
+ What do you say? Aries planning to even start it? Oh, I'll tell him shit. Oh, here,
+ let me message him. He sent me one, two. At one. Hey, Zija, I'm sorry. We already started. The focus is on
+ Aries battery pack in case. We are, I don't know, uh, generating a project slash team on, uh,
+ what do you call this linear? Uh, so inside teams, uh, it's, we have projects. So I think we should
+ just add it to the project. Yeah. I just kind of want to like, uh, let's, let's try it on linear.
+ Yeah. Let's try this thing now. So I've used linear for about six months. I really do like it.
+ It's just that those software bastards decided they want to do Asana. I was really pissed off
+ because they're the ones who suggested linear. Yeah. Yeah. I like it a lot. Cause if you've
+ ever used Jira. Yeah. Yeah. Tell me about it. Um, if this is actually just like it,
+ but, uh, you know, Jira's evil, not because of, um, Jira itself, Jira's evil because of program managers.
+ Um, I actually hate them. They're the devil. Um, and I didn't know why I hated them, but I think I figured
+ it out. I hated them because, um, the push versus pull thing that Darren was talking about. Yeah.
+ Yeah. The people I hated our TPMs or PMs, um, they were just pushers and they decided to self-appoint
+ themselves as project experts. And therefore you got push coming from someone who doesn't know
+ the details of how it needs to go together. Okay. So in terms of projects, we'll say Aries battery pack.
+ Okay. Let's make this crap. Oh, uh, we don't want to use the already existing Aries. There is. Yeah.
+ It's a project under Sapphire. Fuck. Like, uh, yeah. Go right there. Project Aries. Yeah.
+ But is he going to manage this? And so the sprints are called cycles on linear. Okay. Um,
+ it's just like, do we want to like, well, are you guys going to work on EOS?
+ Uh, I will be working part-time on EOS, part-time here. So we're going to do that.
+ You know what? You know what? I take it back. Yeah. Yeah. Let's do this. Cause I bet we could just
+ create a filter and then we could just, uh, isolate the elements just to whatever our, uh,
+ projects are working on. Yeah. Cause like, I think we'll be filtering based on people. And then, um,
+ for the cycles, we'll also do, uh, what do you call it? Uh, we'll define swim lanes too,
+ on the like Conlock view. Don't worry guys. I've done this, uh, a fuckload of times.
+ Uh, okay. So let's go as a member. Can we like,
+ should we leave the Aries case and pack together?
+ They should be doing somehow. I don't know if this is the best way.
+ Let's leave it for now. We could always just tease them apart. So, um, maybe for Aries planning,
+ we could just say, um, I don't know, man, am I in the wrong fucking view?
+ Let's see. I don't know how to get that. Oh shit. Oh shit. Okay. Sorry. Yeah.
+ So you're, you're already there Aries. So if you, that project and then from here activity issues.
+ Yeah, that's where I am. So where, where do you want to start to bring some of the next steps?
+ So I think let's go to the issues thing and let me just, let me see if I could add some to this.
+ So here's a board view and then let's unhide.

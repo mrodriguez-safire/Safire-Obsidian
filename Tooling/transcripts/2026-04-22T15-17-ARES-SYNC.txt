@@ -1,0 +1,602 @@
+ So John, Lori, Darren, and myself, we've been reviewing the contract and maybe you guys have been scoping it out immensely for ARIES.
+ And I think now is just a really good time for us to reset it and all align on what the expectations are moving forward in order to finish this out in the most effective and efficient manner.
+ John, did I miss anything there?
+ Well, that makes sense.
+ How do you like to do the agenda in terms of this meeting?
+ Yeah, so I think we should kind of kick off first with your point of view, John, on this.
+ And then from there, understand what Justin has put together a little bit more and kind of have an open discussion.
+ Ultimately, the goal is we leave...
+ I can't get this...
+ How do I get this far off the top of my...
+ There we go.
+ Sorry.
+ Ultimately, I think we leave this discussion understanding how we want to move forward as a team and hopefully being on the same page.
+ Darren, anything you want to add in?
+ Yeah, so I think that's right.
+ So this is really...
+ We've got different lenses on ARIES.
+ And so we need to get to alignment and shared understanding, consensus understanding of what we're aiming for for final scope.
+ So there's been, you know, there's been some stuff in Slack over the last week or so related to, like, de-scoping.
+ And I think that term can mean different things, depending on what your lens is.
+ One of the lenses for de-scoping is potentially trimming feature creep in the project that is, in fact, completely out of scope of the contract and was never part of the contract.
+ As opposed to de-scoping, which might be in the context of, oh, like, we think this is related to the mods to the contract, right?
+ So, like, you know, I would just say let's not...
+ Nobody should get sort of triggered by any terminology here.
+ Let's just make sure we're using the same terminology and we've got the same sort of perspective on it.
+ John, a couple questions for you just to sort of set the color here.
+ So I think at a high level, the directives that the team does understand is that we want to fulfill the contracts as required.
+ We do not want a large degree of embellishment.
+ Within that context, I think there's a question about post-contract.
+ You know, like, the contract that's structured gets us through a bunch of certifications and we have a product or several products that are being field tested.
+ And there is some expectation that the products might be purchasable at that point.
+ I think strategically, understanding kind of what your hope is at the end of this, like, is this a revenue stream or is this a fulfill the contract and just maximize the capital from this contract?
+ Or if we want that commercial opportunity at the end?
+ Got it, got it.
+ And I believe everyone's on the same page with this direction, but I'll just repeat again and then maybe say in a way where we can all be using the same terminology.
+ So the current contract, there is a black and white deliverable of milestones in which we need to figure out what that is and we are figuring out what that is.
+ Because it is exactly, as written, not in the ways of what we were potentially over-promising beyond what's written, not the over-promise we have in, not promise, but a way to go above and beyond with the government, a way to have talked about it in the past with partners such as Pico Grades in the world.
+ Because let's look at those things that's not written black and white as being A is, okay, we know this history of many, many, many conversations where our hope was to deliver, not deliver, our hope was to make and invest a lot of money into a lot of really, really cool things, which goes above and beyond the contract with $80 that we hope to raise, but we didn't raise eventually for those things.
+ And so we wanted to do, we wanted to do, and so we're kind of having to then now reassess and evaluate, okay, let's bucket A first.
+ A is what is written in the contract.
+ And I know exactly what's written in the contract, because I wrote the contract in my Microsoft Word, the milestones that's in every contract, we proposed it.
+ It's not like they give us a requirement, we said, well, we'll work against it.
+ And I have written those very, very specifically designed word by word in ways that we can deliver above and beyond, or we can deliver the, just the right amount to the check, check mark.
+ So, because I, we, I, we gave ourselves flexibility, we're in the above and beyond mode, because we had $80 that we were putting against this, in addition to the A, which is the black and white.
+ Now, we're in the other side of it, temporarily, where it is, we're in the, okay, we don't have the $80 to spend beyond the very minimum requirement that's written in black and white.
+ And so let's, okay, that's A. So then the team was asked, okay, read exactly what's written in the contract, map that to technical work, and most likely we have already been over engineering.
+ And so they say, these scoping, we're not like, all we're saying is take what we have, put it into the deliverables and reports and demonstrations and, and whatever's requiring them, the milestones.
+ Take that check mark.
+ And when we do, if we get a green light, we get paid, we invoice, we don't have any, anyone complaining, we don't have any reputation or risk.
+ We have done what the contract says.
+ Now, that's, that, that does mean that in our conversations, we have to be very careful in how we have conversations with government and partners.
+ As in, we tell the, we tell the government, oh, we get amazing set of ideas and so excited that we're, we're having conversations around those because we want your feedback because when we finish this contract, we're going to work on those things with additional funding, whether it's from you or from other programs that we're seeking.
+ We're actually talking to Congress and we have submitted for $45 million worth of appropriations for fiscal year 27 to keep funding battery systems work for Sapphire.
+ And so, but until that money comes, we're just having discussions around it.
+ We're not actually discussing it and officially modifying black and white languages of the contract to deliver on those overpromise, overpromisable things.
+ Now, so then that's a, so then we, we looked at all the, all the contracts that are released, Larry's and C2R and the goal is that nobody overpromised anything to the government.
+ Nobody overpromised anything to the partners.
+ In fact, we tell them exactly what we're going to do because we're the ones who are the prime contractor and we're the ones that's supposed to do what we are ready to do.
+ So that's, that's the direction.
+ The things that is above and beyond the contract in that bucket B are things that we have to then assess as a company.
+ Is that going to make us a lot of money?
+ And what they want to step back when we finish a, to Darren's question, do we have a product that is sellable at four air production with manufacturing, with supply chains lined up with the low cost competitiveness?
+ And then answer, let's answer that together.
+ Once we know what a is, then we can look at the marketability of a, then we can then look at, okay,
+ we can then say, okay, this other feature, if we were to add it to a, then actually makes products within a much more marketable.
+ much more marketable, but those are things that we don't owe to anyone.
+ We don't owe that to the government.
+ Those are things that we would do with our own assessment and with the budget we have, you know, to, to, to work on those things.
+ And then we would prioritize those features.
+ Uh, you know, is it, is it the auto-sensitivity swapability, you know, battery stacking that works batteries from the individual batteries to a microgrid that is transferable in an ICU container?
+ Those are all B. Uh, and there's like 10 requirements there that are just made of those, we can't work on all of them, don't have money, you know, the infinite money.
+ So they need to pick out, okay, which of those is actually going to make us revenue and generate a repeatable product?
+ And so those, those things we can answer on our own, never mentioned those things as a requirement to the government, even though it was talked about, it was never a requirement.
+ It was a discussion.
+ It was the good idea fit me, uh, discussions, which is great to have the whole point of, um, why end user feedback is part of our, talking about those things is actually a requirement for us to keep feedback on future products.
+ But delivering one of those things that we talked about is not part of our contract, that will be something that, you know, they will pay us additional money for a new contract for.
+ Um, okay, and then I think, I think then it needs to kind of see what are the things within battery, uh, power sciences that we haven't dreamed of before that we want to spend money on because it's going to generate us revenue.
+ And I think some of the ideas that team has come up with around having a battery on a server rack that then acts as a modular internal energy storage system inside the data center that then toggles between with our algorithms, uh, grid pool and storing, storing and pushing, uh, power to the service based on energy costs and weather.
+ Like that is C, like it's never been brought up before.
+ It's never been discussed, but that might be the most biggest revenue we don't know, but that's for us to figure out.
+ Um, and so hopefully that kind of answers near term.
+ Let's crush A, let's figure out what B is to get A as profitable as possible.
+ Let's figure out what's to see and see if there's better ideas that we should be working on instead.
+ So, so that's, um, I guess the, uh, the last piece is understand, understanding the mods and, and sort of what, so the kind of what we have in paper is the original contract.
+ And we know that there's been mods verbalized and we're aiming towards a modded contract with some changes.
+ Those changes at a high level are kind of the exclusion or the end of, end of the research track.
+ I think on the, uh, the ballistic impact resistant electrolyte, for example, um, we have removed some of the requirements about some of the drones and the vehicles.
+ Um, and so, so sort of reduction in scope there.
+ And then I guess, uh, the additions to the scope in terms of hard deliverables, uh, in your, in your, from your side.
+ Yeah.
+ And so, um, there's, there's only one mod and this mod to the Aries contract that is in the works that brands helping us to push through.
+ and then mom wasn't really agreed upon verbally with the customer and the program manager and then
+ it's to remove the electric dirt bike that we have the three electric bikes as a deliverable
+ it's also to remove the it's called battle airman here which is our bulletproof
+ of the armor right that's made up of batteries so those are gone um and instead we said we would
+ deliver um two aries cases version two but there's a little bit of stuff that you guys have seen it
+ right it's it's like a version one case version two case and a few of the packs um and then there's
+ a mini aries and then there's um aries strike the mini aries and strike um do we have three uh someone
+ someone that's looked at the specs and any internal specs on those yet if not i can call later uh yeah
+ to be honest i don't think anyone here knows what those are or has documentation on what they are
+ okay so so i'll get those but um i believe aries at a high level was a a a smaller version of the pack
+ um and then or maybe lighter version so i'll check strike i need to get more details on so john in the
+ original contract there is mention about t6 and stub oh that's removed as well yeah t6 was a big
+ big large battery like a vehicle size battery yeah and stub was a handheld universal battery and we
+ were supposed to think there was also bulletproof that's also removed in this month okay so when
+ when we say uh aries case v2 i think of uh v1 wasn't modular at all it was just like a peloton case
+ with a battery that's part of it uh i know in verbal conversations and kind of where they were going
+ was v2 does have that like modularity right where the pack gets inserted in and out of the case
+ do you know if that's something that we committed to or that's more of a feature creeps thing yeah i
+ mean it's um like v2 means nothing to the government is that for the ways in which we
+ say this is a v2 and we may have verbally said different things at the end of the day we just
+ have to say this is v2 and and it does this this this and then deliver right and um
+ daren and i were talking about okay there's ways in which you could do a very sophisticated way of
+ having two matters work together or there's less sophisticated way of discharging one and the other
+ in parallel uh i mean in a sequence as like a more basic way to do it it's really up to us i think
+ um directionally like we don't have more resources to hire right now until we get more money so within
+ the resources we have let's deliver the best thing we can um another go go ahead can i have a little
+ quick there and so i think that that's that's an important point you make there john um because
+ obviously the the first thing we have to do right now is communicate back to the government we understand
+ what we're delivering and um they feel as though we are in about the same place that we were when we
+ started talking about the modification and obviously john mentioned fill in some gaps with the many of the
+ strike but this is an ota prototype contract so um i'm not saying deliver something that doesn't work
+ but i'm simply i'm simply saying like this is sort of a best effort ordeal so um there there is some
+ uh flexibility in the overall performance right obviously we want to build the best battery uh in the
+ country but we also know limitation of resources puts us in a spot where we have to just do the best job
+ delivering what we said we were going to deliver um and since it's an rd r d for that contract there's less
+ the best concern about brian you cut out
+ then i'm coming back and saying i i apologize i i'll stop i'll stop talking i think i made my my point
+ though this is it the best effort here is uh it yeah you probably place your sentence there yeah um best effort
+ prototype delivered there's less concerns about them coming back and saying hey like this is not the
+ world-class you know premium the most sexiest battery in the world like that's okay
+ okay
+ now this was a production contract and we were paid to make exact specs green color white color with pink
+ wires and all names on the like light then we have to do that no matter what but that's not the case here
+ so let me let me bring up one sort of test case here for us so one of the things that came up in the
+ scoping conversation was about the test requirements so uh we have uh un 38-3 transportation transportability
+ testing which um there's a question about that applying to ultra cells
+ versus the pack or like or like a fully constructed pack right so uh theoretically
+ the 38-3 testing could apply just to the cell manufacturers themselves or it could apply to the
+ packs with the cells in them um that's that's one question the other question about the testing tracks
+ is if the expectation is that we get the report back and if there's gaps that's fine
+ or if we have to resolve the issues in any of the testing gaps
+ um let's read the contract one more time so that i don't i don't just speak uh without rereading but
+ that's the that's the goal of this exercise to read the contracts to be able to um does it say on our contract
+ anywhere to test packs for modules for cells if it doesn't then we then we then we decide so we so
+ we to verify that in black and white i i believe it says cells and prototypes okay for cells was the actual
+ language yeah that that i don't know i have summaries here and it says cells and prototypes so you know okay
+ yeah let's think the types of points that probably be the uh the pack still yeah let's let's read the
+ actual milestone deliverable on that and then and but on the actual milestone it'll say whether it's
+ you know cell un certified or module or pack or just battery and um we should we should go with that
+ um if it does say pack and it's very specific to pack
+ um i guess then my question would be can we do pack level certification in the time frame and budget
+ that we have i think yeah un383 is possible it's a bit of a stretch just because of the amount of packs
+ we have to produce for them to use for testing uh i think it's somewhere in the ballpark of 10 packs
+ the other so that's possible we kind of like prefer not to do that just producing 10 packs strictly
+ yeah testing is kind of a stretch um especially within our pop day right now is august like that's
+ probably not really doable unless you push it out the other standard that's like much more of an issue
+ that is mentioned is this napsi uh s9 310 which is a lot more work uh right and it's not i don't think
+ it's really realistic for us to offer packing lists right i agree a ton more time and it's gonna cost us
+ money yeah so um uh let's read the black and white language as a take back and then read it and then
+ come up with our strategy on how to get the green light check box on on those things and it may be
+ it's cell level uh and then we just you know first that the cells can then be put into a different
+ point factor or a host and then those can be tested in the future with a different contract um or it
+ may be that you know we were meant to start the test or preparation to start testing uh and so we
+ submitted a report on how we've prepared to start the test as a deliverable so those are some of the
+ flexible ways in which we still might be able to get a green check check check check check check box
+ green um but uh that's kind of the name of the game exactly what i just said right of like okay let's
+ read those contracts and and figure it out of what's in the a and what's in b and what's in c
+ um
+ i mean i feel like trying to think if there's any other questions
+ do we know uh so in this little
+ na uh this is like what came out of the contract modification discussions in my eyes right and they
+ have na na na on uh these three items do we think that's just because they were only
+ uh talking about what the physical prototypes we're going to uh deliver them are or do we think
+ part of those contract modification discussions were to just cut all the certification and testing
+ um i guess that's one point of confusion about this um i don't have to um i don't know which which
+ na's um if you're curious to me oh sure do i not i thought i was shanky you guys get on here yeah
+ it's the here john let me send it to you yeah i can send you a screenshot uh to your just read read
+ in the site those are just saying it's not being modified okay that's why i read it too so cool thank
+ i would say at this conference and this is kind of kind of in that sea bucket and that's relevant to the
+ mods and the contract deliverable but the sea of the the technology that this team has come up with in
+ the battery on this on the rack is the highlight here it's like people see that as like wow like that like
+ that's game changing um i don't know they're not there yet but i was i mean i'm at earth x
+ conference where it's billionaires and they're investing into energy and you know um thousands of
+ people and that concept is on top of mine um this one company um he's the nephew of the founder
+ htc uh of taiwan and he's making um an lfp battery and he brought he brought up that concept on stage
+ of you know like but but he was talking about it from his perspective of batteries but we would be the
+ ones that may have the most sophisticated algorithms to utilize the batteries within servers um so that
+ we don't need to use our batteries anyway right so uh like that that whole concept seems to be like
+ and i just talked to um a vc where the lp is nvidia and samsung and the founder of samsung ventures
+ and her eyes lit up and i was like yeah we're thinking about these these things and and then
+ she even said okay you got that much allocation left which you pay more money than you get near 15. i was
+ like yeah you never say you never say no we might not but for now you say yes um but i don't know i was
+ just gonna like just um it it's very in this earth energy saving conference i'm in right now that seems
+ to be a big big topic cool that's good feedback so i feel like um you know we want to get you the
+ engineering team opinion on like timelines and everything like that we did take a stab at going through all
+ that although it was kind of with the continuing on the track of the old engineering team with the feedback from shop i think
+ john your feedback on like we really just want to deliver them a contract not kind of go above and
+ beyond based on their feedback i think we need uh to take a little bit just to kind of go back
+ through this timeline um to even maybe piece up a little bit more uh however one helpful thing
+ is what is the general uh sentiment on kind of extending timeline and our kind of reasonable amount
+ if we think it's okay let's try not to um i i think um it's better to just talk about new contracts
+ but then extending um so let's try to make it so that they're happy with with what they're seeing
+ um and just put in the timelines um and any kind of things that maybe make more time i'm just trying
+ to look at those into b and not a okay so the engineering problem is more yeah what can we get
+ them within the time we have yeah yeah yeah okay um so we'll take another stab at that yeah i think for
+ the un 383 testing and the um nazi 9310 the language says um the contractor shall complete testing data
+ analysis and administrative requirements to receive xyz but for advanced battery cells and prototypes maybe
+ if we can clarify the language of prototypes like if that's something i think that should be something on
+ our end maybe if that's not inclusive of packs that would make it a lot easier yep yeah i got it okay
+ that way we can still pursue them with uh the ultra stuff but um for the aries pack uh just designed
+ to those standards okay so like we're trying to get an argument that prototypes doesn't need prototype packs
+ or try to get the word prototypes cut out maybe cut out yeah cut out okay just because the the number of
+ samples which i know i know so like the i was looking at the un 383 it has a table that calls out the number of
+ units and i do think that number of like 10 to 12 is correct yeah yeah even yeah so yeah let's let's look
+ at that language in more detail i think um rent if you can work uh read it with um with the team
+ and then come up come up with the strategy here on specifically those things um that's that's table that
+ for now um just that's the follow follow-up work yeah okay yeah we can do that i think i mean the my point of
+ emphasis and lindsay am i being heard okay yeah yeah um is i really want to emphasize the importance of we
+ we really need to get this mod through and start recording yes a lot of the other things that uh
+ whether i'm in the amount of cells or like even timelines i'm not encouraging extended timelines but
+ like it's going to be a lot easier to have those discussions once we've built some level of momentum
+ we have we kind of raised a yellow flag with the transition and new team and and uh you know and
+ put you know i would just say put the government on guard and we need to get back moving so talk
+ about let's start with like we need to give them like minimum viable product that just gets this
+ contract modded everyone understands the very simple baseline meat potatoes part of this contract
+ and then some of those other pieces we'll be able to figure out in more detail uh after that but i
+ understand that it's part of this conversation now but in terms of what we need to be able to present
+ the government move forward on that's where we need to be okay i i agree we can take a look and figure
+ out what we can produce in the timeline um and what those actual certifications mean uh after is that
+ yeah that's fine i think that's a conversation with your friend but yeah there's a lot to look at um
+ like there's a chance that those certifications come back and it really does say in the contract we
+ need them and we really can't do that but we will cross that bridge uh if that's the case
+ yeah and the government's not going to be like like like if we do our best efforts and have
+ translated the contract in a way that is contractually okay like it's not like the government was dying to
+ have this certification done like by our company for the purpose of our company doing better it's not
+ like this like we're not like you know look as an audit agency right we're working with the customer who
+ wants to help us and so um um i am i don't see government as being like this mitigator of like hey like you know like you
+ said you're gonna do abc and you did ddf like you know um it requires the conversations with the nation just
+ delivering and all the other stuff you expect you know like you're at markville next don't voice right
+ like you know like as a civil contractor things happen like modifications and things but how many times
+ after you find that's not right like pdc 1000s they monitor it's like like literally like literally like
+ 1200 times right so i guess that's totally fine we have to be a responsible contractor and deliver on
+ what we said and then work with the government on other things whether you contract maybe they should
+ give us more money because because we realize you know it's 10 and this is you know you know it's the
+ cost you know and i mean there's it is this frank question anyway but not the same um like this is all
+ very very very normal uh as a defense contractor with government and you have a contract you modify
+ there's ecp engineering change proposals uh all the time like how many ecp mods that i do per year as a
+ contracting officer 120 besides already might you know 15 contracts of you know 200 contracts but that's
+ very very very probable okay uh there's one thing i'd add to that is documenting challenges risks things
+ that we're doing doing trying to mitigate it whatever else that's not a bad thing that's a good thing to do
+ that i mean it's sort of what led to this mod in the first place and things changed about what was
+ true about sapphire we found that out through testing so you know just not having we don't as a
+ prototype contract we don't have to strive for perfection and we'll run into challenges uh through
+ certification or otherwise documenting and making those part of the reports not only gives us a deliverable
+ but it gives them more information and and you know so just we want to emphasize that point as we move
+ forward one more one more clarification just in terms of reviewing some of the stuff that's in the
+ current uh uh the 18650 and the pouch cells are mentioned in the original contract uh those are out of
+ scope now as well correct right can you can you yeah that is correct okay uh now i i will say that i think
+ there's been there was some work already performed on it right like if you can go read the reports like
+ uh okay uh next question the um uh supply chain requirements you know like in a rapid development
+ prototyping stage like there's a scenario where we buy some cox components to get to functional
+ uh completeness very quickly without paying a lot of attention to the supply chain requirements is that okay
+ as long as what we deliver in the final form has a supply chain compliance or do we have uh to have
+ some policy around that right now that's okay as long as we're delivering the black and white that was
+ required whether we paid a lot of money or a very small limit order or or yeah you know what we you
+ know what we delivered to them has to have real parts today i can't i i understand so but we could
+ like if we bought like a off the shelf bms for example and it had chinese chips in it like pre-built
+ we couldn't discern okay so that's the that's the great question can we buy expensive things to
+ deliver on the contract because of whatever we needed quantities and stuff like that's totally
+ that happen all the time that's why we're starting to contest that fat or elaborate is always more
+ specific than frp for production but if your question is around uh specifically around china parts
+ we are engaged with our advisor sarah burke and she's answering that one question for us right now to
+ what level of Chinese parts um uh can can we can be delivered on to the government um so that's a
+ separate question from kind of like the costings and the fishing side okay so pending pending that policy
+ being seen determined we just need to be aware of the issue and but nothing yeah okay yeah i'm gonna add to
+ that too while i wouldn't say it's quote unquote accepted it's understood that certain things still
+ have to come from china today like battery manufacturing is in the united states at scale is a really massive
+ challenge um and so i you know i i would say that's not this is not worse you're daring you i feel like your
+ question is a question every battery company is trying to answer right now um can do it well but it's something
+ that is understood as being a challenge for sure okay okay yeah understood understood um and then the
+ last question i have so cold weather requirements you know ultra the electrolyte which is one of the
+ tracks of development here is the cold weather feature as far as the case in the pack are concerned
+ for this for for areas cold weather enhancements is not part of the contract or it is part of the body
+ okay so for example like we're going to continue ultra ultra ultra will work in cold weather but like
+ heating elements inside the case and pack we don't necessarily need to put in this version we could
+ we could defer that to a c2r or some later contract correct great
+ okay i i'm good uh you got you got everybody here if there's any other questions this is a good
+ opportunity opportunity to yeah i feel good too i think there's going to be a big
+ de-scoping slash party today and tomorrow and uh probably
+ yeah and uh yeah we'll get back to you as soon as possible
+ yeah i have a question so after the de-scoping party are we going to use it the timeline and then
+ from there ask for extensions i don't ask for extensions or what what's our answer about like
+ timeline i think we need to have the de-scoping party and include brent in contract review let's do
+ that and then let's revisit timeline from there um yeah yeah i think that makes sense yeah yeah okay
+ and and like i would say like if you know if it's just time and not like you know time and additional
+ work as in like we just have to wait extra five months before they come back with a report and it's
+ important to everybody and we want to do it and we're excited about it and they're excited about it
+ like making an administrative change versus a material change is much easier and then changing the pod
+ by six months if you like that is not there's usually an option unless there's a whole little
+ outlier of like sometimes the contract says that it's for your inspiration but that's like that's like
+ an advanced contracting 201 um but in terms of like normally if you can extend or you know um uh
+ so you know it's not to say and and all be all we're not gonna stand um in the various flexibility
+ there it's just that we just don't want to spend more money and doing this so quick without getting
+ more money completely okay i will say too we want to move on this quickly because we are behind in reporting
+ yeah um so we yeah yeah yeah um yeah we want to get that all right i feel like our freshers more
+ clear okay that's good that's been all you made that is phenomenal i'm so happy to hear that okay
+ cool i think we have a really clear path forward what what's wrong right oh we're talking about the
+ reporting thing okay okay all right thank you everyone thanks everybody thank you thank you thank you bye
+ all right all right so oh there were a couple months and that's a separate conversation with brent like
+ what happens there but uh you need to look at it
+ are we gonna have to like give it uh give them reports just late or we don't know i don't know
+ what are you gonna ask okay okay okay they're mostly like status reports yeah so what do we just say
+ like oh we were late but here they are but like here's three months of work yeah yeah that'd be my guess
+ of what happens but yeah so we were figuring out the requirement uh so party or so yeah we got to look at it in the lens of like what can we get them in six months not like
+ okay yeah but how long do we how long do we think it'll take to get them something decent okay
+ yeah yeah because like i think cutting out
+ like you know how the modification is trying to drive towards like three aries cases v2s and then six packs but it'd be so sweet if it was like one or two aries cases
+ if we didn't have to deliver a pack and no no packs no packs because the packs are part of the case
+ i think it is a critical element so so i would also say jones thing like we we have to have the
+ popularity we think well it says dillard pack and case according to the contract yeah well that hasn't
+ been they're two separate things oh it hasn't been finalized we also have a little bit not finalized
+ that's probably not the best time we figured this out to mention it but they got aries strike and aries mini
+ also let's do it oh yeah so yeah that war was i had never heard of those days what we saw
+ and strike is like try to drive the narrative where we'll do a study of it and what the outcome would
+ look like in terms of yeah in terms of like mass uh volume and that's it because that does take effort
+ to be able to like figure out like well let's say this strike is a dongle that you attach onto the pack
+ that exports power ac power something well this is about how big it would be this is kind of generally
+ how it would look these are the interfaces that it would add i like it yeah i think it's a good
+ compromise i will say in the original contract modifications that's probably not the ones i had
+ because it is it is in the prototype section of like delivering with cards what what what what are
+ what are those two again we have no idea what aries mini and strike is why maybe maybe i think it's a
+ 50 aries pack so instead of 14s 6p probably like 3p so here's one thing right is once we build aries mini
+ scaling to also build the regular areas pack it's not like that that pretty trivial yeah
+ but strike we got to figure out what that is yeah i think john said he was going to uh call
+ nader right yeah well he can he can call nader i i well we can stroke through nader's files i haven't seen
+ i have a leader's email so we should ask your if you're bought you're asking but it's just a log
+ if if strike is mentioned at all i have not seen strike in the drive at all i haven't seen strike at
+ all me neither i think i google it there's like some reference i'm not going to lie on drive i think
+ there's some references there was there was some chatter about a device where you add on to a pack to like
+ do different types of power conversion i'm assuming that's strike if you search into drive i think
+ i saw some stuff but mini i did make calculations of mini on the cdr look at the comparison table yeah
+ okay so a couple things that i don't know we can just send our requirements to beijing and see if
+ they send it back everything to beijing
+ we're all going to the olibaba factory tomorrow we're going to team you guys get ready those bus
+ bars that i have those are totally like from china like 3k i don't think again i'm ready i've never
+ shown you part of my life again again the policy's gonna move we have to be smart about it if we can
+ source the part easily in the u.s we should china's the last option what is it's not nobody has come down
+ legal has not come down and said you may not so until they do we're in that gray zone or yeah we
+ can get away with it if you need any china orders get them in now okay cool oh my god they're shopping
+ um if we delivered product that was like hey by the way the bms is chinese that's not a bad thing
+ that's not a bad thing because sean's like it's great he goes up the chain to his general and is like hey
+ please tell the big guy to issue issue a dpa so we can build bms's in the united states oh 100 million
+ hour check like yeah so um anyway so so it's not it's not terrible it sounds like that's within
+ the realm of possibility here um uh can i prescribe that yeah so part of our contract is to deliver
+ documentation uh for certification for a national stock number part of that means every part of
+ your bomb needs to have cage code so we can still buy things from china that have a cage code i think
+ can't buy yes
+ did we get a fedex package today yeah yeah the one that came in yeah we did get it all right thank you for
+ follow appreciate it thank you all right great okay thank you there you go to figure out those yeah but
+ let's make it so we don't get an nsn or it's only applicable to the cell because i think that's under
+ the uh nav c 92 10 section right yeah but that's the uh part of us needing to read exactly what it says and
+ and come up with a plan of how can we get around that yeah the only wording thing yeah the only the
+ thing is it says shall test to it at least what i looked up on the contract on my phone it says shall
+ test to 93 10 30 degree and then it says at the end of it four aries cells and prototypes so i think that's
+ where yeah now it didn't say like capital prototypes are bold they're reverse dissection like phase three
+ but maybe there's some adjustment we could do there like i think brent's gonna have a tough conversation
+ about this is how many samples that need to be made to be able to fulfill this thing
+ or you could just say can we get this changed this is why um yeah like these guys work at batteries
+ right they have more whole kinds i think they're familiar to that yeah so like they
+ they know how many samples it takes all right we'll take a we'll take a look at that but like
+ again the timeline if we have to delay if we have to shift the timeline because they're not going to
+ go get back to us for three months for with a test cycle that's kind of not our fault so much so
+ that is much more that's more dimensional um okay so yeah scope scope creep so so again like
+ i guess john didn't really answer my original question about if he wants to sell these about it
+ directly well it sounds like two captain shot now like we don't i mean i don't know i think he said he
+ answered in the way of like well first yeah abc yeah he was like we definitely have to do a
+ easily yeah yeah you might make it commercial viable yeah yeah and c was like people want this right
+ now they're so interested at this conference well did you do you guys know what he was referring to
+ there uh huge battery packs that are going that i think is what he's talking about little little ones
+ so ups you get so basically the pitch was ups replacement so you pop out your ec acid ups and
+ you put in a sapphire ups that is actually rechargeable battery and you're you're actually cycling it every
+ day or i mean i like it uh you're charging it you're charging it when prices are low and you're
+ charging it so but it basically is like a distributed it's a distributed power storage model inside them
+ yeah that was the pitch which is if we had cell stacks
+ so that we can go by eps and we take our plastic battery obviously guys yes i would just do prismatics
+ it'd be so much easier what's prismatics prismatics are just another so instead of like someone rolling
+ it up into a cylinder shoving it in a tube or stacking a bunch of stuff collecting the heads and shoving it in a
+ bag this is rolling the material into an oval and then pushing it into a metal can it's my favorite form
+ factor so it's a giant jelly roll but yeah but it's smooshed so it's like you take this and it'll work
+ that and you just shove it in a metal can it's like those cells i talked about at home they have
+ like m5 terminal lugs on the ends of them it's super easy to connect in parallel and series it's like
+ any dumbass can do it you put foam in between every layer because they do expand and contract as they
+ charge and discharge like they're the easiest form factor to build can we do that why didn't he do
+ that where i didn't need they're fucking huge i mean we have no capacity the job balls are freaking big so
+ if you want to hit 14s it's like you don't need to hit that that's a soft environment that that is
+ you're totally right we can hit 24 volt batteries 12 volt batteries we do whatever we want we can do
+ we could take a yeti gold zero 3000x gut it shove it you know that's what i mean like yeah
+ if they don't want to move the timeline then we have to tell them this is what we can produce for
+ you in that time back to what you're talking about the server i think yeah i think prismatics are the
+ way to go if you have the space it really depends on how much space you have prismatics i love them
+ they're my favorite battery they're just kind of heavy but in stack applications it's fantastic and
+ for low cost applications where you want to keep uh you know your cocks down uh lfp prismatics are
+ really good okay yeah but so so more so again so the the the internal cell production cell stack
+ production team right like create more options like we had a prismatic that was within the envelope needed for the pack
+ no one makes that shape i think it's out of question for the pack but in terms of the data center stuff
+ yeah so like probably the cell stack that flopped because i took a like a brief look at it that
+ washed up into aries case b1 it's most likely prismatic in nature but they just have more space to work with
+ okay um heating element yeah yeah yeah there's no specific call out for life yeah don't tell them off
+ right yeah what else what else what else is in that what else is in the warrior yeah all right the warrior
+ okay okay what are you gonna put in it and we can look at the pack right now right i would say we have
+ uh yeah we probably have to have an ac port right technically no technically we could just make a dc charge
+ and we're using usbpd wait and what do you in terms of the pack in or no both it's only operates in the dc range
+ that's already our requirement yeah that's already our requirement yeah okay for the pack you're right
+ for our pack it's already all dc you're right yeah but we could make it low enough wattage that
+ everything happens through usbpd or the whole thing the connection between the pack in the case is usbpd
+ what is the pack in the case
+ 240 watts you got to play with
+ they're not doing 2.1 yeah they're not doing 2.1 so you wouldn't be able to like ac inversion and above like
+ above like yeah like let's imagine you could turn out the option yeah yeah yeah let's imagine let's
+ let's imagine 240 was even possible just to make available yeah imagine you have two of them
+ that's only 480 watts that's like nothing you could charge uh eight phones
+ yeah that is on the spectrum of like really good product to like what we could deliver
+ that is i think like deliver as part of the contract i think that's on the spectrum obviously at the very
+ uh i don't even know if it's at the lowest at the end but it's all i got an idea
+ like maybe the packs don't have any ports other than high current and signal and then they're just
+ energy storage units and then the case just has it all and then it all being like no network here so
+ then the trash can maybe it's like usbc pd ports at whatever power levels that are available and then just ac
+ oh that's a good idea yeah that's a good idea that looks in the fire pack
+ then we've got thin base on our smart part would be the case well the packs would be smart too
+ they'd have bms's yeah but that's about it it's just like yeah then there's no switching or anything
+ well there would be switching it has to
+ it would be a power to cut power into that basically they're switching wood cut power into that
+ yeah yeah yeah yeah yeah yeah yeah but it's not switching between power ports yeah exactly
+ yes yes can i run my laptop off the pack uh yeah but you have to buy an additional adapter from us
+ okay yeah that's what is the dc port on the pack that brings the voltage down to one of your laptops
+ basically the power but we're not we're not to that but by ordering that as part of the iris contract
+ that's something that's an add-on product yeah so what is the d so what is the dc in this minimal list
+ pack interface what is the dc port unregulated 48 volt dc yeah 48 volts 2 000 watts
+ unregulated unregulated unregulated okay and so whatever the cell stack voltage is is what
+ you're going to get meaning if you plug in your laptop it will plug your laptop but you can design an
+ exterior uh cable with brick like this that plugs into our pack that you could charge your laptop off of
+ that i don't think we should design to part of the air sink but that is a use case for the pack would not
+ have a usb c yes yes that's what we're suggesting in our very minimalist pack okay because energy
+ i i'm i i'm 100 open to this conversation like on the whiteboard like minimalist version
+ what we're contemplating now and then like something in the middle that there's got to be a little bit
+ of compromise around this for for sure yeah sure um if there's a because if there's a brick you could
+ have some movement for internal but the problem is yeah i personally it adds switching when you have to
+ switch between those two of course and it adds well there wouldn't so you i don't think you have to
+ put it they would just tap off the dc bus but but i there's i don't want to pack where i'm carrying
+ around much like dead weight energy unless i have the case because then it's like useless to me but like
+ having usbc functionality at the minimum would be very useful usbc yes yeah because like i could
+ charge my laptop i could charge my phone i could do a bunch of weird stuff there's also this lens of
+ like what is available on the consumer market in fact uh influencing what the field operators
+ like no expectations yeah i mean i saw i got hit with a promo yesterday or anchor is making a little
+ it's a butter stick it's the size of a butter stick and it has a usb it's got a little handle on it i
+ have it in my truck and the handle is a usb cable so you just you pop it out and that's the plug and then
+ there's a second usb cable is it in your truck go get it go get it go get it so like i convinced the
+ other company where every single field engineer anyone going to the field has one wow it's like
+ oh yeah it was so hot oh it was off the whole time i think it's on no i just turned it on
+ what do you mean it was just at 76 right when you just moved it in one degree no it was at uh
+ well i don't actually remember it it was when i saw you take the 75.
+ yeah yeah sitting by 75. no that's the temperature it is oh i said it's a 70. oh okay okay yeah when
+ you're sitting by the window there and it doesn't even we got to get the i was gonna say i did not
+ know that i was man i was cooking i'm going over here um i'm feeling uh yeah i'm thinking i have
+ a sickly chair anyway anyway so so like final you the user story i come back to i i'm a broken record
+ a lot of stuff here but the user story of like oh you've got the case in the pack now make sure
+ you also have the sapphire accessory kit with 17 adapters in it like okay
+ which is you know what what danny said was that very minimal yeah yeah
+ probably compromise here is like shaw or dana or whoever did agree to our mod and we have to make them
+ not get left out of a room by the guys they asked to secure it right it's sort of a
+ i also think there's part of the like just like reframing our language and conversation with the
+ customers where any feedback we get to them is like that sounds like a great idea but this is how
+ much time and money it's going to add to it i've been so the last company we've been running these for a
+ year because they're they're really handy it's 90 watt hours so you can take it onto the plane with you
+ the loop is a usb cable it also has a retractable usb cable
+ whoa did not say that has a usb port usba and then you can look at percent soc you can look at the
+ temperature you can look at the soh how many cycles have been through it wait so so this is this is
+ one of my favorite things i would say right there end use maybe maybe right like end user level of
+ expectation this is where it is yeah and so you know yeah we're like filling a government contract
+ not like well i i understand so again we need to do the exercise of minimal i i'm like i'm totally
+ open to this one oh you push it out that data needs work from home but the electricians at my house
+ go for it okay uh if you guys want to zoom me in i'm happy to be in virtual justin for all these
+ conversations and let's be yeah yeah okay sounds good yeah cool it is it yeah actually i do want to see
+ this works crazy good like why does it say a out yeah so you know that's the bi-directional aspect
+ of usb-c ports like every single usb-c port does bi-directional like charge and discharge which i love
+ um yeah that's about it it does have its limitations like if you have bolting devices that operate at
+ different voltage levels it will not it just goes to the lowest common denominator which it's just a
+ limit of power electronics yeah damn they made this i love it every like i'm telling you guys
+ every single person on the field engineer team because our our access to power can be like ify
+ just rock one of these things yeah and you can bring it on a plane it's 90 watt hours
+ it's that size for a reason i'm assuming 90 watt hours is the limit for a plane i think it's like
+ a hundred or ninety it sounds like they wanted to be on yourself makes sense
+ there's a little bias one personally from his own personal credit card maybe i mean i think it's
+ under a hundred bucks something like that i think it's i think it's like it was 120 or something
+ but yeah i don't have a battery right now and this this is down to like 75 percent yeah you should get
+ one and it has a power monitor too like plug in your phone yeah it tells you how much power it's
+ cold you mind if i plug in your phone yeah yeah all right well it's lightning this is lightning oh
+ wait wait wait wait no way it's a 14. this is no way wait that's actually a 14. wait what yours is
+ lightning oh my god it's disgusting what the hell i don't like it too who the hell do you think you
+ are no let's attack the person now i know it's always last likes i gotta i'm probably upgrading it
+ this week no no no i'm not done attacking doing it yeah anyway so it can show you like as it progresses
+ yeah you know the different like bolted regimes like yeah i guess mine's not mine's not take that much
+ juice but i mean three watts that's it take the shell off that and jam it up in the right yeah into the
+ pack and piggyback on and call it a day interface stuff like someone's gonna say this looks only like
+ anchored stuff like no idea what you're talking about yeah uh anyway like again consumer expectation
+ level it's like hey you're the military you guys are always getting like 10 year old tech like
+ yeah that's that i mean obviously we're robots we actually have a lot of stuff but yeah and that's
+ i think that's the disappointing part about not putting the usbc onto the pack it's like
+ these guys are able to go out and purchase whatever tech they want they're accustomed to that that
+ yeti goal zero the goal zero yeti 3000x it's really light 55 pounds for three kilowatt hours
+ pretty good it's fantastic but it's it's nmc yeah it's nmc it has to be
+ but um this crap this is a crap but this is like in terms of capacity i think it's like 278 so it's
+ like what three of these things three of these things look how big it is yeah and it's got fans
+ and it only has one freaking usbc port how worthless is that like well not for you lightning folks
+ but like i've changed my whole ecosystem of how i live yeah just usbc yeah it's great yeah fantastic
+ well um so so two two things well and i don't know if you saw but the eu just basically came out
+ with a new regulation that uh all consumer basically all consumer devices need to have replaceable
+ batteries so like they're the ones that forced apple to go to usbc and now they're forcing replaceable
+ batteries and i don't think it affects phones but i think it affects life anyway so that's happening
+ um the other thing the conversation yesterday so the guy who came in through yesterday is a seal i
+ i think he must have been out for like a year uh anyway uh so he was uh but he was
+ he rolled out a couple scenarios i'll give you one scenario he talked about they his seal team was
+ building their own batteries they basically had some form factor that was 17 pounds but it wasn't
+ enough juice for emission profile so they had to bind four of them together and each one of them strapped
+ to the batteries so they had 68 pounds of batteries that they then had to make neutrally buoyant so they
+ had to have bladders to balance that out and it was like a 60 minute underwater swim with a powered
+ propulsion device
+ and the batteries weren't for the propulsion device they're for something for everything for the whole
+ mission profile okay whoa full mission profile yeah gotcha so i asked it like i asked him specifically
+ i was like so like when you got to target do you like drop half of it he's like no he's like he's like
+ we could like i was like how do you how do you discharge like he just charged one two three down
+ the line or he's like it doesn't really matter we couldn't drop we can't drop anything um basically
+ because of the buoyancy because you'd have to rebound the buoyancy and there wasn't really any practical
+ way to do that or they didn't want to do it or they didn't have enough time to do it but basically
+ they wanted to keep the weight so that it was even on the end and on the out um but he's like it was
+ it's total pain in the butt it's like bad form factor we had to build it ourselves because we couldn't get
+ the thing he's like if you guys he's like look at the package if you guys can make that waterproof like we can
+ we can get that deployed today i was like um so anyway like being able to produce just just the
+ cell stack portion cell stack plus bms as like that next level of shell um and i think you know
+ in a variety of form factors our pack should be on everybody's minds because again we're trying to
+ get to actually selling selling stuff like we also want to sell things and i think and it may all be
+ through licensing right at the end of the day i mean we may just deliver these prototypes and then we
+ find a manufacturing partner and we're like here here it is go ahead now you got to make 40 000 of these
+ it's incredible we could do that tomorrow and i think what john's from what i can kind of digest from
+ john's brain so far is like focusing on the a bucket and getting that done to move to something like
+ we want to sell we want to make money we want to be attractive in that space from like the market
+ perspective but also we can't default on these contracts due to one reputational risk and i don't even
+ think he's more so concerned with the month the additional money that's coming in from the remainder
+ of the contract um i think it's more so like if we were to default reputation issue and then we're
+ blacklisted i think for like five years from applying for any sort of contract yeah we have we have to
+ yeah so should we do make a list of aim b and c yeah yeah and see what we want to take all right he's
+ making a b and c minimal compromise and max so yeah so minute and compromise max case pack
+ like like maybe minimal like you said minimal is like one one core but user experience kind of sucks we
+ know what the color max max is max is that port plus four usbc or 240 y or the real 240 y
+ okay and then we you know john may have like it may be minimal we pitched to john it's like hey
+ we aries could have a usb the pack could have a usb board it couldn't team has an opinion this is the
+ true a is is that b option with one or two usb ports the real the real mvp so going back to pure
+ software they talk a lot about mvps right minimum minimum viable product so mvps are a little bit out of
+ favor in in the software realm in favor of mvps which is kind of like your your minimum awesome product
+ but it's sort of like at that point it's it's like okay here's the minimal product it like
+ functions but barely versus here's the minimal product it doesn't have everything we want but
+ there's at least one thread of the user experience where there's like that aha moment right we need to
+ hit we do i i think the hitting an aha moment where it's like oh this thing weighs it weighs great
+ three kilowatts awesome what there's a there's a there's a cable like i don't have to carry cords
+ i don't have to carry can we rip that apart and like jam that in the case not this one no no it can only
+ work it hits that one i mean like the cable i mean killer feature that six dollar retractable cable is
+ like a killer feature it is it's like a six but at my house i have all retractable usbc cords i love that
+ okay so we're saying maybe we'll put usb cords okay instead of four so i think like we could all do this
+ exercise and then we'll just compare and contrast notes i i think we could have it all sorted by
+ tomorrow like what is the minimal the compromise is probably just a spectrum that spans from minimal
+ to max and then uh maybe we could like weight it because to me it's like a like a trade study yeah but
+ in terms of effort right yeah yeah yeah yeah yeah every every piece is a trade-off so are we going to do
+ this independently or together or i don't know i don't know what i'm going to go on
+ i feel like together makes the most sense just because yeah we can get to an answer today
+ yeah i just want to i just want to take one one peek at one thing real quick okay so this is the dallas
+ system right now as it is so we've got the pack and the case which is looking to the pack so i was
+ just like looking at what's here like net warrior it's net warrior really uh well again where is the
+ network is that is that warrior required on the case or is it part of the pack or is it part of both
+ we were going to put it on both don't think it's required or not yeah it doesn't sound like it's
+ required on anything really are we not sure that would just we gotta double check okay anyway i
+ definitely there definitely was a heater controller here i was like oh like let's get rid of that yeah
+ we can definitely get rid of that and the and the heater so anyway like i don't know what else could
+ be simplified here yet but what's the hmi human machine gotcha okay okay so yeah so heater heater
+ controller goes heater again implicit requirement heater firmware like the software code that's
+ determining when the heater gets activated when it doesn't and uh anyway uh and does that get reflected
+ in the ui so like i was like justin can the heater go he's like yeah it's not a big deal though and i'm
+ like well again is there an icon on the display that shows when the heater's activated when it's not
+ like again you trace something small like this something that seems small all the way through
+ and you're like actually it was like four man weeks of effort to get that feature let me interrupt
+ you for a second please call justin in on your computer probably because you're sharing i'm done
+ oh i'm done i don't have a lot more i gotta bring it should i call him um you you can't yeah why don't
+ you guys yeah if you guys want to continue this wrap session i i need to step out and tackle some
+ other stuff but uh yeah i mean let grab me if you guys need anything um i think you're on a good
+ track here and then and then the testing on the testing side like i think we obviously have to test
+ the chemical the the the the flammable parts uh i guess the question is how how much of the testing is
+ required for electronics and those tests are those tests exist for form factor stuff so okay i got
+ gifted i was talking calling john and no they i talked to a girl i popped them up your pants and she
+ goes oh i have some samples and i said cool so now i'm an influencer guys um when you talk to someone you
+ you talk to someone through john's call and they gave you makeup i was trying to call john he ignored
+ my call and he's like i'll call you back so he's waiting out there complimented her pants she's like
+ gonna work at morphe and i'm like oh my god you guys do makeup and she's like yeah sample was too awesome i was like

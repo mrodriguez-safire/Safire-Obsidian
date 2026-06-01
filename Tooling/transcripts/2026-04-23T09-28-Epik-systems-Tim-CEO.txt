@@ -1,0 +1,714 @@
+ One, we will need to level up in terms of discipline for data security, data management,
+ certifications ultimately to be able to qualify for bigger and more serious contracts.
+ So one of those tracks is what's called CMMC level 2 certification.
+ And so that is a project that we have been working closely on and starting to line up.
+ So I want Tim to kind of share what everybody should expect, what that means when we're CMMC 2 certified and what to expect between here and there.
+ How many people have worked in an org and had that certification previously?
+ Probably.
+ I'm wondering if that's a good problem.
+ Yeah, probably.
+ Maybe.
+ Okay.
+ So Lockheed.
+ Aerospace.
+ Aerospace Corporation.
+ Designed by technology is all the best.
+ Okay.
+ So that's kind of one track.
+ He has some interesting anecdotes or stories from career that we had somebody in here a couple weeks ago that had started a company that was acquired by Motorola.
+ So Avalon, Avalon, they do access control and some other stuff.
+ Anyway, just kind of talk about some of his experiences there as it relates to us as a startup.
+ If you don't have any stories to share there, it's great to throw those in there.
+ Okay, yeah.
+ Nice to meet you guys.
+ Nice to meet you as well.
+ Thank you.
+ I'll mix it up a little bit.
+ We'll talk about CMMC.
+ But I have, in my career, and the gray hair tells a story of a couple of videos.
+ I've been fortunate enough to work in some pretty big IPOs.
+ I've worked in the healthcare space.
+ I've worked in the financial services space.
+ I've worked for companies that have been the biggest and taken the hardest falls.
+ I was the head of engineering through Century Mortgage, and there's a lot of movies about the whole fall of subprime mortgage.
+ I've worked in that space.
+ And I've worked, I've been lucky enough to work in interesting companies.
+ I've been doing a lot in the startup space in the last 10 years.
+ So I have my own startup software company, and I think after the second work failed, you know, I've been trying to pull it a few weeks and recreate from the ashes.
+ That's what I'm looking for.
+ So the last startup I had was called Pazoo.
+ It was an extremely computing company.
+ I worked with an incubator down in San Diego.
+ And I think there was a sitcom on the Silicon Valley or something like that that ended up actually being a spook of what I was doing in real life.
+ I just did it better.
+ You know, we've been lucky.
+ We've been really awesome engineers.
+ We've built a lot of stuff.
+ And then the exposure I've had to the healthcare and biotech side, so I've been a lot of biotech startups.
+ And in DOE and aerospace manufacturing, I've been building software heavy in the AI area for the last three years.
+ We have a product and market right now that we built and we funded through our consulting company that is around AI security and privacy.
+ So the more I'm proud of you guys, we're going to hear you're going to be like, Nate, don't grab something.
+ I'm a, you know, you're your favorite of the model.
+ We still like to bring products to market, but I got my kit a few times and just software startups.
+ And so we run a consulting company and we have all the talent that you can see in the software company in our consulting company.
+ So we're building kind of, kind of not just my team in the service, but we have engineer DevOps and everybody else in there, right?
+ So we really kind of built a consulting company that allows us to help startups at different stages of the journey, usually through about Series B.
+ And then we, it can be fractional, which is really cool, because if you just need like a DevOps kind of help to set some up, it's two hours every full of events and stuff.
+ But I use those guys and we still like to build, so we have three products, we have next product, we have the blockchain product, we have our AI cyber product.
+ And we're actually two years in a conversation the other night, we're going to spin up another company, right?
+ So we like to build companies and we've done it for, for a while now and excited to be here for here.
+ Another company that we've worked with in the defense space is kind of on a similar journey.
+ We're going to go through a lot of regulatory stuff, so they can sell aggressively to a very hot market right now.
+ You guys are on the same track as I think anybody in this space, so folks that come from a lot of different industries.
+ And you can deal with a lot of like really rigid government regulatory stuff.
+ CMMC is one part of it, and we'll be talking about many other parts that we'll have to get to.
+ My approach, so I'm going to ask you guys some questions.
+ Who's in engineering software and then systems like thermoe engineering?
+ Yeah, please y'all.
+ So, we're probably really lucky when the IT department comes in and starts locking you down and you can't do it.
+ So, we think that the most important thing in startups is innovation.
+ So, what I try to do is if I have a regulatory framework where we have to put a place for the business and we can go sell to it,
+ I'll try to put as much as I can in kind of an on-click.
+ I'll try to carve it out and I'll try to put you guys in a box where you can be as innovative as possible,
+ but we're the least disruptive as possible, but I'll put a shell around the outside for time.
+ So, firewalls, routers, rules, that kind of stuff we really care about.
+ There's two places that matter for engineering.
+ One is maturity in the SDLC.
+ I'm very confident Darren's going to take mandatory to make sure you have all the work parts moving on that.
+ You have dev and production, you have pipelines, you've got to do a lot of things around just test automation,
+ security automation and things like that.
+ And that landscape is changing frequently.
+ I just saw a client who's in production and something that's going into the theater for testing and they failed pen testing.
+ So, the government showed up to have pen testing software and they did not cap pen testing in their procedures.
+ So, those little gotchas tend to be a lot of conversations.
+ A lot with Darren or you guys are really welcome to call us up and ask us what we're seeing.
+ CMMC, so, I saw a couple of folks working in the industry.
+ How many people have heard the term CUI or CUI?
+ Okay, so, classified, sorry, confidential, unclassified.
+ So, you will reach a point where the government can do your contract and have a stamp of CUI.
+ And what that means is certain people can look at that, certain people cannot look at that.
+ There's a lot of guidelines around that.
+ So, again, we try to minimize how many people touch that as much as we can.
+ So, we keep it in that little tiny box and enclave.
+ Because trying to do business with the government,
+ you think about, like, Lockheed and some of the big companies that we heard you mentioned.
+ Billion-dollar companies, multi-billion-dollar companies.
+ It's easy for them to spend in big IT departments and bigger construction projects.
+ But when we're start-ups, we've got to try to keep it constant.
+ We want to put all of our money into you guys and innovating and build a product and getting in the market.
+ We need to do what's required.
+ We don't want to grow any further.
+ So, all we're going to do is figure out where the line is on that.
+ For accomplishing this.
+ A lot of it's policies and procedures and training.
+ So, you guys will all need to have general knowledge of what it could be and how it's properly.
+ You're going to see us starting to increase security a little bit at a time.
+ We're going to swap some systems out.
+ We're going to see cameras show up.
+ We're going to see readers show up on the door.
+ We're probably stuff that you've seen in a lot of other companies.
+ So, you're like, wow, why don't we have that here?
+ We're getting to it.
+ And we're going to kind of map out what I think the company's direction is strategically.
+ Go forward to market.
+ We're going to make sure all the regulatory controls and stuff are in place.
+ So, again, I try to minimize impact to the engineering team as much as possible.
+ We're going to make sure everything is really seamless for you.
+ Things that I see a lot of engineers being upset about is if you're using some obscure flavor of Linux,
+ it's probably not going to make it into my clients and markets, right?
+ Sorry.
+ So, there's some -- you can stay in the lab, but I'm not going to hop into the electrical system.
+ Oh, that's fine.
+ And caching and stuff like that, right?
+ You get a lot of machine.
+ You've got any on everything, right?
+ Because it's just flowing free.
+ You don't want any kind of distance.
+ We can't hop those things into a production system.
+ So, it's really logical stuff to make it up.
+ We'll document, we'll train, and you guys are welcome to push back.
+ I'm wondering after you're coming up now.
+ Aren't most government servers running Linux, anyway?
+ So, why are we going to be elected?
+ Well, it's not about Linux.
+ It's the distro, specifically.
+ Yeah, it's addition-specific.
+ There's some free-rate Linux out there that's really cool, and they fit really well in the R&D space.
+ They're just not what I would consider production level.
+ I'm assuming it will be a Red Hat family or something along the lines.
+ I like to put into a lot.
+ I don't care if it's an evening or something else.
+ We're not going to complain it, but we will have an approved software list.
+ Okay?
+ And then AI is another big pet peeve of mine because I've built an AI compliance tool.
+ I know you guys are running some vanilla locally.
+ I love that.
+ Actually, I think a lot of private data should never see the light of day.
+ I do not trust open AI.
+ I do not trust complexity.
+ I do not trust Microsoft.
+ I don't trust anyone.
+ So I'm a security guy.
+ I don't trust anyone, right?
+ I am here to guard your secrets.
+ My word of advice on that one is take into consideration.
+ Never use a free open source or any kind of free product.
+ If you're using ChatQPT, they're training on your stuff.
+ So if you're writing code, you're not buying code.
+ You're actually writing code and writing secrets for the company that's going to help you guys
+ be millionaires in the next few years, you probably don't want everybody else to have a copy of your code.
+ And putting that stuff up in AI that you don't have an enterprise relationship with has a big risk.
+ So I know we're getting that you're getting.
+ Is everybody aware of what Microsoft did?
+ I'm going to go steal all your data stuff.
+ You've heard about that one, right?
+ 30 days they gave us to go in and turn off all the training stuff.
+ So all these guys are shenaniganizing.
+ What you're doing in your lab right there is awesome because you're not subject to any of that.
+ So choose carefully and we'll work on AI policies and training.
+ There's about 110 controls for CMMC level 2.
+ And those controls have to do with how we onboard you to keep track of software inventory.
+ How we're blogging things, how we're pen testing, how we're training you.
+ We're going to give you guys just what you need.
+ And you're always welcome to ask for more.
+ We're going to give you what you need.
+ This is around data privacy and the things you would do to keep data privacy.
+ At some point we're going to go with government contracts.
+ It's going to extend into more individuals.
+ It's going to extend into projects.
+ And you might find yourself in a skateboarding total isolation at some point.
+ So you never know where the world's going to take us.
+ But when biz dev identifies it, Derrick brings it to us, we'll work on a strategy.
+ And we'll make sure it's the least offensive way to bring it into the company.
+ And we'll secure it.
+ So I promise you I'm not going to try to put a bunch of stuff in the mix.
+ I recommend stuff to make it hard to do.
+ But we have a lot of support at the top.
+ Derrick's been awesome to work with.
+ I find that it's taken us a year to get as far as we've made it in the last few months.
+ So you guys kind of get involved in that kind of mindset.
+ What's pen test?
+ Pen testing is where we -- we can either do pen tests internally or externally,
+ but we're going to go and we're going to try to attack the software.
+ So we're going to try to attack the network.
+ We're going to try to attack the systems.
+ We put automation tools.
+ If we ever heard, Kali Linux, it's one of the toolkits I'll use.
+ We'll try to reach it.
+ And we go also to make sure that the systems are secure
+ and that all the policies can be published.
+ And a lot of these are templates, right?
+ We just kind of take these policies and train them on.
+ But pen testing is really important because you might forget.
+ You might do some of -- we've all heard about the S3 bucket that got left open.
+ And some active staff to make sure we'll know about it.
+ Like, these are just tools that we aim at your product and aim at the network.
+ And the network and the other things that we need to keep secure to make sure that we don't have any kind of weaknesses.
+ And if we find them, then we're going to need.
+ So we open a ticket.
+ We have a good change control process to have remediation of any security findings.
+ But a lot of times when we're prototyping and building new software,
+ you don't have to think about the security side.
+ I always like to think about production and what happens with production and operations as part of my SDLC.
+ So, yeah, just keep it in the back of your mind that it's going to be a production.
+ It's going to be exposed to the world.
+ Guys are using really easy to get AI tools right now to hack into stuff.
+ We'll probably start doing the same.
+ So, a couple things to add to that.
+ So, pen testing is penetration testing.
+ That's the whole word.
+ And it is automated.
+ There's two layers.
+ Automated and bringing in potentially red teams.
+ Individuals who are trained hackers and they can be more creative than an automated system sometimes.
+ A couple of notes on that.
+ So, Antropic has a new model of Windows that they have not released in the public.
+ They have leased it to 50 companies right now because, among other things, it is an order of magnitude more capable at finding software vulnerabilities and systems.
+ Not just from source code analysis, that's white box analysis, but also from black box analysis.
+ So, they believe it's either a market play, in which case it's genius, or it's completely true, in which case it's terrifying.
+ They believe that when Windows is available, the bad guys will be able to use it to break banks, e-commerce.
+ Just imagine every software system out there implying vulnerabilities and basically create an apocalypse of zero days that are getting all these guys at once.
+ So, they have taken a policy now and putting this in the hands of Microsoft and Google and the vendor, Salesforce.
+ I don't know what the companies are, but they are supposedly using Metcos right now to run these security scans on their own tools.
+ Hopefully, to harden them so that when they make the LL available to the general public, it doesn't shut down most of the first world infrastructure.
+ So, that's happening right now, like, as we speak.
+ All this stuff is very interesting.
+ Well, and the pace of innovation, right?
+ Everybody's looking at perplexity, computer, and stuff like that.
+ I've had people that can barely brush their teeth asking me, like, hey, man, got to see a new agent that just rolled out.
+ They're turning everything over, right?
+ And so, there's two sides of the street, right?
+ Agents are going to work the way you tell them to, or they're not going to work the way you tell them to, or they're not going to work the way you tell them to.
+ There's some pretty outstanding marketing agents that won't allow anything to happen.
+ And I worked with a large biotech, top five biotechs in the world.
+ They built an in-house tool that was just generating agents.
+ And they had 3,000 agents in play.
+ And I found out that these agents were given any and any access to all systems of the company.
+ And I was able to get access to financial systems through their agents.
+ I was able to get access to a lot of data that was intended.
+ And they should grow from them.
+ So, you go out with good intent, but you've got to think about people with all the bad intent.
+ And so, the frameworks the government gives us, like, CMMC or NIST-853 and all the NIST ones and all the ISO ones and everything else.
+ We're going to translate that back to what it means to you guys.
+ Secure coding practices.
+ And then now with AI, and to Darren's point with those, being able to kind of break into everything.
+ We're seeing a lot of, like, evolution, right?
+ You guys are the cloud generation.
+ Everything's in the cloud.
+ My generation used to build data centers and host data centers.
+ I'm getting a lot more people calling me about private hosting in more than the last six months than I've heard in the last six years.
+ And people are getting scared of big companies.
+ So, when you're in the cloud, you just got to do it, right?
+ You got to secure encryption and address for one-year encryption keys, that kind of stuff.
+ The things that we forget, right?
+ And being careful with root access or exposing API keys and things like that that may act quite easily and that an unsophisticated attacker used to never find.
+ That's the danger of victims, because it goes and looks for our secrets, right?
+ So, and I'm not here to get you guys out today.
+ You guys know all this stuff.
+ But it's fun.
+ Hack a little bit.
+ Hack on each other to go pair up and test each other.
+ It's good practice.
+ Darren's going to roll out, I'm sure, a bunch of stuff on the SDLC site to make sure that you guys are there.
+ We use a lot of automation.
+ That's a few DevOps pipelines use AI to go in and help you cover a lot of ground.
+ You guys can be a team of 30 using AI tools properly.
+ But be careful with what you use in the global market.
+ With respect to CUI, you guys don't have any data flag with CUI today.
+ So, no, there's not a contract.
+ It's stamped CUI.
+ We're going to get ready.
+ And so we're not going to bring the whole company into scope and every system into scope.
+ Because that's really intensive.
+ It will take us a long time.
+ We're going to try to get there really quick.
+ There's two levels of CMMC.
+ There's level one where we self-assess.
+ And that's what I'm working with the company on right now.
+ We'll set up basic cyber policies and procedures.
+ We'll formally double set stuff and we'll start some training with you guys.
+ And then I'll come in and say, like, we're doing these 68 controls.
+ We're doing them.
+ And I can self-attest.
+ And you can use that to go get new business.
+ So that's why we want to get that done as quick as possible.
+ I think we're looking at a 30-day timeline to try to get some of this stuff through.
+ Because we've been working on this for a while.
+ All right.
+ The next phase is level two where we use a third-party service, a third-party assessor to come in.
+ And they come in and look at everything and make sure that we're doing what we say we're doing.
+ And that requires evidence.
+ So we've got to get logs like Greylog or some of the log uses in place.
+ We've got to get our penetration testing.
+ We have to show that we do it on a regular schedule.
+ So we'll operate for about 90 days and we'll have all the evidence that the assessor wants to see.
+ Once we get that, we're going to use what's called the non-claim approach.
+ So we'll go get like a web box or something and find who we can use in there.
+ Because it kind of flows and think about a business deal.
+ You get a contract.
+ And then the contract comes requirements.
+ And then the data kind of fans out a little bit at a time.
+ We want to try to get you certified before the data fans out.
+ Because we get a three-year pass with CMMC where we get to self-assess on a regular basis.
+ We'll have operating controls that allow us to kind of do quarterly checks.
+ And then we can evolve the system over time without having to get really strict and rigid
+ so that we pass muscle with a CMMC assessment.
+ So it's a lifestyle.
+ And if you guys have worked in any kind of regulated space,
+ it's no different than what you've done.
+ We'll watch a couple of training videos.
+ We'll do cyber training with you a couple times a year.
+ We'll let you know.
+ We'll find a bunch of alerts, that kind of stuff.
+ And you're aware of it.
+ And that's how you're doing.
+ Do you want to do phishing in there?
+ It's easy peasy.
+ Absolutely.
+ I love going phishing.
+ I never expect my e-mail.
+ I'm just clear.
+ But that's Slack.
+ I saw somebody post some stuff in Slack the other day.
+ So Slack control is how you split up channels.
+ And how many people have plugged something egenic into Slack?
+ Yeah.
+ So that's--
+ No.
+ No, I'm sure we did it.
+ Yeah.
+ I'm guessing five people only went out the first to raise an ad, right?
+ So--
+ But we talked about the Slack system that wasn't configured right,
+ and they got everything.
+ It was climbing over all the walls of the private channels
+ and through the CEO stuff and everything else.
+ So again, the configuration of the Slack system is critical
+ when people are plugging in agents.
+ So kind of people just open a ticket and maybe even say,
+ "Hey, I'd like to plug this in.
+ What are you trying to accomplish?"
+ That's the control that you're probably seeing.
+ It's just a check system to make sure that our systems are secure enough
+ or configured right so that things don't go crazy
+ and cause a bunch of regulatory problems for us.
+ So we'll be doing that behind the scenes and hopefully we'll find a guess.
+ But I think a lot of carryovers, we look at the rest of cybersecurity,
+ and we talked a little bit about that today.
+ This has a cybersecurity framework, the CSF framework,
+ and it's got some things that we can do to kind of step our game up.
+ We'll start to gradually introduce those things
+ because that can get you ready for the next level of business
+ with government unless you've got any of those big contracts
+ that are going to send you all home at night work.
+ So that's it.
+ Are we anticipating CDI contracts in the near future?
+ Yeah.
+ Hopefully here.
+ If you do business with the DOD, you will approve the line.
+ Yeah.
+ And for John and Kevin.
+ So FedRAM.
+ FedRAM approved IL5 and 6.
+ 570.
+ Russ has a big time list.
+ So we can talk about it.
+ FedRAM approval is a process.
+ We'll definitely need to schedule some other frameworks to accomplish that.
+ I'm going through FedRAM approval with my own company.
+ Once your FedRAM listed, this is really cool.
+ So once your FedRAM listed, all the other companies that are subject to CUMI
+ and all these other regulatory frameworks have to shop off the FedRAM shopping list.
+ So once you're FedRAM approved, you become a vendor.
+ And if there's not a lot of competition in this space, you might become the only vendor that's
+ FedRAM approved.
+ It opens up a lot of people to shop before you guys are working to sell it to an audience
+ that needs to buy on that shopping list.
+ So I get what he's targeting.
+ So I'm going to keep working with the guys on the strategic side.
+ And then we'll try to map it out on the cyber side picture that it flows.
+ And what I love is that we're keeping things kind of harmonious with the software
+ teams doing the engineering teams so we can make sure that there's consistency across everything.
+ And we'll probably get some elements tools so that you can watch some videos and answer
+ some questions and check the logs and work.
+ And come up here and talk about cyber stuff.
+ So whether you guys are going to work for that.
+ That's about it.
+ If we do reach the scale level, which is way down the line, that's the thing.
+ It's not going to be company-wide, right?
+ It's only going to be if you're working on that project.
+ Software is going to be not about the house.
+ We're going to have to go to the skit is like a computer.
+ Well, so there is a skit, right?
+ You can put them in.
+ You can probably want to build one, but there are solutions that you put in a warehouse,
+ for example, and you can place a skit.
+ They're like a little container.
+ Would you help us with that?
+ Or is that something?
+ I can make introductions to Darren when he's ready to do that.
+ But yeah, we can help them.
+ So there's a really good vendor network that helps startups kind of as well.
+ As we're scaling up to meet the needs of the DOD.
+ I've been working with programs for added to 3D printing and some other systems like that.
+ So we're kind of in all aspects of manufacturing.
+ And again, my background, I worked in the maple grid space for over a year or so.
+ I worked on the battery systems.
+ I worked at UCSD.
+ I worked at the University of Delaware.
+ I think some of the things that you guys are doing are a space that I spent some time in.
+ I've got a really good network and I'm excited about introducing some of the people who I work in.
+ My network for you guys.
+ Tell you guys where the companies work as possible.
+ And get in the market, that's what I'm here for.
+ That's exciting.
+ For CMMC Level 2, what do you think the most hand in the butt change is going to be for people that will be in that scale?
+ So CMMC Level 2 will probably have badges or some other control device to get in and out of the building.
+ If you leave the door open, we're going to bark at you because we can't leave.
+ It's a secure facility at that point.
+ Access into systems will become a little more restricted.
+ MFA is mandatory.
+ Network is going to be a little more restricted.
+ I'm not going to keep it as open as it is today.
+ Probably the thing that has a huge impact on you.
+ When you start looking at your Git systems and your other systems, your code repos and your key gems and stuff like that.
+ Probably a little more regulation around how that's handled.
+ Least privilege, you're going to see a lot of that.
+ So if you root today on big systems like that, who's root on the Ubiquity?
+ Who's got admin access?
+ Pleasure to meet you.
+ Yeah, okay.
+ So you'll have to, if you're going to keep, it's role-based access.
+ That's the biggest thing.
+ So if you want to remain as an admin on the Ubiquity, which is cool, you're on-site and stuff like that,
+ then there's a playbook that comes with that, you have to apply to the playbook.
+ And you'll have some duties that go with that.
+ If that becomes burdensome, then we look at maybe swapping that role.
+ Level 2 is going to introduce logging and some additional layer of security.
+ So we'll have a scene that's going to help us follow third-party monitoring, for example.
+ What's happening with the network looking for trends?
+ Do we see anomalous access?
+ Do we see you just logged in from the Ukraine and San Diego at the same time?
+ That's not possible.
+ You need a system to help you watch for multi-geo.
+ We have to configure systems to make sure that doesn't happen.
+ Travelers.
+ I mean, you just mentioned bed ramp.
+ And move it into the aisle.
+ I mean, that's like you're getting into a realm where your cell phones are used for personal use.
+ You're probably on a corporate phone at that point.
+ That's really restricted.
+ You're traveling out of the country.
+ You're taking a temporary laptop.
+ We're training you on things to go into the country that you're going to, whether it's Germany or England.
+ You'll get prepped before you travel.
+ So maturity, probably things that you saw after your companies were there.
+ But a lot of behind the scenes, I don't see a direct impact to you, other than the training and the knowledge.
+ But it's going to put a lot of weight on there.
+ It's going to put a lot of weight on us.
+ We'll augment and fraction it either to get you through that.
+ And then as we identify people in different roles, we'll come with what's called an EXIM.
+ It's an executive summary that will help you get ready for the audit.
+ And it's just like every other day.
+ It's going to be a secure place.
+ You can feel it's a secure place.
+ And, yeah, you probably won't wear your sapphire gear to so many public places.
+ Because we're going to probably try to get the FBI into the regional field office to talk about.
+ And they're really cool about this.
+ They'll come in and talk to you about the threats that they see in the industry right now.
+ And I just went through one of these.
+ And it was eye-opening.
+ And logo gear is one of the quickest ways to attack.
+ And it sucks because I got swag from everywhere.
+ So if you want to throw your competitors swag on it and go to places where we know hackers hang out,
+ that's just not the same.
+ You gave us a little bit.
+ But I think security awareness, we're open to these programs to help you guys understand physical security,
+ virtual security, logical security.
+ I will say so.
+ We used to work at a Pharisees corporation.
+ There was a point where security became an indirect state innovation.
+ A hundred percent, yeah.
+ At what point do you think?
+ Will I still be able to pseudo-app install it somewhere?
+ Or am I going to have that provision?
+ No.
+ In your lab environment, or depending on your workstation, right, there's a corporate network
+ and there's a non-corporate network.
+ I like to really separate the two.
+ So you could have a dual blue box.
+ You could have a lab device.
+ I don't care how you do it.
+ Well, by the way, for me it's about compromise.
+ I don't want to disrupt innovation.
+ And that's what working in startups for as many years as I have has done for me.
+ Is found a way to stick with stuff that can be heavy.
+ Like I could come in and just lock you down.
+ And I know that's going to have a big impact on you guys and you're going to hate me.
+ The idea is to have an open dialogue and then figure out why something that we need to restrict
+ is hindering you.
+ Let me find a compromise.
+ Find a way I can build a feeling.
+ I can segment you.
+ I can do something to make that not a problem.
+ But no, you need the ability to install stuff.
+ But I don't want you to turn on patching or auto-patching.
+ I don't want you to move your box on the domain.
+ I don't want you changing time on your box so you can game something with a piece of software.
+ I mean, at some point you've got to be responsible.
+ And everyone's playing by the same rules.
+ And if you're in renegade mode, that's the stuff that culturally, they're going to be harder on you than credible.
+ Because, you know, .
+ We'll put the playbook out there.
+ And if there's something you don't like, just talk to us.
+ And then we can find a place that's been viewed that allows us to be compliant.
+ Because remember, the compliance is just here to help us go sell and make money.
+ So you guys drive better weapons.
+ So .
+ But you go big.
+ You've got to play better governance rules.
+ And that's what we're trying to find it.
+ If you have to do that, you can certify as quick as possible.
+ So you guys .
+ How does it affect our usage of, like, LLMs.
+ Like you mentioned, OpenAI.
+ But, say, Claude, for example.
+ I'm a Claude fanboy.
+ I'm a Gemini fanboy.
+ The product that we built actually lets you set a prompt up to 40 AI models at one time.
+ And we obviously published them, right?
+ So we built kind of our own security product.
+ So we're a fan of a lot of them.
+ And they all serve different purposes, right?
+ It's not for me to say.
+ It's for him to say.
+ So the company is going to come up with a policy of what is and is not approved.
+ And I've seen a lot more activity in the government right now caring about this.
+ You have -- I was at Rocket Labs three months ago.
+ Rocket Labs has four different approved AI models.
+ And they have to go through the lab vendors.
+ So they're Microsoft to the OpenAI models and sit there.
+ They've got agreements and stuff to protect them.
+ So the company can decide who's kind of on that group list.
+ And I think I would encourage you, if you're looking at putting in a new tool,
+ to have a conversation with Darren and say, hey, dude, I want to put this in.
+ I was working at a biotech not too long ago in a big AI project.
+ And they're a public company.
+ And their AI policy covered Zoom recordings.
+ They covered meeting recordings.
+ We had to wrench down because this was the use case.
+ So one of the CFO's office is working on financials.
+ They had an earnings call.
+ And that mixed up with the AI.
+ And he got a little bit of a problem with Wall Street and SEC violations.
+ So we had to think through a lot of use cases like that.
+ But they have, like, a vendor come from Canada.
+ A single guy that throws something to Canada.
+ It's a plug-in for a browser.
+ A guy who really loved it.
+ He wanted to code with it and everything else.
+ But there's one thing that we do because we look big.
+ Part of the same thing we have to do is call vendor assessment.
+ So I have to actually go back and look at security.
+ SOC 2, type 2 certified.
+ We have to look at the vendor and then we bless them.
+ We approve them.
+ If you find some obscure thing that we can't approve on the vendor side,
+ maybe it goes to the lab and it doesn't want your corporate machine.
+ Right?
+ And so it's a dialogue.
+ There's a lot of new stuff happening here.
+ But I think it starts with Darren.
+ Talk to Darren about what he wants AI to look like here.
+ And make sure you guys are on the same page.
+ Go to negotiate enterprise agreements on behalf of the company.
+ Now you guys know your stuff is being protected.
+ That's computer right there.
+ Then use it.
+ I'm a level of base 44 right now.
+ And I get to take all my product and stuff and go,
+ right requirements and five coats, really cool stuff.
+ I've built, like, I've been to cars.
+ I've built a maintenance application for my cars.
+ I've eliminated a $500 a quarter subscription to keep track of all my cars and stuff.
+ Right?
+ So I'm digging it.
+ And I'm part of a group called Seven CTOs.
+ So there's a lot of collaboration between us and finding innovative tools like this.
+ So if you find something you really like and you're not sure about security,
+ just throw it in a slide before we have a conversation.
+ If I don't know anything about it, I'll go hit my network and find out what I can.
+ And I can also give you feedback on what other CTOs and their organizations are doing with tools like that.
+ So you've got to embrace it.
+ It's going to allow you to be faster than anything.
+ Just keep it open dialogue and, you know, don't do anything dark.
+ That way, we don't find it on a, on a inspection or something.
+ So you're going to be at the direct side now, then?
+ So can you find the two directors?
+ Or is it still there?
+ I think you've got men's side.
+ Yeah.
+ We've got our hands side.
+ Yeah.
+ Yeah, so you can find me.
+ Just click that tip and I should show up.
+ So we have, it's a core core thing.
+ There's one channel where it might, but I think we're working with the factory also.
+ So on an unusual basis, I'll be able to reach out and then there's like a core core channel.
+ Yeah.
+ I think some of you guys are working with some.
+ Russ and them are up here and they're doing wiring.
+ I know you guys are working with it.
+ Yeah, Glenn as well.
+ Glenn worked with it.
+ Okay.
+ So those guys are around.
+ You can reach that one slot too.
+ If you ever just have a question about anything.
+ We recognize you guys are start up.
+ We recognize you're not a company.
+ You guys are all probably doing 10 jobs and trying to get everything to work.
+ We have DevOps resources.
+ We've got container guys.
+ I've got, I had a container control product that we were marketing up when we started.
+ We did much stuff around.
+ Kubernetes.
+ We've got Kubernetes expertise.
+ We've got all sorts of stuff.
+ So if you're just a lot of questions, I can make an introduction if you're stuck on something.
+ Or if you're stuck on how to do it in a way that doesn't break security, whatever.
+ Just, just ask questions.
+ That's, that's a video slide.
+ You can throw that over the channel.
+ If, if you want me to be in a channel or run some of the stuff, I go over there and get placed in a couple of channels.
+ I can be in your system.
+ So we'll figure out the flow.
+ We're just going to spin them up.
+ Yeah, I promise I'm not going to take away your ability to go do stuff that, that, that, Darren says.
+ All right.
+ So, we'll take through this here.
+ So, we can turn on for a few more minutes.
+ So, yeah.
+ Any other questions for the switch gears?
+ What's the general timeline for CMMC?
+ Yeah.
+ So we're, we're underway improving systems and getting kind of ready for the level one assessment.
+ I'm going to try to see the level one assessment, I'm going to try to see the level one assessment done like the next three, four weeks.
+ I know where we're at.
+ Yeah.
+ So that's the first gate.
+ And then level two, we're shooting forward by the end of the year, I think.
+ So I'm going to try to, you have to schedule the assessment with the stuff and then I do that.
+ And then I do that with that.
+ And then I'm going to try to, you have to schedule the assessment with the stuff.
+ And then I do that with that.
+ Yeah.
+ So that's the first gate.
+ And then level two, we're shooting forward by the end of the year, I think.
+ So I'm going to try to, you have to schedule the assessment with the stuff.
+ And then I do that with that.
+ Yeah.
+ Kind of 90 days of history.
+ So it's a matter of kind of how soon can I get all the systems to produce the evidence.
+ Yeah.
+ And then get everybody trained and then when can I get the assessment.
+ So I think we're shooting for the people.
+ Cool.
+ And then whatever else takes my time, we'll need that.
+ Sounds good.
+ If it can't really come in any closer, it's just time to introduce some of the stuff.
+ But what was some things?
+ That's what we were thinking you guys are for.
+ Thank you.
+ Will the other building also be secured, 9530?
+ The other building?
+ Yeah.
+ Um, we're working through, like, so today it was just really to kind of align on strategy
+ and figure out what the new plan is.
+ I don't have details on everything right now, but I would always point back to source of truth.
+ And then I spoke on the hub.
+ So Darren's kind of the hub system and I'm the spoke, and I've got that security compliance
+ support right there.
+ Once a building comes in a scope of security, we'll be standing across the buildings.
+ And then the other building's out of the hub.
+ Is that the other building also be secured, 9530?
+ The other building?
+ Yeah.
+ Um, we're working through, like, so today it was just really to kind of align on strategy
+ and figure out what the new plan is.
+ I don't have details on everything right now, but I would always point back to source of truth.
+ Once a building comes in a scope of security, we'll be standing across the buildings that
+ we went to programs on that.
+ Do you guys go back and forth a lot?
+ Really?
+ Uh, yeah.
+ Not right now.
+ We will be soon.
+ Yeah, we will be soon.
+ Okay, so we'll make sure that, like, access controls are in the system between the two
+ and we don't have to carry too bad.
+ We haven't even made a decision about what the access control system is doing.
+ So, would I just use our clients?
+ Um, we all have to get tattooed eventually.
+ We can talk after you get food.
+ So, we'll be in there with that and I'll tell you what we want.
