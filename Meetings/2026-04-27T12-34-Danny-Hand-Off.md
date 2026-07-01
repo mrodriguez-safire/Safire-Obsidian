@@ -59,3 +59,12 @@ Other participants were clearly present (back-and-forth questions, “us four”
 
 - **No DBC** makes **CAN**-based test and control **error-prone and time-consuming**; **reverse engineering** heartbeats and signal layouts was called out as especially hard.
 - **Cold** and **full** performance of the **Spectra**-built pack were openly treated as **uncertain**; failure modes could drive reporting-only vs. **redesign** paths, depending on **contract** and program expectations (discussed at a high level, not as a decision).
+
+---
+
+## Related — NHR lab setup (2026-06-25)
+
+- [[Projects/NHR Battery Test Setup/00 - Hub|NHR Battery Test Setup — Hub]]
+- [[Projects/NHR Battery Test Setup/ComBat Util and BMS CAN Notes]] — Combat/ComBat Util, CAN RE, DBC gap
+- [[Projects/NHR Battery Test Setup/Network Ethernet and CAN]]
+- [[Projects/NHR Battery Test Setup/Equipment Architecture]] — NHR cycler + Anderson connectors (lab tour)

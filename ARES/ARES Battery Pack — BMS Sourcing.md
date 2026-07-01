@@ -14,10 +14,14 @@ status: active
 project: ARES Battery Pack
 sources:
   - "Lab discovery: DALY BMS units (previous battery team)"
-  - "Google Drive: Compliance — https://docs.google.com/document/d/1ydxH7qy9_IVVnT33qraeCzRWWiYuXJ533y_yks1cqxA/edit"
+  - "Google Drive: Compliance —
+    https://docs.google.com/document/d/1ydxH7qy9_IVVnT33qraeCzRWWiYuXJ533y_yks1\
+    cqxA/edit"
 related:
   - "[[ARES/ARES Project — Research Insights (April 15 2026)]]"
   - "[[Daily Notes/2026-04-15]]"
+  - "[[Projects/NHR Battery Test Setup/00 - Hub]]"
+  - "[[Projects/NHR Battery Test Setup/ComBat Util and BMS CAN Notes]]"
 ---
 
 # ARES Battery Pack — BMS Sourcing
@@ -139,3 +143,16 @@ Use the **DALY 14S 150A units already in the lab** for early bench work — wiri
 | Orion Jr. 2 | [orionbms.com](https://www.orionbms.com/products/orion-bms-jr/) | US-made, CAN 2.0B, 1–16S, external FET/SSR architecture |
 | DALY Smart BMS | [Amazon](https://www.amazon.com/dp/B0B9GZTBG2) | 14S 150A, CAN+RS485+BT, 164×66×21mm, ~$100 |
 | JK BMS PB2A16S20P | [Amazon](https://www.amazon.com/dp/B0DDQ1JFQ9) | 7–16S, 200A, 2A active balance, CAN+RS485+BT |
+# Open Items
+
+---
+
+## Lab test infrastructure (NHR 9200)
+
+Safire's pack-level bench testing uses **NHR 9200 cyclers** + **CAN/BMS** integration separate from ARES prototype BMS selection above.
+
+- [[Projects/NHR Battery Test Setup/00 - Hub|NHR Battery Test Setup — Hub]]
+- [[Projects/NHR Battery Test Setup/ComBat Util and BMS CAN Notes]] — CAN protocol RE for closed-loop tests
+- [[Projects/NHR Battery Test Setup/Network Ethernet and CAN]] — Orion BMS CAN 2.0B integration path
+
+ARES deliverable BMS (Orion Jr. 2) CAN requirements align with lab CAN rack setup documented in the NHR project.

@@ -92,3 +92,13 @@ Hugo (a battery testing consultant; full-time QA/QC inspector for utility-scale 
 ## Notes on attribution
 
 Speaker labels in the raw transcript are not separated, so individual Safire-side attendees were not reliably identifiable. Hugo is the only named external participant; the rest are recorded here generically as "Safire team."
+
+---
+
+## Related — NHR lab setup (2026-06-25)
+
+- [[Projects/NHR Battery Test Setup/00 - Hub|NHR Battery Test Setup — Hub]]
+- [[Projects/NHR Battery Test Setup/NHR Setup Guide]]
+- [[Projects/NHR Battery Test Setup/First-Time Setup Checklist]] — DCIR/capacity/drive cycle after cycler bring-up
+- [[Projects/NHR Battery Test Setup/Open Items]] — cycler schedule, Spectra BMS unknowns
+- [[Projects/NHR Battery Test Setup/480V Power and Electrical]] — facility power for NHR cyclers

@@ -25,16 +25,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ARES/Test Plans/TP-04 MIL-STD-882E System Safety Test Plan.md",
+                "file": "Tooling/Hermes + Honcho Cost Efficiency Setup.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TP-04 MIL-STD-882E System Safety Test Plan"
+              "title": "Hermes + Honcho Cost Efficiency Setup"
+            }
+          },
+          {
+            "id": "2e7105eae80231af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projects/NHR Battery Test Setup/Documentation Library (D Safire).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Documentation Library (D Safire)"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -91,7 +105,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 206.5
+    "width": 348.5
   },
   "right": {
     "id": "40901929a5f9a5b4",
@@ -163,13 +177,23 @@
               "icon": "lucide-list",
               "title": "Outline of Drone"
             }
+          },
+          {
+            "id": "42fb8243dec6ddd5",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -184,45 +208,45 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "c2edea9fa740af6a",
+  "active": "29317381ab06dce2",
   "lastOpenFiles": [
-    "ARES/Test Plans/README — ARES Test Plan Index.md",
+    "ARES/Documentation",
+    "Projects/NHR Battery Test Setup/NHR Setup Guide.md",
+    "Projects/NHR Battery Test Setup/480V Power and Electrical.md",
+    "Projects/NHR Battery Test Setup/00 - Hub.md",
+    "Projects/NHR Battery Test Setup/ComBat Util and BMS CAN Notes.md",
+    "Projects/NHR Battery Test Setup/Battery Test Data Pipeline Design.md",
+    "Projects/NHR Battery Test Setup/Open Items.md",
+    "Projects/NHR Battery Test Setup/Troubleshooting and Safety.md",
+    "Projects/NHR Battery Test Setup/Documentation Library (D Safire).md",
+    "Projects/NHR Battery Test Setup/Module Specifications.md",
+    "Projects/NHR Battery Test Setup/First-Time Setup Checklist.md",
+    "Projects/NHR Battery Test Setup/Enerchron and Software Stack.md",
+    "Projects/NHR Battery Test Setup/Network Ethernet and CAN.md",
+    "Projects/NHR Battery Test Setup/Equipment Architecture.md",
+    "Projects/NHR Battery Test Setup/Research Log - 2026-06-25.md",
+    "Projects/NHR Battery Test Setup",
+    "Projects",
+    "Templates/run-nhr-extract.md",
+    "Tooling/Hermes + Honcho Cost Efficiency Setup.md",
+    "Research/Energy Metering - HA Dashboard Setup.md",
     "ARES/Test Plans/TP-04 MIL-STD-882E System Safety Test Plan.md",
+    "ARES/Test Plans/README — ARES Test Plan Index.md",
     "ARES/Test Plans/TP-06 General Functionality and Safety Test Plan.md",
     "ARES/Test Plans/TP-07 Failure Mode Test Plan.md",
     "ARES/Test Plans/TP-03 UN 38.3 Li-Ion Transport Test Plan.md",
     "ARES/US-01 TACP Operator — Power and Charge.md",
     "Builds/Drone Build/Drone Build.md",
     "Builds/Drone Build/00 - Hub.md",
-    "Builds/Safire Drone Setup.md",
-    "AGENTS.md",
     "Builds/Drone Build",
-    "Meetings/2026-05-11T15-22-Voltaiq-consultation-with-Tal.md",
-    "Meetings/2026-05-11T12-46-Bevco-consultation-with-Hugo.md",
     "Tooling/transcripts/2026-05-11T15-22-Voltaiq-consultation-with-Tal.txt",
     "Tooling/recordings/Voltaiq consultation with Tal.m4a",
     "Database.base",
     "Tooling/transcripts/2026-05-11T12-46-Bevco-consultation-with-Hugo.txt",
     "Tooling/recordings/Bevco consultation with Hugo.m4a",
     "Tooling/transcripts.zip",
-    "Meetings/2026-04-27T16-42-Advisor-Issac.md",
     "Tooling/transcripts/2026-04-27T16-42-Advisor-Issac.txt",
-    "Tooling/recordings/Advisor Issac.m4a",
     "Untitled.canvas",
-    "Bolt/Bolt Dev.md",
-    "Risk Analysis — Danny Kim Departure.md",
-    "Home.md",
-    "Meetings/2026-04-27T12-34-Danny-Hand-Off.md",
-    "Meetings/2026-04-27T12-43-Danny-LARES-DUMP.md",
-    "Tooling/transcripts/2026-04-27T12-43-Danny-LARES-DUMP.txt",
-    "Meetings/2026-04-14T10-42-EOS-architecture-talk.md",
-    "Meetings/2026-04-23T17-59-New-Recording-14.md",
-    "Meetings/2026-04-22T15-17-ARES-SYNC.md",
-    "Meetings/2026-04-23T15-05-ARES-DESCOPE.md",
-    "Meetings/2026-04-21T12-30-Epik-systems-Tim-CEO.md",
-    "Meetings/Meeting - Redundancy, Data Centers & Energy Arbitrage.md",
-    "Meetings/2026-04-22T13-57-Pre-ARES-sync-internal-discussion.md",
-    "CLAUDE.md",
     "Safire Infrastructure Architecture/Internal network map.canvas",
     "ESO Dev ecoSystem.canvas"
   ]

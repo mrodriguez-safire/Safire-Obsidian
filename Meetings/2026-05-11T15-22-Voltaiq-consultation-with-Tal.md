@@ -83,3 +83,14 @@ Tal (battery testing consultant) toured Safire's lab and discussed how to stand 
 ## Notes / caveats
 
 - The transcript is a single-channel Whisper output without speaker labels, and contains a long stretch of repeated "Do you guys know where it came from?" lines that appear to be a transcription artifact rather than real dialogue; that section was disregarded when summarizing. Speaker attributions above are inferred from context (Tal as the consultant; the Safire side includes at least one self-identified lead firmware engineer) and may not be perfectly accurate.
+
+---
+
+## Related — NHR lab setup (2026-06-25)
+
+Documentation from deep-dive on Safire's NHR 9200 stack:
+
+- [[Projects/NHR Battery Test Setup/00 - Hub|NHR Battery Test Setup — Hub]]
+- [[Projects/NHR Battery Test Setup/NHR Setup Guide]]
+- [[Projects/NHR Battery Test Setup/Open Items]] — Tal follow-ups (timeline, NHR VM, control PC)
+- [[Projects/NHR Battery Test Setup/Battery Test Data Pipeline Design]] — data/AI team consumption goal

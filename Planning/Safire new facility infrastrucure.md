@@ -16,3 +16,14 @@ Backplain.com
 Created wrapper for all AIs
 reporting included
 
+
+---
+
+## Related — NHR 9200 cyclers (2026-06-25)
+
+480V 3-phase facility power for NHR battery test cabinets:
+
+- [[Projects/NHR Battery Test Setup/480V Power and Electrical]]
+- [[Projects/NHR Battery Test Setup/00 - Hub|NHR Battery Test Setup — Hub]]
+
+Coordinate electrician scope with cycler nameplate ratings (see [[Projects/NHR Battery Test Setup/Open Items]]).

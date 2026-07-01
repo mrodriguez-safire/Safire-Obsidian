@@ -25,6 +25,11 @@
 - [[Infrastructure/APC Smart-UPS C 1500 (DC1)|APC Smart-UPS C 1500 (DC1)]]
 - [[Safire Infrastructure Architecture/Internal network map|Internal Network Map (Canvas)]]
 
+## 🔋 Battery Testing (Lab)
+- [[Projects/NHR Battery Test Setup/00 - Hub|NHR Battery Test Setup — Hub]] — 9200 cyclers, Enerchron, CAN/BMS rack
+- [[Projects/NHR Battery Test Setup/First-Time Setup Checklist|First-Time Setup Checklist]]
+- [[Projects/NHR Battery Test Setup/Open Items|Open Items]]
+
 ## 🚁 Hardware & Builds
 - [[Drone Build|Drone Build]]
 - [[Safire Drone Setup|Drone Setup (VOXL/Modal)]]
@@ -64,6 +69,7 @@
 |---|---|
 | `Daily Notes/` | Standups and daily logs |
 | `Planning/` | Project and company planning |
+| `Projects/` | Active engineering project docs (e.g. NHR battery test) |
 | `Infrastructure/` | Servers, networking, services |
 | `Builds/` | Hardware build guides |
 | `Research/` | Technical research |
